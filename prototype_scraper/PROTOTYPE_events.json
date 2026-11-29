@@ -1,15 +1,23 @@
 {
- "generated": "2026-11-28T12:13:48",
+ "generated": "2026-11-29T06:02:39",
  "dupes_removed": 0,
  "errors": {},
- "new": 11,
+ "new": 6,
  "stats": {
   "heiligenhafen-touristik.de": {
-   "events": 22,
+   "events": 20,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 83,
+   "date": 96,
+   "time": 94,
+   "town": 100,
+   "venue": 71,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -20,8 +28,8 @@
    "venue": 100,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 50,
+  "timmendorfer-strand.de": {
+   "events": 1,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -45,31 +53,65 @@
    "url": 100
   },
   "fehmarn.de": {
-   "events": 96,
+   "events": 91,
    "date": 100,
    "time": 99,
    "town": 96,
    "venue": 0,
    "url": 100
   },
-  "timmendorfer-strand.de": {
-   "events": 1,
+  "luebecker-bucht-ostsee.de": {
+   "events": 47,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
-  },
-  "der reporter": {
-   "events": 83,
-   "date": 96,
-   "time": 94,
-   "town": 100,
-   "venue": 71,
-   "url": 100
   }
  },
  "events": [
+  {
+   "source": "der reporter",
+   "title": "Alzheimer Gesellschaft lädt zum Gedankenaustausch",
+   "date": null,
+   "dates_found": 0,
+   "time": "18:00",
+   "town": "Lensahn",
+   "venue": "Monat",
+   "url": "https://www.der-reporter.de/neustadt/artikel/alzheimer-gesellschaft-laedt-zum-gedankenaustausch",
+   "recurring": null,
+   "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
+   "lnglat": null,
+   "first_seen": "2026-11-21"
+  },
+  {
+   "source": "der reporter",
+   "title": "Neuer Zugführer der Feuerwehr Grömitz gewählt",
+   "date": null,
+   "dates_found": 0,
+   "time": null,
+   "town": "Grömitz",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/neuer-zugfuehrer-der-feuerwehr-groemitz-gewaehlt",
+   "recurring": null,
+   "description": "Grömitz. Knapp 40 Kameradinnen und Kameraden konnte Ortswehrführer Jacob Revenstorf am Freitag zur Mitgliederversammlung im Gerätehaus Am Schoor begrüßen. Im Mittelpunkt des Abends stand die Wahl eines Zugführers. Pascal Holm wurde einstimmig von der Versammlung gewählt. Er folgt damit auf Jan Boldt",
+   "lnglat": null,
+   "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachten gemeinsam feiern",
+   "date": null,
+   "dates_found": 0,
+   "time": "17:00–18:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Gemeinschaft",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachten-gemeinsam-feiern",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Im Gemeindehaus der ev.-luth. Kirchengemeinde Neustadt wird es auch in diesem Jahr die Gelegenheit geben, den Heiligen Abend in Gemeinschaft zu verbringen. Bei einem gemeinsamen Essen wird auch wieder „Schrottjulklapp“ durchgeführt. Wer mag, kann den Gottesdienst in der Stadtki",
+   "lnglat": null,
+   "first_seen": "2026-11-17"
+  },
   {
    "source": "der reporter",
    "title": "VHS-Kurse",
@@ -617,230 +659,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "fehmarn.de",
-   "title": "3D-Druck Workshop in der Stadtbücherei Fehmarn",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/3d-druck-workshop-in-der-stadtbuecherei-fehmarn-1",
-   "recurring": null,
-   "description": "Lerne die ersten Schritte mit dem 3D-Drucker kennen und lerne, wie du deine eigenen Motivausstecher (z.B. für Kekse, Ton, Knete, etc) auf dem Ipad designen kannst.",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Perlenzauber LemkenHafen KreativWerk",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/perlenzauber-lemkenhafen-kreativwerk",
-   "recurring": "1 weiterer Termin",
-   "description": "Du suchst nach einer besonderen Urlaubserinnerung oder einem persönlichen Mitbringsel für Familie und Freunde? Dann bist du bei uns genau richtig!\n\nIn LemkenHafen kannst du während unserer Öffnungszeiten ganz ohne Anmeldung kreativ werden. Gestalte dein eigenes Armband, eine Kette, einen Schlüsselan",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "30 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "13:00–14:15",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
-   "recurring": "4 weitere Termine",
-   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
-   "recurring": "7 weitere Termine",
-   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Keramik bemalen bei Pott und Pinsel",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "14:00–16:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/keramik-bemalen-bei-pott-und-pinsel-1",
-   "recurring": null,
-   "description": "Herein in die gute Stube!\nEinen Kaffeebecher für Mama, eine Frühstücksschale für deine Freundin oder ein Erinnerungsstück an deinen Fehmarn Urlaub.",
-   "lnglat": "11.22810795,54.42646185",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Open Makerspace 3D-Druck",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/open-makerspace-3d-druck",
-   "recurring": null,
-   "description": "3D-Druck-Werkstatt als Mitmach-Aktion für alle Interessierten, auch ohne Anmeldung!\nKommt vorbei, probiert die 3D-Drucker aus und stellt eure Fragen!",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "15:00–16:30",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
-   "recurring": "4 weitere Termine",
-   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Strandsauna Wallnau",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
-   "recurring": "10 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: MIXTAPE Memories",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-mixtape-memories",
-   "recurring": null,
-   "description": "Zurück in die 90er und 2000er! \n\nMIXTAPE Memories bringt die größten Pop- und Rockhits dieser Jahrzehnte auf die Weihnachtsmarkt-Bühne.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: Wally rockt!",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "20:00–21:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-3",
-   "recurring": null,
-   "description": "Wally präsentiert sein neues Album „Laut genug?!“ mit erdigem Gitarrenrock, Haltung und Herz – live in Konzertatmosphäre.",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Weihnachtstreff \"Lichterglanz\"",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "12:00–22:00",
-   "town": "Heiligenhafen",
-   "venue": "Markt, Marktplatz Heiligenhafen",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=100642&secraternr=1372899",
-   "recurring": null,
-   "description": "Weihnachtsmarkt auf dem Marktplatz mit Lichtern, Eisstockbahn und Livemusik von Donnerstag bis Sonntag, bis 31. Dezember.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Handarbeitsbasar",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Heiligenhafen",
-   "venue": "Eichholzweg 100, Pavillon im Ostsee-Ferienpark",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=103103&secraternr=1372737",
-   "recurring": null,
-   "description": "Basar mit Handarbeiten im Pavillon im Ostsee-Ferienpark.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Adventskonzert mit dem Feuerbach Quartett",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Kultur Gut Hasselburg",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/218649/stammdaten/adventskonzert-mit-dem-feuerbach-quartett",
-   "recurring": null,
-   "description": "Adventskonzert mit dem Feuerbach Quartett, Klassik und Pop, auf Kultur Gut Hasselburg.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Weihnachtlicher Wintertreff in Neustadt in Holstein",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": null,
-   "description": "Weihnachtlicher Wintertreff auf dem Marktplatz, bis 23. Dezember. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Kutschfahrten durch Neustadts Innenstadt",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "12:30",
-   "town": "Neustadt in Holstein",
-   "venue": "eska Kaufhaus",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219675/stammdaten/kutschfahrten-durch-neustadts-innenstadt",
-   "recurring": null,
-   "description": "Kutschfahrten durch die Innenstadt an den Adventssamstagen.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
    "source": "Hochberg Flohmarkt",
    "title": "Flohmarkt CITTI-PARK Flensburg",
    "date": "2026-11-29",
@@ -970,6 +788,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-11-29",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "29 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Gospelchristmas \"When Love Came Down\"",
    "date": "2026-11-29",
    "dates_found": 1,
@@ -1051,6 +883,20 @@
    "description": "Neustadt in Holstein. Fußball steht für Gemeinschaft und Zusammenhalt. Doch auch im Umfeld des Sports haben Rassismus, Ausgrenzung und rechtsextreme Ideologien eine Geschichte. Die Ausstellung „Ins rechte Licht gerückt - Der Einfluss von rechts auf die HSV-Fanszene der 1980er Jahre“ beleuchtet diese",
    "lnglat": null,
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Perlenzauber LemkenHafen KreativWerk",
+   "date": "2026-11-30",
+   "dates_found": 1,
+   "time": "14:00–15:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/perlenzauber-lemkenhafen-kreativwerk",
+   "recurring": null,
+   "description": "Du suchst nach einer besonderen Urlaubserinnerung oder einem persönlichen Mitbringsel für Familie und Freunde? Dann bist du bei uns genau richtig!\n\nIn LemkenHafen kannst du während unserer Öffnungszeiten ganz ohne Anmeldung kreativ werden. Gestalte dein eigenes Armband, eine Kette, einen Schlüsselan",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-11-29"
   },
   {
    "source": "fehmarn.de",
@@ -1152,6 +998,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
+   "date": "2026-12-01",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
+   "recurring": "6 weitere Termine",
+   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Damensauna",
    "date": "2026-12-01",
    "dates_found": 1,
@@ -1191,6 +1051,20 @@
    "description": "Eutin. Die Schleswig-Holsteinische Universitäts-Gesellschaft - Sektion Eutin und Neustädter Bucht - lädt am Mittwoch, dem 2. Dezember um 19 Uhr zu einem Vortrag in die Eutiner Landesbibliothek, Schlossplatz 4, ein. Prof. Dr. Andreas Müller referiert zum Thema „Der Bordesholmer Altar - Ein bedeutende",
    "lnglat": null,
    "first_seen": "2026-11-25"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Strandsauna Wallnau",
+   "date": "2026-12-02",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
+   "recurring": "9 weitere Termine",
+   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
+   "lnglat": "11.0179389,54.4901715",
+   "first_seen": "2026-11-29"
   },
   {
    "source": "fehmarn.de",
@@ -1387,6 +1261,22 @@
    "description": "Vorlesezeit für Kinder in der Stadtbücherei.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Bosche erzählt: Die Weihnachtsgeschichte",
+   "date": "2026-12-03",
+   "dates_found": [
+    "2026-12-03"
+   ],
+   "time": "19:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "Bildungs- und Kulturzentrum",
+   "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/bosche-erzaehlt-die-weihnachtsgeschichte-oldenburg-in-holstein/",
+   "recurring": false,
+   "description": "Lesung in der Reihe „Kultur am Donnerstag“: Gerhard P. Bosche trägt eine Bearbeitung von Dickens’ Weihnachtsgeschichte vor.",
+   "lnglat": null,
+   "first_seen": "2026-11-29"
   },
   {
    "source": "der reporter",
@@ -1625,6 +1515,34 @@
    "description": "Am Sonnabend, 5. Dezember 2026, findet in der Alten Schule von 12 bis 17 Uhr wieder ein kleiner aber feiner Weihnachtsmarkt statt.",
    "lnglat": "11.0680099,54.480808",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "13:00–14:15",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
+   "recurring": "3 weitere Termine",
+   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "15:00–16:30",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
+   "recurring": "3 weitere Termine",
+   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-11-29"
   },
   {
    "source": "fehmarn.de",
@@ -3830,48 +3748,6 @@
    "recurring": null,
    "description": "Feiert mit der Burger Jugendfeuerwehr Halloween! \nEs erwartet Euch ein unvergessliches Grusel-Abenteuer zum Spaß für die ganze Familie!",
    "lnglat": "11.1997873,54.4364442",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Alzheimer Gesellschaft lädt zum Gedankenaustausch",
-   "date": null,
-   "dates_found": 0,
-   "time": "18:00",
-   "town": "Lensahn",
-   "venue": "Monat",
-   "url": "https://www.der-reporter.de/neustadt/artikel/alzheimer-gesellschaft-laedt-zum-gedankenaustausch",
-   "recurring": null,
-   "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Neuer Zugführer der Feuerwehr Grömitz gewählt",
-   "date": null,
-   "dates_found": 0,
-   "time": null,
-   "town": "Grömitz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/neuer-zugfuehrer-der-feuerwehr-groemitz-gewaehlt",
-   "recurring": null,
-   "description": "Grömitz. Knapp 40 Kameradinnen und Kameraden konnte Ortswehrführer Jacob Revenstorf am Freitag zur Mitgliederversammlung im Gerätehaus Am Schoor begrüßen. Im Mittelpunkt des Abends stand die Wahl eines Zugführers. Pascal Holm wurde einstimmig von der Versammlung gewählt. Er folgt damit auf Jan Boldt",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachten gemeinsam feiern",
-   "date": null,
-   "dates_found": 0,
-   "time": "17:00–18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Gemeinschaft",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachten-gemeinsam-feiern",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Im Gemeindehaus der ev.-luth. Kirchengemeinde Neustadt wird es auch in diesem Jahr die Gelegenheit geben, den Heiligen Abend in Gemeinschaft zu verbringen. Bei einem gemeinsamen Essen wird auch wieder „Schrottjulklapp“ durchgeführt. Wer mag, kann den Gottesdienst in der Stadtki",
-   "lnglat": null,
    "first_seen": "2026-11-17"
   }
  ]
