@@ -545,3 +545,48 @@ for slug, title in (("impressum", "Impressum"), ("datenschutz", "Datenschutz"), 
     frag = HERE / "legal" / f"{slug}.frag.html"
     if frag.exists():
         (HERE / f"{slug}.html").write_text(LEGAL.format(title=title, body=frag.read_text(), v=_v))
+
+# --- Daten für die App (app/): site/app-data.json, gleiche Auswahl wie die Seite
+def _app_place(a, kind):
+    src, alt, credit = venue_pic(a, kind)
+    if a.get("closed"):
+        return None
+    if not src:
+        ph = a.get("photo") or {}
+        src = ph.get("file") if ph.get("file") and (HERE / ph["file"]).exists() else None
+    cred = re.sub(r"<[^>]+>", "", credit or "").replace("Foto: ", "").replace("Karte: ", "Karte: ") or None
+    return {"id": f'{kind}-{a.get("slug") or norm_name(a["name"])}', "kind": kind, "name": nodash(a["name"]),
+            "cat": a.get("subcategory") or a.get("category") or "", "group": a.get("category") or "",
+            "town": short_town(a.get("town") or "Fehmarn"), "address": fmt_addr(a.get("address") or ""),
+            "text": nodash(a.get("text") or ""), "url": a.get("url") or a.get("source_url"),
+            "hours": nodash(clean_hours(a.get("hours") or a.get("opening") or "")) or None, "oh": a.get("opening_hours") or None,
+            "price": nodash(a.get("price") or (("Erwachsene " + a["price_adult"]) if a.get("price_adult") else "")) or None,
+            "season": nodash(a.get("season") or "") or None, "lat": a.get("lat"), "lon": a.get("lon"),
+            "img": src, "credit": cred, "kids": bool(a.get("kids") or for_kids(a)), "map": bool(src and "karte" in src)}
+USED_IMG.clear()
+_places = []
+for a in AKT:
+    if a.get("category") != "Bei Regen":
+        _places.append(_app_place(a, "akt"))
+for a in json.loads(REGEN_FILE.read_text())["items"] if REGEN_FILE.exists() else []:
+    p = _app_place(a, "regen")
+    if p and not p["img"] and (HERE / f'img/regen/{a.get("slug")}.jpg').exists():
+        p["img"] = f'img/regen/{a.get("slug")}.jpg'
+    if p: p["group"] = "Bei Regen"
+    _places.append(p)
+for a in AKT:
+    if a.get("category") == "Bei Regen":
+        p = _app_place(a, "akt"); p and p.update(group="Bei Regen"); _places.append(p)
+for a in NIGHT:
+    p = _app_place(a, "night"); p and p.update(group="Ausgehen"); _places.append(p)
+for a in WELL:
+    p = _app_place(a, "well"); p and p.update(group="Wellness"); _places.append(p)
+_beaches = [{"id": f"strand-{i}", "name": b["name"], "side": b.get("side", ""), "text": b.get("text", ""), "tags": b.get("tags", []),
+             "lat": b["lat"], "lon": b["lon"], "img": b.get("img"),
+             "gallery": [g["file"] for g in BEACH_PH.get(b["name"], {}).get("gallery", []) if g.get("file") and (HERE / g["file"]).exists()]}
+            for i, b in enumerate(BEACHES)]
+_app = {"generated": DATA["generated"], "base": "https://fehmarntoday.de/",
+        "events": [{**{k: e[k] for k in ("date", "time", "title", "town", "fehmarn", "free", "url", "source", "cat")}, "img": f'img/k/{e["img"]}.jpg', "alt": e["alt"]} for e in events],
+        "places": [p for p in _places if p], "beaches": _beaches}
+(HERE / "app-data.json").write_text(json.dumps(_app, ensure_ascii=False, separators=(",", ":")))
+print("app-data.json:", len(_app["events"]), "Termine,", len(_app["places"]), "Orte,", len(_beaches), "Strände")
