@@ -1,41 +1,9 @@
 {
- "generated": "2026-11-29T06:02:39",
+ "generated": "2026-11-29T12:27:34",
  "dupes_removed": 0,
  "errors": {},
- "new": 6,
+ "new": 1,
  "stats": {
-  "heiligenhafen-touristik.de": {
-   "events": 20,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 83,
-   "date": 96,
-   "time": 94,
-   "town": 100,
-   "venue": 71,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 6,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "timmendorfer-strand.de": {
-   "events": 1,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "grossenbrode.de": {
    "events": 10,
    "date": 100,
@@ -44,8 +12,16 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 2,
+  "heiligenhafen-touristik.de": {
+   "events": 20,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "timmendorfer-strand.de": {
+   "events": 1,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -67,51 +43,33 @@
    "town": 100,
    "venue": 100,
    "url": 100
+  },
+  "Wochensuche": {
+   "events": 3,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 76,
+   "date": 96,
+   "time": 95,
+   "town": 100,
+   "venue": 74,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 6,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
   }
  },
  "events": [
-  {
-   "source": "der reporter",
-   "title": "Alzheimer Gesellschaft lädt zum Gedankenaustausch",
-   "date": null,
-   "dates_found": 0,
-   "time": "18:00",
-   "town": "Lensahn",
-   "venue": "Monat",
-   "url": "https://www.der-reporter.de/neustadt/artikel/alzheimer-gesellschaft-laedt-zum-gedankenaustausch",
-   "recurring": null,
-   "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Neuer Zugführer der Feuerwehr Grömitz gewählt",
-   "date": null,
-   "dates_found": 0,
-   "time": null,
-   "town": "Grömitz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/neuer-zugfuehrer-der-feuerwehr-groemitz-gewaehlt",
-   "recurring": null,
-   "description": "Grömitz. Knapp 40 Kameradinnen und Kameraden konnte Ortswehrführer Jacob Revenstorf am Freitag zur Mitgliederversammlung im Gerätehaus Am Schoor begrüßen. Im Mittelpunkt des Abends stand die Wahl eines Zugführers. Pascal Holm wurde einstimmig von der Versammlung gewählt. Er folgt damit auf Jan Boldt",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachten gemeinsam feiern",
-   "date": null,
-   "dates_found": 0,
-   "time": "17:00–18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Gemeinschaft",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachten-gemeinsam-feiern",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Im Gemeindehaus der ev.-luth. Kirchengemeinde Neustadt wird es auch in diesem Jahr die Gelegenheit geben, den Heiligen Abend in Gemeinschaft zu verbringen. Bei einem gemeinsamen Essen wird auch wieder „Schrottjulklapp“ durchgeführt. Wer mag, kann den Gottesdienst in der Stadtki",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
   {
    "source": "der reporter",
    "title": "VHS-Kurse",
@@ -139,20 +97,6 @@
    "description": "Travemünde. Das Abschlusskonzert „CHAMPAGNER! – Das prickelnde Finale“ am Sonntag, dem 8. November 2026, im Maritim Strandhotel Travemünde setzte einen festlichen Schlusspunkt unter das Festivaljahr 2026. Zu Beginn des Konzerts erinnerte Hans-Wilhelm Hagen, Leiter des CLASSICAL BEAT Festivals, an di",
    "lnglat": null,
    "first_seen": "2026-11-18"
-  },
-  {
-   "source": "der reporter",
-   "title": "5. Matinee der Kreismusikschule Ostholstein",
-   "date": "2026-11-08",
-   "dates_found": 1,
-   "time": "11:00",
-   "town": "Eutin",
-   "venue": "Vortragsraum",
-   "url": "https://www.der-reporter.de/eutin/artikel/5-matinee-der-kreismusikschule-ostholstein",
-   "recurring": null,
-   "description": "Eutin. Am Sonntag, 8. November, um 11 Uhr findet zum fünften Mal unter dem Veranstaltungsmotto „Lieder vom Reisen und Bleiben“ eine Matinee der Kreismusikschule Ostholstein im Vortragsraum der Eutiner Landesbibliothek statt. Mitwirkende aus verschiedenen Klassen der Kreismusikschule präsentieren mit",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -221,48 +165,6 @@
    "url": "https://www.der-reporter.de/tdf-strand/artikel/die-eiswelt-scharbeutz-startet-in-die-neue-wintersaison",
    "recurring": null,
    "description": "Scharbeutz. Kostenloses Eislaufen am Eröffnungsvormittag, eine spektakuläre Eislaufshow um 15 Uhr und zahlreiche Neuerungen auf rund 3.000 Quadratmetern Eisfläche: Die Eiswelt Scharbeutz präsentiert von HOLIDAY ON ICE lädt zum winterlichen Eisvergnügen an der Ostsee ein. Am Samstag, dem 14. November",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Magie und Comedygala Magic Moments",
-   "date": "2026-11-14",
-   "dates_found": 1,
-   "time": "20:00",
-   "town": "Neustadt",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/magie-und-comedygala-magic-moments-3",
-   "recurring": null,
-   "description": "Neustadt. Magische Momente, verblüffende Kunststücke und jede Menge Humor erwarten die Besucher am Samstag, dem 14. November, um 20 Uhr im Theatersaal an der Jacob-Lienau-Schule. Bereits zum 14. Mal lädt der Förderverein Freunde der Freiwilligen Feuerwehr Neustadt zur Magie- und Comedy-Gala „Magic-M",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "„EISWELT SCHARBEUTZ präsentiert von Holiday on Ice“ startet am Samstag",
-   "date": "2026-11-14",
-   "dates_found": 2,
-   "time": null,
-   "town": "Scharbeutz",
-   "venue": "Show",
-   "url": "https://www.der-reporter.de/neustadt/artikel/eiswelt-scharbeutz-praesentiert-von-holiday-on-ice",
-   "recurring": null,
-   "description": "Scharbeutz. Ab Samstag, dem 14. November, verwandelt sich der Scharbeutzer Kurpark wieder in eine winterliche Erlebniswelt. Die Eiswelt Scharbeutz lädt lädt Einheimische und Gäste zum Schlittschuhlaufen, Genießen und Verweilen ein. In dieser Saison hat das Ostsee-Wintererlebnis dabei einen prominent",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Poetry Slam",
-   "date": "2026-11-14",
-   "dates_found": 1,
-   "time": "20:00",
-   "town": "Schönberg",
-   "venue": null,
-   "url": "https://www.der-reporter.de/ploenpreetz/artikel/anzeige-poetry-slam",
-   "recurring": null,
-   "description": "Schönberg. Mit Texten von ernst bis komisch, von Lyrik bis Prosa, kämpfen die Teilnehmenden am Samstag, 14. November, um 20 Uhr in der „Villa Tripaldi“, Knüll 2, um die Gunst des Publikums. Wie immer moderiert Schleswig-Holsteins Slamaktivist Nr. 1, Björn Högsdal, den Wettbewerb und stellt das Lineu",
    "lnglat": null,
    "first_seen": "2026-11-17"
   },
@@ -422,20 +324,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Anzeige: „Sleepless“ spielt bei Matico",
-   "date": "2026-11-27",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Matico Kaffeerösterei",
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-sleepless-spielt-bei-matico",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Freitag, 27. November, um 19.30 Uhr spielen „Sleepless“ in der Matico Kaffeerösterei, Königstraße 17. Die Band aus Neustadt und Lübeck steht seit Jahren für eigenständige, handgemachte Musik abseits des Mainstreams. Keine Covers, kein Kommerz, nur eigene Songs - mal laut, ma",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
    "title": "Grömitzer Eiszeit: Wintervergnügen, Eisstockschießen und gemütliche Hüttenmomente",
    "date": "2026-11-27",
    "dates_found": 3,
@@ -562,20 +450,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Bilder-Klönschnack im Zeittor",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/bilder-kloenschnack-im-zeittor-19",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Der städtische Fotoarchivar Thomas Schwarz zeigt zusammen mit Norbert Kahl am Samstag, dem 28. November, von 14 bis 16 Uhr rund 300 alte Neustadtbilder aus der museumseigenen Fotothek im Zeittor. Bei Kaffee und Keksen darf über alte Zeiten geklönt und über gemeinsame Erinnerung",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
    "title": "AWO Adventsnachmittag",
    "date": "2026-11-28",
    "dates_found": 1,
@@ -604,20 +478,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Pilgern im Schlossgarten",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Eutin",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/pilgern-im-schlossgarten-4",
-   "recurring": null,
-   "description": "Eutin. Der Kirchenkreis Ostholstein lädt am Samstag, 28. November, ein, beim Pilgern durch den Schlossgarten persönlichen Gedanken nachzugehen. Pilgerbegleiterin Marianne Lafrentz nimmt Interessierte um 15 Uhr mit auf einen rund zwei Kilometer langen Rundweg, der am Taufbrunnen im Garten am frischen",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
    "title": "Adventsmarkt",
    "date": "2026-11-28",
    "dates_found": 1,
@@ -627,20 +487,6 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/adventsmarkt-2",
    "recurring": null,
    "description": "Lensahn. Am Samstag, 28. November, findet im Sportlerheim Lensahn, Jahnstraße, von 10 bis 17 Uhr ein großer Adventsmarkt mit ausschließlich handgemachten Arbeiten vieler Aussteller statt. Für das leibliche Wohl ist gesorgt. (red)",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Gemeinsames Tannenbaumschmücken",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Beschendorf",
-   "venue": "Feuerwehrgerätehaus",
-   "url": "https://www.der-reporter.de/neustadt/artikel/gemeinsames-tannenbaumschmuecken",
-   "recurring": null,
-   "description": "Beschendorf. Die Freiwillige Feuerwehr Beschendorf und der Anke-Knoll-Fond laden zum festlichen Tannenbaumschmücken am Feuerwehrgerätehaus ein. Am Samstag, dem 28. November beginnt um 15 Uhr ein stimmungsvoller Nachmittag für die ganze Familie. In gemütlicher Atmosphäre können Kinder und Eltern geme",
    "lnglat": null,
    "first_seen": "2026-11-17"
   },
@@ -1137,6 +983,22 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "Wochensuche",
+   "title": "Bosche erzählt: Die Weihnachtsgeschichte",
+   "date": "2026-12-03",
+   "dates_found": [
+    "2026-12-03"
+   ],
+   "time": "19:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "Bildungs- und Kulturzentrum",
+   "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/bosche-erzaehlt-die-weihnachtsgeschichte-oldenburg-in-holstein/",
+   "recurring": false,
+   "description": "Lesung in der Reihe „Kultur am Donnerstag“: Gerhard P. Bosche trägt eine Bearbeitung von Dickens’ Weihnachtsgeschichte vor.",
+   "lnglat": null,
+   "first_seen": "2026-11-29"
+  },
+  {
    "source": "der reporter",
    "title": "Frauen mitten im Leben",
    "date": "2026-12-03",
@@ -1261,22 +1123,6 @@
    "description": "Vorlesezeit für Kinder in der Stadtbücherei.",
    "lnglat": null,
    "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Bosche erzählt: Die Weihnachtsgeschichte",
-   "date": "2026-12-03",
-   "dates_found": [
-    "2026-12-03"
-   ],
-   "time": "19:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "Bildungs- und Kulturzentrum",
-   "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/bosche-erzaehlt-die-weihnachtsgeschichte-oldenburg-in-holstein/",
-   "recurring": false,
-   "description": "Lesung in der Reihe „Kultur am Donnerstag“: Gerhard P. Bosche trägt eine Bearbeitung von Dickens’ Weihnachtsgeschichte vor.",
-   "lnglat": null,
-   "first_seen": "2026-11-29"
   },
   {
    "source": "der reporter",
@@ -1714,6 +1560,20 @@
    "lnglat": null,
    "region": "Nachbar (HL)",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "„… Und ab die Post!“ mit dem Figurentheater Wolkenschieber",
+   "date": "2026-12-06",
+   "dates_found": 1,
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Vordergrund",
+   "url": "https://www.der-reporter.de/neustadt/artikel/und-ab-die-post-mit-dem-figurentheater-wolkenschieber",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Nikolaustag, Sonntag, 6. Dezember, um 11 Uhr stehen die kleinsten Besucher im Vordergrund bei der „Neustädter Kulturmatinee“ im Theatersaal an der Jacob-Lienau-Schule. Die Matinee für Kinder gestaltet das Figurentheater Wolkenschieber mit dem Stück „… Und ab die Post!“. Post",
+   "lnglat": null,
+   "first_seen": "2026-11-29"
   },
   {
    "source": "der reporter",
@@ -3748,6 +3608,48 @@
    "recurring": null,
    "description": "Feiert mit der Burger Jugendfeuerwehr Halloween! \nEs erwartet Euch ein unvergessliches Grusel-Abenteuer zum Spaß für die ganze Familie!",
    "lnglat": "11.1997873,54.4364442",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "Alzheimer Gesellschaft lädt zum Gedankenaustausch",
+   "date": null,
+   "dates_found": 0,
+   "time": "18:00",
+   "town": "Lensahn",
+   "venue": "Monat",
+   "url": "https://www.der-reporter.de/neustadt/artikel/alzheimer-gesellschaft-laedt-zum-gedankenaustausch",
+   "recurring": null,
+   "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
+   "lnglat": null,
+   "first_seen": "2026-11-21"
+  },
+  {
+   "source": "der reporter",
+   "title": "Neuer Zugführer der Feuerwehr Grömitz gewählt",
+   "date": null,
+   "dates_found": 0,
+   "time": null,
+   "town": "Grömitz",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/neuer-zugfuehrer-der-feuerwehr-groemitz-gewaehlt",
+   "recurring": null,
+   "description": "Grömitz. Knapp 40 Kameradinnen und Kameraden konnte Ortswehrführer Jacob Revenstorf am Freitag zur Mitgliederversammlung im Gerätehaus Am Schoor begrüßen. Im Mittelpunkt des Abends stand die Wahl eines Zugführers. Pascal Holm wurde einstimmig von der Versammlung gewählt. Er folgt damit auf Jan Boldt",
+   "lnglat": null,
+   "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachten gemeinsam feiern",
+   "date": null,
+   "dates_found": 0,
+   "time": "17:00–18:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Gemeinschaft",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachten-gemeinsam-feiern",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Im Gemeindehaus der ev.-luth. Kirchengemeinde Neustadt wird es auch in diesem Jahr die Gelegenheit geben, den Heiligen Abend in Gemeinschaft zu verbringen. Bei einem gemeinsamen Essen wird auch wieder „Schrottjulklapp“ durchgeführt. Wer mag, kann den Gottesdienst in der Stadtki",
+   "lnglat": null,
    "first_seen": "2026-11-17"
   }
  ]
