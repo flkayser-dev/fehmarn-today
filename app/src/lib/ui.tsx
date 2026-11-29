@@ -130,9 +130,14 @@ export function BeachCard({ b, n }: { b: Beach; n: number }) {
   );
 }
 
-export function Empty({ title, text }: { title: string; text: string }) {
+export function Empty({ title, text, back }: { title: string; text: string; back?: boolean }) {
   return (
     <View style={{ paddingVertical: 48, paddingHorizontal: 24 }}>
+      {back ? (
+        <Pressable onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} accessibilityRole="button" style={{ marginTop: 24, marginBottom: 24 }}>
+          <Text style={{ fontFamily: F.semi, fontSize: 16, color: C.red }}>Zurück</Text>
+        </Pressable>
+      ) : null}
       <Text style={[s.h2, { marginBottom: 8 }]}>{title}</Text>
       <Text style={s.body}>{text}</Text>
     </View>

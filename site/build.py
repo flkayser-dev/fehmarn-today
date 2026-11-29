@@ -547,6 +547,9 @@ for slug, title in (("impressum", "Impressum"), ("datenschutz", "Datenschutz"), 
         (HERE / f"{slug}.html").write_text(LEGAL.format(title=title, body=frag.read_text(), v=_v))
 
 # --- Daten für die App (app/): site/app-data.json, gleiche Auswahl wie die Seite
+import hashlib
+_sid = lambda *xs: hashlib.sha1("|".join(str(x or "") for x in xs).encode()).hexdigest()[:10]
+_slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).strip("-")
 def _app_place(a, kind):
     src, alt, credit = venue_pic(a, kind)
     if a.get("closed"):
@@ -581,12 +584,12 @@ for a in NIGHT:
     p = _app_place(a, "night"); p and p.update(group="Ausgehen"); _places.append(p)
 for a in WELL:
     p = _app_place(a, "well"); p and p.update(group="Wellness"); _places.append(p)
-_beaches = [{"id": f"strand-{i}", "name": b["name"], "side": b.get("side", ""), "text": b.get("text", ""), "tags": b.get("tags", []),
+_beaches = [{"id": "strand-" + _slug(b["name"]), "name": b["name"], "side": b.get("side", ""), "text": b.get("text", ""), "tags": b.get("tags", []),
              "lat": b["lat"], "lon": b["lon"], "img": b.get("img"),
              "gallery": [g["file"] for g in BEACH_PH.get(b["name"], {}).get("gallery", []) if g.get("file") and (HERE / g["file"]).exists()]}
             for i, b in enumerate(BEACHES)]
 _app = {"generated": DATA["generated"], "base": "https://fehmarntoday.de/",
-        "events": [{**{k: e[k] for k in ("date", "time", "title", "town", "fehmarn", "free", "url", "source", "cat")}, "img": f'img/k/{e["img"]}.jpg', "alt": e["alt"]} for e in events],
+        "events": [{"id": f'{e["date"]}-{_sid(e["title"], e["time"], e["url"])}', **{k: e[k] for k in ("date", "time", "title", "town", "fehmarn", "free", "url", "source", "cat")}, "img": f'img/k/{e["img"]}.jpg', "alt": e["alt"]} for e in events],
         "places": [p for p in _places if p], "beaches": _beaches}
 (HERE / "app-data.json").write_text(json.dumps(_app, ensure_ascii=False, separators=(",", ":")))
 print("app-data.json:", len(_app["events"]), "Termine,", len(_app["places"]), "Orte,", len(_beaches), "Strände")

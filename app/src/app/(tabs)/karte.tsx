@@ -1,11 +1,12 @@
 import { Image } from 'expo-image';
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Pressable, Text, View } from 'react-native';
+import { FlatList, Platform, Pressable, Text, View } from 'react-native';
 import MapView, { Marker } from 'react-native-maps';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { img, useData } from '../../lib/data';
 import { C, F, R } from '../../lib/theme';
+import { openRoute } from '../../lib/detail';
 import { Chip, ChipRow, s } from '../../lib/ui';
 
 type Pin = { id: string; name: string; sub: string; lat: number; lon: number; img?: string; color: string; layer: string };
@@ -33,6 +34,54 @@ export default function Karte() {
     return out;
   }, [data]);
   const visible = pins.filter((p) => on.includes(p.layer));
+  const chips = (
+    <ChipRow>
+      {LAYERS.map((l) => (
+        <Chip
+          key={l.key}
+          label={l.label}
+          dot={l.color}
+          n={pins.filter((p) => p.layer === l.key).length}
+          active={on.includes(l.key)}
+          onPress={() => setOn(on.includes(l.key) ? on.filter((x) => x !== l.key) : [...on, l.key])}
+        />
+      ))}
+    </ChipRow>
+  );
+
+  // Android: Google Maps braucht einen API-Schlüssel. Bis er da ist, Liste mit Route in die Karten-App.
+  if (Platform.OS !== 'ios') {
+    return (
+      <FlatList
+        style={{ flex: 1, backgroundColor: C.paper }}
+        data={visible}
+        keyExtractor={(p) => p.id}
+        ListHeaderComponent={
+          <View style={{ paddingTop: insets.top + 18, paddingBottom: 12 }}>
+            <View style={{ paddingHorizontal: 16, marginBottom: 14 }}>
+              <Text style={s.h1}>Karte</Text>
+              <Text style={s.sub}>Tippe auf Route, dann öffnet sich deine Karten-App.</Text>
+            </View>
+            {chips}
+          </View>
+        }
+        renderItem={({ item: p }) => (
+          <Pressable
+            onPress={() => router.push({ pathname: '/ort/[id]', params: { id: p.id } })}
+            style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 16, paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: C.rule }}>
+            <View style={{ width: 12, height: 12, borderRadius: 6, backgroundColor: p.color }} />
+            <View style={{ flex: 1 }}>
+              <Text style={{ fontFamily: F.semi, fontSize: 16, color: C.ink }} numberOfLines={1}>{p.name}</Text>
+              <Text style={{ fontFamily: F.body, fontSize: 14, color: C.muted }} numberOfLines={1}>{p.sub}</Text>
+            </View>
+            <Pressable onPress={() => openRoute(p.name, p.lat, p.lon)} hitSlop={8} accessibilityRole="button" accessibilityLabel={`Route zu ${p.name}`}>
+              <Text style={{ fontFamily: F.semi, fontSize: 15, color: C.red }}>Route</Text>
+            </Pressable>
+          </Pressable>
+        )}
+      />
+    );
+  }
 
   return (
     <View style={{ flex: 1, backgroundColor: C.paper }}>
@@ -54,20 +103,9 @@ export default function Karte() {
         ))}
       </MapView>
       <View style={{ position: 'absolute', top: insets.top + 10, left: 0, right: 0 }}>
-        <ChipRow>
-          {LAYERS.map((l) => (
-            <Chip
-              key={l.key}
-              label={l.label}
-              dot={l.color}
-              n={pins.filter((p) => p.layer === l.key).length}
-              active={on.includes(l.key)}
-              onPress={() => setOn(on.includes(l.key) ? on.filter((x) => x !== l.key) : [...on, l.key])}
-            />
-          ))}
-        </ChipRow>
+        {chips}
       </View>
-      {sel ? (
+      {sel && on.includes(sel.layer) ? (
         <Pressable
           onPress={() => router.push({ pathname: '/ort/[id]', params: { id: sel.id } })}
           style={{ position: 'absolute', left: 12, right: 12, bottom: 12, backgroundColor: C.card, borderRadius: R, borderWidth: 1, borderColor: C.rule, flexDirection: 'row', overflow: 'hidden' }}>

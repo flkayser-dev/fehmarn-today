@@ -9,7 +9,7 @@ export default function Termin() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { data } = useData();
   const e = data.events.find((x) => x.id === id);
-  if (!e) return <Empty title="Termin nicht gefunden" text="Der Termin ist vorbei oder wurde geändert." />;
+  if (!e) return <Empty back title="Termin nicht gefunden" text="Der Termin ist vorbei oder wurde geändert." />;
   const same = data.events.filter((x) => x.date === e.date && x.id !== e.id && x.fehmarn === e.fehmarn).slice(0, 5);
 
   return (
@@ -18,7 +18,7 @@ export default function Termin() {
       <Title>{e.title}</Title>
       <View>
         <Fact label="Wann">{longDate(e.date)}, {timeLabel(e.time)}</Fact>
-        <Fact label="Wo">{e.town}{e.fehmarn ? ' (Fehmarn)' : ''}</Fact>
+        <Fact label="Wo">{e.town}{e.fehmarn && e.town !== 'Fehmarn' ? ' (Fehmarn)' : ''}</Fact>
         {e.free ? <Fact label="Eintritt">frei</Fact> : null}
         <Fact label="Quelle">{e.source}</Fact>
       </View>

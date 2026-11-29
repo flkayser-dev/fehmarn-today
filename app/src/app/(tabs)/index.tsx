@@ -27,10 +27,12 @@ function days(): Day[] {
 }
 
 export default function Termine() {
-  const { data, refreshing, refresh, offline } = useData();
+  const { data, refreshing, refresh, offline, today } = useData();
   const insets = useSafeAreaInsets();
-  const DAYS = useMemo(days, []);
-  const [day, setDay] = useState(DAYS[0]);
+  const DAYS = useMemo(days, [today]);
+  const [dayKey, setDayKey] = useState(DAYS[0].key);
+  const day = DAYS.find((d) => d.key === dayKey) ?? DAYS[0];
+  const setDay = (d: Day) => setDayKey(d.key);
   const [where, setWhere] = useState<'alle' | 'fehmarn' | 'rund'>('alle');
   const [cat, setCat] = useState<string | null>(null);
 

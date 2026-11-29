@@ -1,5 +1,5 @@
 import { useLocalSearchParams } from 'expo-router';
-import { Text, View } from 'react-native';
+import { Platform, Text, View } from 'react-native';
 import MapView, { Marker } from 'react-native-maps';
 import { img, useData } from '../../lib/data';
 import { Btn, DetailShell, Fact, Kicker, openRoute, openWeb, share, Title } from '../../lib/detail';
@@ -7,6 +7,7 @@ import { C, F, R } from '../../lib/theme';
 import { Empty, s } from '../../lib/ui';
 
 function MiniMap({ lat, lon }: { lat: number; lon: number }) {
+  if (Platform.OS !== 'ios') return null; // Android: Google Maps braucht einen API-Schlüssel, bis dahin Route-Knopf
   return (
     <MapView
       style={{ height: 170, borderRadius: R }}
@@ -39,7 +40,7 @@ export default function Ort() {
   }
 
   const p = data.places.find((x) => x.id === id);
-  if (!p) return <Empty title="Nicht gefunden" text="Dieser Eintrag ist nicht mehr in der Liste." />;
+  if (!p) return <Empty back title="Nicht gefunden" text="Dieser Eintrag ist nicht mehr in der Liste." />;
   return (
     <DetailShell id={p.id} photo={img(p.img)} alt={p.name} credit={p.credit}>
       <Kicker>{p.cat}</Kicker>

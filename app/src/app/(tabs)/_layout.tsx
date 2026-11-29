@@ -1,10 +1,18 @@
 import { Tabs } from 'expo-router';
+import { useMemo } from 'react';
+import { useData } from '../../lib/data';
 import { useFavs } from '../../lib/favs';
 import { IconCompass, IconHeart, IconMap, IconToday } from '../../lib/icons';
 import { C, F } from '../../lib/theme';
 
 export default function TabLayout() {
   const { ids } = useFavs();
+  const { data } = useData();
+  // nur Einträge zählen, die es noch gibt (vergangene Termine fallen aus der Merkliste)
+  const n = useMemo(() => {
+    const all = new Set([...data.events, ...data.places, ...data.beaches].map((x) => x.id));
+    return ids.filter((id) => all.has(id)).length;
+  }, [ids, data]);
   return (
     <Tabs
       screenOptions={{
@@ -22,7 +30,7 @@ export default function TabLayout() {
         options={{
           title: 'Merkliste',
           tabBarIcon: ({ color }) => <IconHeart color={String(color)} size={24} />,
-          tabBarBadge: ids.length ? ids.length : undefined,
+          tabBarBadge: n ? n : undefined,
           tabBarBadgeStyle: { backgroundColor: C.red, fontFamily: F.semi, fontSize: 11 },
         }}
       />

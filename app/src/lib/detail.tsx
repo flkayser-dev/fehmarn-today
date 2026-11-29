@@ -22,7 +22,8 @@ export function openRoute(name: string, lat?: number | null, lon?: number | null
 }
 
 export function share(title: string, url?: string | null) {
-  Share.share({ message: url ? `${title}\n${url}` : title, url: url ?? undefined }).catch(() => {});
+  const msg = Platform.OS === 'ios' || !url ? title : `${title}\n${url}`;
+  Share.share(Platform.OS === 'ios' && url ? { message: msg, url } : { message: msg }).catch(() => {});
 }
 
 export function Btn({ label, icon, onPress, primary }: { label: string; icon: 'web' | 'route' | 'share'; onPress: () => void; primary?: boolean }) {
@@ -32,6 +33,7 @@ export function Btn({ label, icon, onPress, primary }: { label: string; icon: 'w
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
+      accessibilityLabel={label || { web: 'Website', route: 'Route', share: 'Teilen' }[icon]}
       style={({ pressed }) => [
         { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, height: 50, borderRadius: R, paddingHorizontal: 16 },
         primary ? { backgroundColor: C.red } : { backgroundColor: C.card, borderWidth: 1, borderColor: C.ink },
