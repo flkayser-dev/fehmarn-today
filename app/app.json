@@ -11,7 +11,9 @@
       "bundleIdentifier": "de.fehmarntoday.app",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
-      }
+      },
+      "appleTeamId": "NV8TWV6R65",
+      "buildNumber": "1"
     },
     "android": {
       "adaptiveIcon": {
