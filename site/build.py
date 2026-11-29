@@ -25,7 +25,9 @@ CATS = [
 FEHMARN = {"Fehmarn", "Burg", "Burgtiefe", "Burgstaaken", "Lemkenhafen", "Petersdorf", "Landkirchen", "Orth", "Puttgarden",
            "Avendorf", "Gammendorf", "Bannesdorf", "Gold", "Wulfen", "Westermarkelsdorf", "Katharinenhof", "Meeschendorf",
            "Strukkamp", "Klausdorf", "Sulsdorf", "Dänschendorf", "Vadersdorf", "Albertsdorf", "Presen", "Staberdorf", "Todendorf",
-           "Neue Tiefe", "Fehmarnsund", "Gahlendorf", "Lemkendorf", "Bisdorf", "Mummendorf", "Niendorf", "Altenteil"}
+           "Neue Tiefe", "Fehmarnsund", "Gahlendorf", "Lemkendorf", "Bisdorf", "Mummendorf", "Niendorf", "Altenteil",
+           "Vitzdorf", "Wenkendorf", "Sahrensdorf", "Hinrichsdorf", "Teschendorf", "Ostermarkelsdorf", "Marienleuchte", "Johannisberg",
+           "Blieschendorf", "Flügge", "Wallnau", "Kopendorf", "Schlagsdorf", "Bojendorf", "Gollendorf", "Püttsee"}
 FREE_RX = r"eintritt (ist )?(frei|kostenfrei|kostenlos)|freier eintritt|kostenlos|kostenfrei|ohne eintritt"
 
 def cat(e):
@@ -40,6 +42,7 @@ def town(e):
     if re.match(r"^(Am|Im|In|Der|Die|Das)\b", t):
         t = ""
     t = re.sub(r"\s*in Holstein", "", t).replace("Burg auf Fehmarn", "Burg")
+    t = re.sub(r"\s+auf Fehmarn$", "", t)
     if e["source"] == "fehmarn.de" and t == "":
         t = "Fehmarn"
     return t.strip() or "Ostholstein"
@@ -61,7 +64,7 @@ for e in DATA["events"]:
     events.append({
         "date": e["date"], "time": (e.get("time") or "").replace("–", " bis ").strip() or None,
         "title": title(e["title"]), "town": t, "venue": None,  # Prototyp: Regex-Venue zu unzuverlässig, später KI-Extraktion
-        "fehmarn": e["source"] == "fehmarn.de" or t in FEHMARN,
+        "fehmarn": t in FEHMARN,  # fehmarn.de listet auch Termine auf dem Festland (z. B. Eutin)
         "free": bool(re.search(FREE_RX, (e.get("description") or "").lower())),
         "url": e["url"], "source": e["source"], "cat": cat(e), "recurring": e.get("recurring"),
     })

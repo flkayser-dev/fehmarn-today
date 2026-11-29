@@ -2,7 +2,7 @@ import { Tabs } from 'expo-router';
 import { useMemo } from 'react';
 import { useData } from '../../lib/data';
 import { useFavs } from '../../lib/favs';
-import { IconCompass, IconHeart, IconMap, IconToday } from '../../lib/icons';
+import { IconCompass, IconHeart, IconMap } from '../../lib/icons';
 import { C, F } from '../../lib/theme';
 
 export default function TabLayout() {
@@ -22,8 +22,7 @@ export default function TabLayout() {
         tabBarStyle: { backgroundColor: C.card, borderTopColor: C.rule },
         tabBarLabelStyle: { fontFamily: F.semi, fontSize: 12 },
       }}>
-      <Tabs.Screen name="index" options={{ title: 'Termine', tabBarIcon: ({ color }) => <IconToday color={String(color)} /> }} />
-      <Tabs.Screen name="entdecken" options={{ title: 'Entdecken', tabBarIcon: ({ color }) => <IconCompass color={String(color)} /> }} />
+      <Tabs.Screen name="index" options={{ title: 'Fehmarn', tabBarIcon: ({ color }) => <IconCompass color={String(color)} /> }} />
       <Tabs.Screen name="karte" options={{ title: 'Karte', tabBarIcon: ({ color }) => <IconMap color={String(color)} /> }} />
       <Tabs.Screen
         name="merkliste"
