@@ -1,19 +1,43 @@
 {
- "generated": "2026-11-29T12:27:34",
+ "generated": "2026-11-30T14:18:03",
  "dupes_removed": 0,
  "errors": {},
- "new": 1,
+ "new": 6,
  "stats": {
-  "grossenbrode.de": {
-   "events": 10,
+  "Wochensuche": {
+   "events": 3,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 20,
+  "fehmarn.de": {
+   "events": 90,
+   "date": 100,
+   "time": 99,
+   "town": 96,
+   "venue": 0,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 65,
+   "date": 95,
+   "time": 94,
+   "town": 100,
+   "venue": 75,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 4,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 10,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -28,62 +52,24 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 91,
+  "heiligenhafen-touristik.de": {
+   "events": 19,
    "date": 100,
-   "time": 99,
-   "town": 96,
-   "venue": 0,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
-   "events": 47,
+   "events": 46,
    "date": 100,
    "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 3,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 76,
-   "date": 96,
-   "time": 95,
-   "town": 100,
-   "venue": 74,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 6,
-   "date": 100,
-   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
   }
  },
  "events": [
-  {
-   "source": "der reporter",
-   "title": "VHS-Kurse",
-   "date": "2026-11-06",
-   "dates_found": 4,
-   "time": "17:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Mensa",
-   "url": "https://www.der-reporter.de/neustadt/artikel/vhs-kurse-91",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Die Volkshochschule bietet folgende Kurse an: Freitag, 6. November, 17 Uhr Vortrag „Zwischen den Gedanken“ - die Kunst der Meditation mit Natalie Kruse in der Mensa des Küstengymnasiums. Montag, 9. November, 16 Uhr „Leichter durch den Alltag II“ mit Jennifer Dridiger im Seminar",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
   {
    "source": "der reporter",
    "title": "450 Gäste feiern das CLASSICAL BEAT-Festivalfinale in Travemünde",
@@ -212,20 +198,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Burnout kommt auf leisen Sohlen - Gewerbeverein lädt zum Netzwerkforum ein",
-   "date": "2026-11-19",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Weg",
-   "url": "https://www.der-reporter.de/neustadt/artikel/burnout-kommt-auf-leisen-sohlen-gewerbeverein-laedt-zum-netzwerkforum-ein",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Hoher Leistungsdruck, ständige Erreichbarkeit und wachsende Anforderungen gehören für viele Menschen längst zum Berufsalltag. Doch wann wird aus anhaltender Belastung eine echte Gefahr für die mentale Gesundheit? Und woran erkennt man, dass man auf dem Weg in einen Burnout ist?",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
    "title": "Kinder-Uni Stockelsdorf: So werden Verbrecher überführt",
    "date": "2026-11-21",
    "dates_found": 1,
@@ -237,20 +209,6 @@
    "description": "Stockelsdorf. Ein Fingerabdruck, eine Fußspur oder ein einzelnes Haar: Schon kleine Spuren können helfen, ein Verbrechen aufzuklären. Doch wie finden Kommissare heraus, was an einem Tatort geschehen ist? Was kann ein blauer Fleck verraten? Wie werden Fingerabdrücke genommen und Blutspuren gesichert?",
    "lnglat": null,
    "first_seen": "2026-11-19"
-  },
-  {
-   "source": "der reporter",
-   "title": "Ausstellung in der Stadtkirche Neustadt thematisiert sexualisierte Gewalt",
-   "date": "2026-11-21",
-   "dates_found": 4,
-   "time": "16:00",
-   "town": "Neustadt",
-   "venue": "Carola Moosbach",
-   "url": "https://www.der-reporter.de/neustadt/artikel/ausstellung-in-der-stadtkirche-neustadt-thematisiert-sexualisierte-gewalt",
-   "recurring": null,
-   "description": "Neustadt. Sexualisierte Gewalt hinterlässt tiefe Spuren. Vielen Betroffenen fällt es schwer, über ihre Erfahrungen zu sprechen. Einen Weg, das Schweigen zu durchbrechen, hat die Autorin Carola Moosbach im Schreiben gefunden. Ihre Texte stehen im Mittelpunkt der Ausstellung „Schweigemauern durchbrech",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -352,20 +310,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Heute: Adventsbasar der AWO-Strickgruppe",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "13:00–17:00",
-   "town": "Kellenhusen",
-   "venue": "Kellenhusen",
-   "url": "https://www.der-reporter.de/neustadt/artikel/heute-adventsbasar-der-awo-strickgruppe",
-   "recurring": null,
-   "description": "Kellenhusen. Am Samstag, 28. November, von 13 bis 17 Uhr findet ein weihnachtlicher Basar im „Diekhuus“ in Kellenhusen an der Promenade statt. Organisiert von der Strickgruppe der AWO Kellenhusen und in Zusammenarbeit mit dem Frauenkreis und dem DRK Kellenhusen wird eine große Auswahl an Gestricktem",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
    "title": "Stockelsdorfer Weihnachtszauber rund um die Kirche",
    "date": "2026-11-28",
    "dates_found": 2,
@@ -394,20 +338,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Schmuckaktion der Tannenbäume am Seebrückenvorplatz",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "13:00",
-   "town": "Pelzerhaken",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.der-reporter.de/neustadt/artikel/schmuckaktion-der-tannenbaeume-am-seebrueckenvorplatz",
-   "recurring": null,
-   "description": "Pelzerhaken. Am Samstag, 28. November, ab 13 Uhr lädt der Ortsbeirat Pelzerhaken ein, die Tannenbäume am Seebrückenvorplatz festlich zu schmücken. Es gibt Weihnachtskugeln zum Selbstbemalen und Glühwein. Der gesamte Erlös der Aktion kommt dem Kindervogelschießen Pelzerhaken sowie der Frühlings-Pflan",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
    "title": "Lebendiger Adventskalender",
    "date": "2026-11-28",
    "dates_found": 3,
@@ -422,76 +352,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Partyhits bei der Grömitzer Eiszeit",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "18:00–23:00",
-   "town": "Grömitz",
-   "venue": "Wiese",
-   "url": "https://www.der-reporter.de/neustadt/artikel/partyhits-bei-der-groemitzer-eiszeit",
-   "recurring": null,
-   "description": "Grömitz. Am Samstag, 28. November, verwandelt sich die Almhütte der Grömitzer Eiszeit auf der Wiese an der Uferstraße von 18 bis 23 Uhr in eine mitreißende Partylocation. DJ Sascha sorgt mit den verschiedensten Partyhits für beste Stimmung. Die Veranstaltung ist kostenfrei. (red)",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "Adventskonzert",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "17:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventskonzert-3",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Samstag, 28. November, um 17 Uhr lädt das Frauenvokalensemble Intonare aus Lübeck unter Leitung von Darko Bunderla zum Adventskonzert in die Stadtkirche ein. Unter dem Motto „Ave Maris Stella“ präsentiert das zwanzigköpfige Vokalensemble Auszüge aus seinem umfangreichen Adve",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "AWO Adventsnachmittag",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "14:00",
-   "town": "Schönwalde/Hansühn",
-   "venue": "Klönstuv",
-   "url": "https://www.der-reporter.de/neustadt/artikel/awo-adventsnachmittag",
-   "recurring": null,
-   "description": "Schönwalde/Hansühn. Am Samstag, dem 28. November um 14 Uhr laden die AWO-Ortsvereine Schönwalde und Hansühn zu einem Adventsnachmittag in der Klönstuv ein. Bei einem Kuchenbuffet werden Gedichte vorgetragen und Lieder zum Mitsingen eingestimmt, die Angelika Eger auf ihrem Akkordeon begleitet. Anmeld",
-   "lnglat": null,
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "der reporter",
-   "title": "Rock op Wiehnacht",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Kellenhusen ",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/rock-op-wiehnacht-4",
-   "recurring": null,
-   "description": "Kellenhusen . Der CDU-Ortsverband Kellenhusen lädt auch in diesem Jahr wieder zur traditionellen Veranstaltung „Rock op Wiehnacht“ ein. Am Samstag, 28. November, ab 18 Uhr wird der Garten des Kurhotels Steenbock, Schützenweg 2, erneut zum winterlichen Treffpunkt für Einheimische und Gäste. Mit Einbr",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Adventsmarkt",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "10:00–17:00",
-   "town": "Lensahn",
-   "venue": "Sportlerheim Lensahn",
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventsmarkt-2",
-   "recurring": null,
-   "description": "Lensahn. Am Samstag, 28. November, findet im Sportlerheim Lensahn, Jahnstraße, von 10 bis 17 Uhr ein großer Adventsmarkt mit ausschließlich handgemachten Arbeiten vieler Aussteller statt. Für das leibliche Wohl ist gesorgt. (red)",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
    "title": "Faszination Familienforschung: Ahnen finden mit modernen Techniken",
    "date": "2026-11-28",
    "dates_found": 2,
@@ -502,36 +362,6 @@
    "recurring": null,
    "description": "Eutin. In der Reihe der Genealogie-Seminare veranstaltet die Eutiner Landesbibliothek am Samstag, 28. November, von 14 bis 17 Uhr ein Seminar, das sowohl für Anfänger als auch für Fortgeschrittene geeignet ist. Faszination Familienforschung: Ahnen finden mit modernen Techniken bietet einen Überblick",
    "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Hochberg Flohmarkt",
-   "title": "Flohmarkt CITTI-PARK Flensburg",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": null,
-   "town": "Flensburg",
-   "venue": "CITTI-PARK",
-   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=2829",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "region": "außerhalb",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Hochberg Flohmarkt",
-   "title": "Flohmarkt hagebau Lübeck",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": null,
-   "town": "Lübeck",
-   "venue": "hagebau",
-   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=2811",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "region": "Nachbar (HL)",
    "first_seen": "2026-11-17"
   },
   {
@@ -550,34 +380,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Dat Kreativmärktchen",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Sierksdorf",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/dat-kreativmaerktchen-1",
-   "recurring": null,
-   "description": "Sierksdorf. Auch in diesem Jahr lädt Dat Reethuus - Eventlocation Wintershagen, Gutshof 9, zum Adventsmarkt ein. Am Samstag und Sonntag, 28. und 29. November, jeweils von 11 bis 17 Uhr verwandelt sich die Eventlocation in einen Treffpunkt für alle, die das Besondere lieben und Freude an handgefertig",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Adventssingen in St. Katharinen",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "17:00",
-   "town": "Lensahn",
-   "venue": "Kirchenmusik Lensahn",
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventssingen-in-st-katharinen-1",
-   "recurring": null,
-   "description": "Lensahn. Am ersten Adventssonntag, 29. November, um 17 Uhr lädt die evangelische Kirchengemeinde Lensahn in die Katharinenkirche zum traditionellen Adventssingen ein. Alte und neue Weihnachtslieder, bekannte und weniger vertraute Melodien erwarten Besucherinnen und Besucher, die sich hörend und sing",
-   "lnglat": null,
-   "first_seen": "2026-11-19"
-  },
-  {
-   "source": "der reporter",
    "title": "Vorweihnachtliches Musizieren",
    "date": "2026-11-29",
    "dates_found": 1,
@@ -589,104 +391,6 @@
    "description": "Oldenburg in Holstein. Am Sonntag, dem 29. November um 15 Uhr lädt die Kreismusikschule Ostholstein zum Vorweihnachtlichen Musizieren in die St.-Johannis-Kirche Oldenburg ein. Alle Musikfreundinnen und Musikfreunde sind zu einem stimmungsvollen Nachmittag eingeladen. In der Kirche erwartet die Besuc",
    "lnglat": null,
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Adventskonzert voller Lieblingsmelodien",
-   "date": "2026-11-29",
-   "dates_found": 2,
-   "time": "15:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventskonzert-voller-lieblingsmelodien",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Auf zahlreiche Auftritte und viele schöne musikalische Erlebnisse können die Akkordeonspielerinnen und Akkordeonspieler der Ostseekrabben zurückblicken. Auch in diesem Jahr möchten sie ihr Publikum wieder mit einem abwechslungsreichen Adventskonzert begeistern. Ein besonderer A",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Herrenhauskonzerte: „Traditional Old Merry Tale Jazzband“ wieder dabei",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "17:00",
-   "town": "Stockelsdorf",
-   "venue": "Stockelsdorfer Herrenhaus",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/herrenhauskonzerte-traditional-old-merry-tale-jazzband-wieder-dabei",
-   "recurring": null,
-   "description": "Stockelsdorf. Am Sonntag, dem 29. November findet um 17 Uhr im Stockelsdorfer Herrenhaus, Dorfstraße 7 (erstes Obergeschoss, Zugang nicht barrierefrei) ein Jazzkonzert mit der „Traditional Old Merry Tale Jazzband“ statt. 1957 gegründet, zählt die Traditional Old Merry Tale Jazzband seit nunmehr 69 J",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Flohmarkt in der Großsporthalle der Inselschule ",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "11:00–15:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/flohmarkt-in-der-grosssporthalle-der-inselschule",
-   "recurring": null,
-   "description": "Großer Flohmarkt mit über 70 Ständen für Groß und Klein - für jeden was dabei.",
-   "lnglat": "11.2021993,54.4384883",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "29 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Gospelchristmas \"When Love Came Down\"",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "18:00–19:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/gospelchristmas-when-love-came-down",
-   "recurring": null,
-   "description": "Am 29. November 2026 gospelt es wieder sehr, wenn der Gospelchor und die Band \"Fire & Soul\" die St.-Nikolai-Kirche zum Klingen und Swingen bringen.",
-   "lnglat": "11.19629,54.43605",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Handarbeitsbasar",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Heiligenhafen",
-   "venue": "Eichholzweg 100, Pavillon im Ostsee-Ferienpark",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=103103&secraternr=1372738",
-   "recurring": null,
-   "description": "Basar mit Handarbeiten im Pavillon im Ostsee-Ferienpark.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Adventskonzert mit dem Feuerbach Quartett",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Kultur Gut Hasselburg",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/218649/stammdaten/adventskonzert-mit-dem-feuerbach-quartett",
-   "recurring": null,
-   "description": "Adventskonzert mit dem Feuerbach Quartett, Klassik und Pop, auf Kultur Gut Hasselburg.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "der reporter",
@@ -743,6 +447,20 @@
    "description": "Du suchst nach einer besonderen Urlaubserinnerung oder einem persönlichen Mitbringsel für Familie und Freunde? Dann bist du bei uns genau richtig!\n\nIn LemkenHafen kannst du während unserer Öffnungszeiten ganz ohne Anmeldung kreativ werden. Gestalte dein eigenes Armband, eine Kette, einen Schlüsselan",
    "lnglat": "11.0890163,54.4464411",
    "first_seen": "2026-11-29"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-11-30",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "28 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "fehmarn.de",
@@ -1277,6 +995,20 @@
    "dates_found": 1,
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "der reporter",
+   "title": "Winterzauber-Frühstück",
+   "date": "2026-12-05",
+   "dates_found": 2,
+   "time": "09:30",
+   "town": "Kellenhusen",
+   "venue": "Tourist-Information",
+   "url": "https://www.der-reporter.de/neustadt/artikel/winterzauber-fruehstueck",
+   "recurring": null,
+   "description": "Kellenhusen. Am Samstag, 5. Dezember, lädt die Gemeinde Kellenhusen alle Einheimischen zum Winterzauber-Frühstück ins Diekhuus ein. Nach der gelungenen Premiere im vergangenen Jahr gehört das gemeinsame Frühstück nun fest zur Veranstaltungsreihe „Wintertied“. Ab 9.30 Uhr wird der Saal des Diekhuus z",
+   "lnglat": null,
+   "first_seen": "2026-11-30"
   },
   {
    "source": "der reporter",
@@ -1831,6 +1563,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Wintermarkt auf Hof Johannisberg",
+   "date": "2026-12-11",
+   "dates_found": 1,
+   "time": "14:00–22:00",
+   "town": "Fehmarn OT Johannisberg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/wintermarkt-auf-hof-johannisberg-3",
+   "recurring": "2 weitere Termine",
+   "description": "Wintermarkt auf Hof Johannisberg mit lokalen Labels, Musik und FELDLER Drinks",
+   "lnglat": "11.1789251,54.501349",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Soundbath & Meditation",
    "date": "2026-12-11",
    "dates_found": 1,
@@ -2068,20 +1814,6 @@
    "description": "",
    "lnglat": null,
    "region": "außerhalb",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtslieder-Singen",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "15:00–16:15",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtslieder-singen-1",
-   "recurring": null,
-   "description": "Die evangelisch-lutherischen Gemeinden Burg und Landkirchen laden alle Singbegeisterten zum diesjährigen Weihnachtsliedersingen ein. Es darf kräftig in die bekannten und beliebten Advents- und Weihnachtslieder mit eingestimmt werden.",
-   "lnglat": "11.19629,54.43605",
    "first_seen": "2026-11-17"
   },
   {
@@ -2323,6 +2055,20 @@
    "description": "Nächtliche Bernsteinsuche mit UV-Licht am Strand.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "der reporter",
+   "title": "Kalte Tage, warme Begegnungen: Neustädter Wintertreff bringt Leben auf den Marktplatz",
+   "date": "2026-12-23",
+   "dates_found": 1,
+   "time": "15:00–20:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Neustädter Marktplatz",
+   "url": "https://www.der-reporter.de/neustadt/artikel/kalte-tage-warme-begegnungen-neustaedter-wintertreff-bringt-leben-auf-den-marktplatz",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Es wurde erfolgreich „angepunscht“ am vergangenen Donnerstagnachmittag auf dem Neustädter Marktplatz und viele waren der Einladung des Gewerbevereins und des Stadtmarketings gefolgt, um sich im weihnachtlich geschmückten Zelt zu treffen und auf eine besinnliche, gesellige und s",
+   "lnglat": null,
+   "first_seen": "2026-11-30"
   },
   {
    "source": "fehmarn.de",
@@ -3037,6 +2783,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "source": "der reporter",
+   "title": "Erste Hilfe Auffrischungskurse für Senioren",
+   "date": "2027-01-13",
+   "dates_found": 2,
+   "time": "15:00",
+   "town": "Lensahn",
+   "venue": "Lensahn",
+   "url": "https://www.der-reporter.de/neustadt/artikel/erste-hilfe-auffrischungskurse-fuer-senioren",
+   "recurring": null,
+   "description": "Lensahn. Unter dem Motto „Dafür ist man nie zu alt“ bietet der DRK Ortsverein Lensahn einen Erste Hilfe Auffrischungskurs an. Wenn ein Mensch in Not gerät, sollte man Erste Hilfe leisten. Aber wer weiß noch, was zu tun ist, wenn jemand bewusstlos wird und nicht mehr ansprechbar ist, jemand eine Wund",
+   "lnglat": null,
+   "first_seen": "2026-11-30"
+  },
+  {
    "source": "luebecker-bucht-ostsee.de",
    "title": "Fackelwanderung in Haffkrug",
    "date": "2027-01-15",
@@ -3581,6 +3341,20 @@
    "description": "Action pur auf dem Wasser\nNicht nur für Profies, auch Amateursurfer sind herzlich willkommen zu der Formel 1 des Surfens",
    "lnglat": "11.05097,54.44752",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Fehmarn-Marathon",
+   "date": "2027-09-04",
+   "dates_found": 1,
+   "time": "08:00–15:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fehmarn-marathon-3",
+   "recurring": null,
+   "description": "Marathon\nHalbmarathon",
+   "lnglat": "11.218222,54.4407295",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "fehmarn.de",
