@@ -2,6 +2,7 @@ name: Täglich aktualisieren
 
 on:
   schedule:
+    - cron: "17 23 * * *"  # kurz nach Mitternacht deutscher Zeit, damit "heute" stimmt (GitHub startet oft Stunden später)
     - cron: "30 3 * * *"   # 4:30 Uhr (Winter) / 5:30 Uhr (Sommer) deutscher Zeit
   workflow_dispatch:        # von Hand starten
 

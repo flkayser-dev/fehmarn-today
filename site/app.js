@@ -1,7 +1,12 @@
 // PROTOTYP: Kalender-Logik für Fehmarn Today. Ohne JavaScript bleiben die Kacheln von heute stehen.
 (() => {
   const EV = JSON.parse(document.getElementById('events-data').textContent);
-  const TODAY = document.querySelector('.hero time[datetime]').getAttribute('datetime');
+  const heroTime = document.querySelector('.hero time[datetime]');
+  const BUILT = heroTime.getAttribute('datetime');
+  // Die Seite wird einmal am Tag gebaut, der Lauf kann sich aber verspäten. Heute = Datum in Berlin, nie vor dem Baudatum.
+  let berlin = BUILT;
+  try { berlin = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (_) { /* alter Browser: Baudatum */ }
+  const TODAY = /^\d{4}-\d{2}-\d{2}$/.test(berlin) && berlin > BUILT ? berlin : BUILT;
   const WD = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'];
   const MO = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
   const CAT_ORDER = ['Märkte', 'Musik & Bühne', 'Kinder & Familie', 'Draußen & Führungen', 'Kurse & Workshops', 'Sonstiges'];
@@ -20,6 +25,20 @@
   const BAR_DAYS = 7;
   const tn = (n) => `${n} ${n === 1 ? 'Termin' : 'Termine'}`;
   const satFrom = (s) => { const wd = wdIdx(s); return wd === 6 ? addDays(s, 6) : addDays(s, 5 - wd); }; // sonntags: das kommende Wochenende, wie oben in der Startkachel
+
+  if (TODAY !== BUILT) { // Seite ist älter als heute: Datum und Startkacheln selbst nachziehen
+    const d = parse(TODAY);
+    heroTime.setAttribute('datetime', TODAY);
+    heroTime.textContent = `${WD[wdIdx(TODAY)]}, ${d.getDate()}. ${MO[d.getMonth()]}`;
+    const nIn = (a, b) => EV.filter((e) => e.date >= a && e.date <= b).length;
+    const sat = satFrom(TODAY);
+    const counts = { today: nIn(TODAY, TODAY), tomorrow: nIn(addDays(TODAY, 1), addDays(TODAY, 1)),
+      weekend: nIn(sat < TODAY ? TODAY : sat, addDays(sat, 1)), week: nIn(TODAY, addDays(TODAY, 6)) };
+    document.querySelectorAll('.quick-tile[data-range]').forEach((a) => {
+      const n = a.querySelector('.quick-n'); const r = a.dataset.range;
+      if (n && r in counts) n.textContent = counts[r];
+    });
+  }
 
   const count = (list, key) => list.reduce((m, e) => (m.set(e[key], (m.get(e[key]) || 0) + 1), m), new Map());
   const townSel = $('#f-town');
