@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T14:18:03",
+ "generated": "2026-12-01T21:53:49",
  "dupes_removed": 0,
  "errors": {},
- "new": 6,
+ "new": 8,
  "stats": {
   "Wochensuche": {
    "events": 3,
@@ -13,7 +13,7 @@
    "url": 100
   },
   "fehmarn.de": {
-   "events": 90,
+   "events": 93,
    "date": 100,
    "time": 99,
    "town": 96,
@@ -21,19 +21,11 @@
    "url": 100
   },
   "der reporter": {
-   "events": 65,
-   "date": 95,
-   "time": 94,
+   "events": 58,
+   "date": 97,
+   "time": 97,
    "town": 100,
-   "venue": 75,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 4,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
+   "venue": 76,
    "url": 100
   },
   "grossenbrode.de": {
@@ -52,16 +44,24 @@
    "venue": 100,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 19,
+  "luebecker-bucht-ostsee.de": {
+   "events": 45,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 46,
+  "Hochberg Flohmarkt": {
+   "events": 4,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 19,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -111,76 +111,6 @@
    "description": "Scharbeutz. Mit einem Pre-Opening für geladene Gäste hat die Eiswelt Scharbeutz am Freitag, dem 13. November 2026, im Kurpark den Auftakt zur Saison 2026/27 gefeiert. Die nach Angaben der Tourismus-Agentur Lübecker Bucht größte mobile Eisbahn Deutschlands geht damit in ihre dritte Saison in dieser G",
    "lnglat": null,
    "first_seen": "2026-11-18"
-  },
-  {
-   "source": "der reporter",
-   "title": "Am Freitag: Laternenumzug der Feuerwehr Offendorf",
-   "date": "2026-11-13",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Offendorf",
-   "venue": null,
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/am-freitag-laternenumzug-der-feuerwehr-offendorf",
-   "recurring": null,
-   "description": "Offendorf. Die Freiwillige Feuerwehr Offendorf lädt am Freitag, dem 13. November 2026, zum traditionellen Laternenumzug ein. Die Veranstaltung beginnt bereits ab 16 Uhr auf dem Zeltplatz Offendorf am Sahlredder, wo die Besucher mit Grillwurst, Pommes, warmem Punsch und weiteren Leckereien begrüßt we",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Wieder Dahlien­buddeln beim Umweltbeirat",
-   "date": "2026-11-13",
-   "dates_found": 1,
-   "time": "14:00",
-   "town": "Bad Schwartau",
-   "venue": "Herbst",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/wieder-dahlienbuddeln-beim-umweltbeirat",
-   "recurring": null,
-   "description": "Bad Schwartau. Es ist schon eine schöne Tradition, wenn der Umweltbeirat Bad Schwartau zusammen mit der Stadt zum Dahlienbuddeln im städtischen Kurpark einlädt. Aus den Blumenrabatten werden im Herbst alljährlich die Dahlienknollen ausgebuddelt. Interessierte können sich auch diesmal wieder Knollen ",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Die EISWELT SCHARBEUTZ startet in die neue Wintersaison",
-   "date": "2026-11-14",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Scharbeutz",
-   "venue": "Eröffnungsvormittag",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/die-eiswelt-scharbeutz-startet-in-die-neue-wintersaison",
-   "recurring": null,
-   "description": "Scharbeutz. Kostenloses Eislaufen am Eröffnungsvormittag, eine spektakuläre Eislaufshow um 15 Uhr und zahlreiche Neuerungen auf rund 3.000 Quadratmetern Eisfläche: Die Eiswelt Scharbeutz präsentiert von HOLIDAY ON ICE lädt zum winterlichen Eisvergnügen an der Ostsee ein. Am Samstag, dem 14. November",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Kirche und Grundschüler laden zum Erlebnistag ein",
-   "date": "2026-11-15",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Ratekau",
-   "venue": "Ev",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/kirche-und-grundschueler-laden-zum-erlebnistag-ein",
-   "recurring": null,
-   "description": "Ratekau. Am Sonntag, dem 15. November 2026, von 15 bis 17 Uhr laden Célestine Czapnik, Vikarin der Ev.-luth. Kirchengemeinde Ratekau, und die Kinder der Klasse 4b der Grundschule Ratekau zu einem „Tag der offenen Tür“ in die Feldsteinkirche ein. In den vergangenen Wochen haben die Kinder gemeinsam d",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Ein Abend für Frauen: Gemeinsam einsam in der Bücherei",
-   "date": "2026-11-17",
-   "dates_found": 1,
-   "time": "18:00–21:00",
-   "town": "Ratekau",
-   "venue": "Abend",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/ein-abend-fuer-frauen-gemeinsam-einsam-in-der-buecherei",
-   "recurring": null,
-   "description": "Ratekau. Gemeinsam ist es schöner: Ein Abend in der Bücherei für Frauen, die mit anderen Frauen ins Gespräch kommen möchten. Ein Monat für mehr Miteinander, dass ist das Motto des Deutschen Bibliotheksverband (dbv) und des Bundesministeriums für Bildung, Familie, Senioren, Frauen und Jugend (BMBFSFJ",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -394,104 +324,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Offenes Weihnachtssingen für Jung und Alt",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Lebensende",
-   "url": "https://www.der-reporter.de/neustadt/artikel/offenes-weihnachtssingen-fuer-jung-und-alt",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Der ambulante Hospizdienst Neustadt, Beistand am Lebensende, möchte mit den Bürgern und dem Dana Ostsee-Seniorenresidenz-Chor, unter der Leitung von Sergi Bezrukov, mit einem „offenen Weihnachtssingen“ die Adventszeit musikalisch einläuten. Dazu wird am Montag, 30. November, um",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "DRK-Blutspendetermin",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": "16:00–19:30",
-   "town": "Grube",
-   "venue": "Grube",
-   "url": "https://www.der-reporter.de/neustadt/artikel/drk-blutspendetermin-74",
-   "recurring": null,
-   "description": "Grube. Der DRK Ortsverein Grube lädt zusammen mit dem DRK-Blutspendedienst Nord-Ost am Montag, 30. November, von 16 bis 19.30 Uhr, zum Blutspenden in das Haus des Gastes, Wenddorf 1, ein. Wenn möglich, bitte anmelden unter terminreservierung.blutspende-nordost.de oder unter Tel. 0800/1194911. Für da",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "HSV-Ausstellung „Ins rechte Licht gerückt“ kommt in die Stadtbücherei",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": null,
-   "town": "Neustadt in Holstein",
-   "venue": "Umfeld",
-   "url": "https://www.der-reporter.de/neustadt/artikel/hsv-ausstellung-ins-rechte-licht-gerueckt-kommt-in-die-stadtbuecherei",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Fußball steht für Gemeinschaft und Zusammenhalt. Doch auch im Umfeld des Sports haben Rassismus, Ausgrenzung und rechtsextreme Ideologien eine Geschichte. Die Ausstellung „Ins rechte Licht gerückt - Der Einfluss von rechts auf die HSV-Fanszene der 1980er Jahre“ beleuchtet diese",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Perlenzauber LemkenHafen KreativWerk",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": "14:00–15:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/perlenzauber-lemkenhafen-kreativwerk",
-   "recurring": null,
-   "description": "Du suchst nach einer besonderen Urlaubserinnerung oder einem persönlichen Mitbringsel für Familie und Freunde? Dann bist du bei uns genau richtig!\n\nIn LemkenHafen kannst du während unserer Öffnungszeiten ganz ohne Anmeldung kreativ werden. Gestalte dein eigenes Armband, eine Kette, einen Schlüsselan",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "28 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Achtsamkeitsmeditation",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": "17:00–17:45",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
-   "recurring": "4 weitere Termine",
-   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Riesen-Adventskalender 2026",
-   "date": "2026-11-30",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Stadt Neustadt in Holstein",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": "17 weitere Termine",
-   "description": "Riesen-Adventskalender: an Werktagen öffnet um 18 Uhr ein neues Türchen in der Stadt. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "der reporter",
    "title": "Adventliche Klänge mit „Acappella4you“",
    "date": "2026-12-01",
    "dates_found": 1,
@@ -589,6 +421,20 @@
    "first_seen": "2026-11-25"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-01",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "27 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "der reporter",
    "title": "Häkelgruppe sucht Verstärkung",
    "date": "2026-12-02",
@@ -667,7 +513,7 @@
    "town": "Fehmarn OT Vitzdorf",
    "venue": null,
    "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "4 weitere Termine",
+   "recurring": "56 weitere Termine",
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-11-26"
@@ -841,6 +687,20 @@
    "description": "Vorlesezeit für Kinder in der Stadtbücherei.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "der reporter",
+   "title": "Mit kleinen Geschenken Gutes für Katzen tun",
+   "date": "2026-12-04",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "Katzenklappe Notfallkatzen",
+   "url": "https://www.der-reporter.de/oldenburg/artikel/mit-kleinen-geschenken-gutes-fuer-katzen-tun",
+   "recurring": null,
+   "description": "Oldenburg in Holstein. Der Tierschutzverein Katzenklappe Notfallkatzen / Streunerhilfe Oldenburg ist am Freitag, 4. Dezember, beim Weihnachtstreff in Oldenburg mit einem eigenen Stand dabei. Dort gibt es allerlei Schönes und Selbstgemachtes zu entdecken: liebevoll gestaltete Weihnachtsdekoration, se",
+   "lnglat": null,
+   "first_seen": "2026-12-01"
   },
   {
    "source": "der reporter",
@@ -1054,20 +914,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Appeltown Washboard Worms gastieren im Bürgerhaus",
-   "date": "2026-12-05",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Ahrensbök",
-   "venue": "Mittelpunkt",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/appeltown-washboard-worms-gastieren-im-buergerhaus",
-   "recurring": null,
-   "description": "Ahrensbök. Plattdeutsche Gassenhauer, irische Folklore und eine ordentliche Portion Rock’n’Roll: Am Samstag, dem 5. Dezember 2026, bringen die Appeltown Washboard Worms ab 19 Uhr das Bürgerhaus Ahrensbök zum Klingen. Die sechsköpfige Band serviert den Besucherinnen und Besuchern einen ebenso schwung",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
    "title": "Bidla Buh verabschiedet sich von Neustadt",
    "date": "2026-12-05",
    "dates_found": 1,
@@ -1077,6 +923,20 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-advent-advent-der-kaktus-brennt",
    "recurring": null,
    "description": "Neustadt. Vier Mal begeisterte das Musik-Comedy-Trio Bidla Buh bereits das Publikum im Neustädter Theatersaal. Am Samstag, dem 5. Dezember, um 20 Uhr stehen die drei Hamburger ein letztes Mal auf der Bühne in Neustadt. Nach 28 gemeinsamen Jahren verabschiedet sich das preisgekrönte Trio mit einer Ab",
+   "lnglat": null,
+   "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "Appeltown Washboard Worms gastieren im Bürgerhaus",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "19:00",
+   "town": "Ahrensbök",
+   "venue": "Mittelpunkt",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/appeltown-washboard-worms-gastieren-im-buergerhaus",
+   "recurring": null,
+   "description": "Ahrensbök. Plattdeutsche Gassenhauer, irische Folklore und eine ordentliche Portion Rock’n’Roll: Am Samstag, dem 5. Dezember 2026, bringen die Appeltown Washboard Worms ab 19 Uhr das Bürgerhaus Ahrensbök zum Klingen. Die sechsköpfige Band serviert den Besucherinnen und Besuchern einen ebenso schwung",
    "lnglat": null,
    "first_seen": "2026-11-17"
   },
@@ -1103,7 +963,7 @@
    "town": "Fehmarn OT Vitzdorf",
    "venue": null,
    "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
-   "recurring": "3 weitere Termine",
+   "recurring": "55 weitere Termine",
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-11-29"
@@ -1117,7 +977,7 @@
    "town": "Fehmarn OT Vitzdorf",
    "venue": null,
    "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
-   "recurring": "3 weitere Termine",
+   "recurring": "55 weitere Termine",
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-11-29"
@@ -1464,6 +1324,20 @@
    "first_seen": "2026-11-21"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2026-12-07",
+   "dates_found": 1,
+   "time": "17:00–17:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
+   "recurring": "3 weitere Termine",
+   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "der reporter",
    "title": "Senioren-Adventsfeier",
    "date": "2026-12-08",
@@ -1490,6 +1364,20 @@
    "description": "Grömitz. Der Tourismus-Service Grömitz lädt am Dienstag, 8. Dezember, ab 17 Uhr, zum Grömitzer Tourismusabend in den Dünenwelten ein. Das Jahr 2026 neigt sich dem Ende zu und die Planungen für das Jahr 2027 laufen auf Hochtouren. Auf dem Tourismusabend möchte der Tourismus-Service Grömitz allen Part",
    "lnglat": null,
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Jahresabschluss-Event im DB-Infocenter",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": "13:00–18:00",
+   "town": "Burg auf Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/jahresabschluss-event-im-db-infocenter",
+   "recurring": null,
+   "description": "Das DB-Projekt Schienenanbindung der Festen Fehmarnbeltquerung lädt zum Jahresabschluss-Event im Infocenter auf Fehmarn ein. Kommen Sie vorbei, lauschen Sie spannenden Impulsvorträgen und nutzen Sie die Gelegenheit, bei Kaffee und Keksen mit dem Team ins Gespräch zu kommen.",
+   "lnglat": "11.1822979,54.4481313",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "fehmarn.de",
@@ -1817,6 +1705,20 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Weihnachtslieder-Singen",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "15:00–16:15",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtslieder-singen-1",
+   "recurring": null,
+   "description": "Die evangelisch-lutherischen Gemeinden Burg und Landkirchen laden alle Singbegeisterten zum diesjährigen Weihnachtsliedersingen ein. Es darf kräftig in die bekannten und beliebten Advents- und Weihnachtslieder mit eingestimmt werden.",
+   "lnglat": "11.19629,54.43605",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "heiligenhafen-touristik.de",
    "title": "Konzert: Gospel-Christmas",
    "date": "2026-12-13",
@@ -2043,6 +1945,20 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "fehmarn.de",
+   "title": "FEHMARN SINGT",
+   "date": "2026-12-20",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fehmarn-singt",
+   "recurring": null,
+   "description": "Die Bürgerstiftung Fehmarn und das Xmas-Trio (Lukas Johannsen, Helge Keipert undNina-Maria Seifert) laden zum großen gemeinsamen Weihnachtssingen ein.",
+   "lnglat": "11.19694,54.43929",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "luebecker-bucht-ostsee.de",
    "title": "Der Strand leuchtet - eine Schwarzlichtexkursion am Strand (Scharbeutz)",
    "date": "2026-12-22",
@@ -2055,6 +1971,20 @@
    "description": "Nächtliche Bernsteinsuche mit UV-Licht am Strand.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "der reporter",
+   "title": "Vom 1. bis 23. Dezember: Lebendiger Adventskalender",
+   "date": "2026-12-23",
+   "dates_found": 23,
+   "time": "17:30",
+   "town": "Niendorf/Ostsee",
+   "venue": "Niendorf",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/vom-1-bis-23-dezember-lebendiger-adventskalender",
+   "recurring": null,
+   "description": "Niendorf/Ostsee. Auch in diesem Jahr hat der Niendorfer Dorfvorstand wieder den lebendigen Adventskalender organisiert. „In der hektischen Vorweihnachtszeit wollen wir uns in Niendorf unter Nachbarn, Freunden und Bekannten zu einem gemütlichen und besinnlichen Beisammensein treffen,“ so Kerstin Wolt",
+   "lnglat": null,
+   "first_seen": "2026-12-01"
   },
   {
    "source": "der reporter",
@@ -2111,6 +2041,20 @@
    "description": "Andacht für kleine Kinder mit Kuscheltier an Heiligabend.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Bosche erzählt - Eine Weihnachtsgeschichte",
+   "date": "2026-12-25",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Burg a.F.",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/bosche-erzaehlt-eine-weihnachtsgeschichte-2",
+   "recurring": null,
+   "description": "Burg a.F.: Am Freitag den 25.12. um 17:00 Uhr kommt Gerhard P. Bosche wieder nach Burg a.F.. Dieses Mal in das „Haus im Stadtpark“ in die Schleswig-Holstein-Stube. Er hat seine Bearbeitung von Charles Dickens „Eine Weihnachtsgeschichte“ im Gepäck.  VVK: 7-14J. 10,00€ / Erw. 15,00€, Sonnenseiten Inse",
+   "lnglat": "",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
@@ -3397,20 +3341,6 @@
    "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
    "lnglat": null,
    "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Neuer Zugführer der Feuerwehr Grömitz gewählt",
-   "date": null,
-   "dates_found": 0,
-   "time": null,
-   "town": "Grömitz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/neuer-zugfuehrer-der-feuerwehr-groemitz-gewaehlt",
-   "recurring": null,
-   "description": "Grömitz. Knapp 40 Kameradinnen und Kameraden konnte Ortswehrführer Jacob Revenstorf am Freitag zur Mitgliederversammlung im Gerätehaus Am Schoor begrüßen. Im Mittelpunkt des Abends stand die Wahl eines Zugführers. Pascal Holm wurde einstimmig von der Versammlung gewählt. Er folgt damit auf Jan Boldt",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
