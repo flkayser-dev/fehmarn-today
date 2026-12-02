@@ -1,31 +1,23 @@
 {
- "generated": "2026-12-01T21:53:49",
+ "generated": "2026-12-02T18:23:34",
  "dupes_removed": 0,
  "errors": {},
- "new": 8,
+ "new": 23,
  "stats": {
-  "Wochensuche": {
-   "events": 3,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "fehmarn.de": {
    "events": 93,
-   "date": 100,
-   "time": 99,
-   "town": 96,
+   "date": 99,
+   "time": 98,
+   "town": 95,
    "venue": 0,
-   "url": 100
+   "url": 99
   },
-  "der reporter": {
-   "events": 58,
-   "date": 97,
-   "time": 97,
+  "Hochberg Flohmarkt": {
+   "events": 4,
+   "date": 100,
+   "time": 0,
    "town": 100,
-   "venue": 76,
+   "venue": 100,
    "url": 100
   },
   "grossenbrode.de": {
@@ -36,8 +28,8 @@
    "venue": 100,
    "url": 100
   },
-  "timmendorfer-strand.de": {
-   "events": 1,
+  "heiligenhafen-touristik.de": {
+   "events": 19,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -52,16 +44,24 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 4,
-   "date": 100,
-   "time": 0,
+  "der reporter": {
+   "events": 75,
+   "date": 97,
+   "time": 97,
    "town": 100,
-   "venue": 100,
+   "venue": 72,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 19,
+  "Wochensuche": {
+   "events": 31,
+   "date": 100,
+   "time": 16,
+   "town": 100,
+   "venue": 10,
+   "url": 100
+  },
+  "timmendorfer-strand.de": {
+   "events": 1,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -70,6 +70,20 @@
   }
  },
  "events": [
+  {
+   "source": "der reporter",
+   "title": "Adventsliedersingen",
+   "date": "2026-11-05",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Stadtkirche Neustadt",
+   "url": "https://www.der-reporter.de/neustadt/artikel/adventsliedersingen-2",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Samstag, 5. November, findet um 16 Uhr das traditionelle Adventsliedersingen in der Stadtkirche Neustadt statt. Besucherinnen und Besucher dürfen sich auf alte und neue Advents- und Weihnachtslieder zum Mitsingen freuen. Lena Sonntag führt musikalisch durch den Nachmittag un",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
   {
    "source": "der reporter",
    "title": "450 Gäste feiern das CLASSICAL BEAT-Festivalfinale in Travemünde",
@@ -324,20 +338,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Adventliche Klänge mit „Acappella4you“",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Hospitalkirche",
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventliche-klaenge-mit-acappella4you-1",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Dienstag, 1. Dezember, um 19 Uhr gestaltet das Neustädter Vokalensemble „Acappella4you“ zusammen mit Pastor Andreas Wackernagel in der Hospitalkirche am Neustädter Hafen eine musikalische Adventsandacht. Mona Klempnow - Sopran, Judith Ibrügger - Sopran, Johanna Groß - Alt, L",
-   "lnglat": null,
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "der reporter",
    "title": "AWO Spielenachmittag",
    "date": "2026-12-01",
    "dates_found": 1,
@@ -352,20 +352,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Vogelexkursion der Arten-Scouts",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Neustädter Binnenwasser",
-   "url": "https://www.der-reporter.de/neustadt/artikel/vogelexkursion-der-arten-scouts",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Dienstag, 1. Dezember, laden die Arten-Scouts von 15 bis 17 Uhr alle 12- bis 20-Jährigen zu einer Vogelexkursion am Neustädter Binnenwasser ein. Bei einem kleinen Spaziergang am Ufer gehen die Teilnehmenden mit Ferngläsern und Bestimmungsbüchern auf die Suche nach den gefied",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
    "title": "Anzeige: Abendführung durch die Ausstellung „Eutin zieht blank“",
    "date": "2026-12-01",
    "dates_found": 1,
@@ -377,76 +363,6 @@
    "description": "Eutin. Am Dienstag, 1. Dezember um 18 Uhr findet im Dachgeschoss des Ostholstein-Museums eine Abendführung durch die Ausstellung „Eutin zieht blank“ statt. Bei der Führung werden die Vielfalt der aus Privatbesitz stammenden Leihgaben und die spannende Bandbreite von Aktdarstellungen in der Kunstgesc",
    "lnglat": null,
    "first_seen": "2026-11-19"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": "6 weitere Termine",
-   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
-   "lnglat": "11.1944988,54.4362296",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
-   "recurring": "6 weitere Termine",
-   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Damensauna",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/damensauna",
-   "recurring": "3 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "27 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "der reporter",
@@ -489,6 +405,20 @@
    "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
    "lnglat": "11.0179389,54.4901715",
    "first_seen": "2026-11-29"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-02",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "26 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -676,6 +606,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-03",
+   "dates_found": 1,
+   "time": "11:00–11:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": "5 weitere Termine",
+   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
+   "lnglat": "11.1944988,54.4362296",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Qigong",
    "date": "2026-12-03",
    "dates_found": 1,
@@ -687,20 +631,6 @@
    "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
    "lnglat": "11.0913506,54.4962621",
    "first_seen": "2026-11-27"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Nachts im Museum",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "19:00–20:00",
-   "town": "Eutin",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/nachts-im-museum",
-   "recurring": "1 weiterer Termin",
-   "description": "mit Museumspädagogin Esther Dörrhöfer",
-   "lnglat": "10.6183126,54.1376552",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "heiligenhafen-touristik.de",
@@ -914,6 +844,118 @@
   },
   {
    "source": "der reporter",
+   "title": "Kinderdisco auf dem Marktplatz",
+   "date": "2026-12-05",
+   "dates_found": 2,
+   "time": "14:00–17:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Neustädter Wintertreff",
+   "url": "https://www.der-reporter.de/neustadt/artikel/kinderdisco-auf-dem-marktplatz",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Auch die jüngsten Besucher dürfen auf dem Neustädter Wintertreff das Tanzbein schwingen. Am Samstag, dem 5. Dezember, und am Samstag, dem 19. Dezember, lädt DJ Florian Stolz jeweils von 14 bis 17 Uhr zur Kinderdisco auf dem Marktplatz ein. Der Eintritt ist frei. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachtsgeschenke für die Gartenvögel",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "11:30–15:30",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsgeschenke-fuer-die-gartenvoegel",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Auch die heimischen Gartenvögel sollen in der kalten Jahreszeit nicht zu kurz kommen. Deshalb lädt das BUND-Umwelthaus am Samstag, dem 5. Dezember, von 11.30 bis 15.30 Uhr auf dem Neustädter Wintertreff auf dem Marktplatz zur Herstellung von nachhaltigem Vogelfutter ein. Bei de",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Selbst gebackene Plätzchen von der Jugendfeuerwehr",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "11:00–16:00",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/selbst-gebackene-plaetzchen-von-der-jugendfeuerwehr",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Die Neustädter Jugendfeuerwehr beteiligt sich am Samstag, dem 5. Dezember, am großen Kindertag auf dem Wintertreff. Von 11 bis 16 Uhr verkaufen die Nachwuchsbrandschützer auf dem Marktplatz selbst gebackene Weihnachtsplätzchen. Die Einnahmen kommen der Jugendfeuerwehr zugute. (",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Anzeige: Lieder zur Weihnachtszeit",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "19:30",
+   "town": "Cismar",
+   "venue": "Zuge",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-lieder-zur-weihnachtszeit",
+   "recurring": null,
+   "description": "Cismar. Am Samstag, 5. Dezember, um 19.30 Uhr lädt der Förderkreis Kloster Cismar zum zweiten Konzert der winterlichen Konzertreihe ein. Es ist schon seit Jahrzehnten eine sehr beliebte Tradition, dass am ersten Dezembersamstag Gesangsstudierende der norddeutschen Musikhochschulen zu einem Adventsko",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Großer Kindertag auf dem Wintertreff",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/grosser-kindertag-auf-dem-wintertreff",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Süße Überraschungen, kreative Mitmachangebote und ein ungewöhnlicher Weihnachtsgast erwarten die Besucher des Neustädter Wintertreffs am Samstag, dem 5. Dezember. Beim großen Kindertag auf dem Marktplatz sind ab 11 Uhr unter anderem die „Wassergeister“, der Förderverein der Kit",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Senioren-Weihnachtsfeier",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "14:00",
+   "town": "Schönwalde",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/senioren-weihnachtsfeier",
+   "recurring": null,
+   "description": "Schönwalde. Die Gemeinde Schönwalde lädt alle Seniorinnen und Senioren zur diesjährigen Weihnachtsfeier am Samstag, 5. Dezember, ein. Aufgrund der aktuellen Baustellensituation musste der ursprünglich vorgesehene Veranstaltungsort geändert werden. Die Weihnachtsfeier findet nun am 5. Dezember um 14 ",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Bescherung für die Tiere",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "11:00–14:00",
+   "town": "Lübbersdorf",
+   "venue": "Lübbersdorf",
+   "url": "https://www.der-reporter.de/neustadt/artikel/bescherung-fuer-die-tiere-1",
+   "recurring": null,
+   "description": "Lübbersdorf. Am Samstag, 5. Dezember, von 11 bis 14 Uhr lädt das Tierheim Lübbersdorf zur „Bescherung für die Tiere“ ein. Besucher haben die Möglichkeit, die Tiere kennenzulernen und mitgebrachte Geschenke unter den Tannenbaum zu legen. Für Speisen und Getränke ist gesorgt. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Nikolausschießen",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Kassau ",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/nikolausschiessen",
+   "recurring": null,
+   "description": "Kassau . Der SSV Kassau lädt zum Nikolausschießen für Groß und Klein ein. Die Familienveranstaltung für jedermann findet am Samstag, 5. Dezember, ab 16 Uhr im Gemeinschaftshaus in Kassau statt. Neben kleinen Preisen für die besten Treffer gibt es warme Getränke, Waffeln und Grillwurst. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
    "title": "Winterzauber-Frühstück",
    "date": "2026-12-05",
    "dates_found": 2,
@@ -1023,6 +1065,20 @@
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-11-29"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
+   "recurring": "5 weitere Termine",
+   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -1221,6 +1277,48 @@
    "recurring": null,
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Nikolausbesuch im historischen Zirkuswagen",
+   "date": "2026-12-06",
+   "dates_found": 1,
+   "time": "15:00–17:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Neustädter Wintertreff",
+   "url": "https://www.der-reporter.de/neustadt/artikel/nikolausbesuch-im-historischen-zirkuswagen",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Sonntag, dem 6. Dezember, wird der Nikolaus auf dem Neustädter Wintertreff erwartet. Von 15 bis 17 Uhr besucht er den historischen Zirkuswagen des Vereins Fortuna hilft auf dem Marktplatz. Dort hat der Verein für die Adventszeit ein gemütliches Weihnachtszimmer eingerichtet,",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "AWO-Adventsfeier",
+   "date": "2026-12-06",
+   "dates_found": 1,
+   "time": "14:30",
+   "town": "Kellenhusen",
+   "venue": "AWO Kellenhusen",
+   "url": "https://www.der-reporter.de/neustadt/artikel/awo-adventsfeier-1",
+   "recurring": null,
+   "description": "Kellenhusen. Am Sonntag, 6. Dezember, lädt der Ortsverein der AWO Kellenhusen zu einem Adventsnachmittag um 14.30 Uhr in das Gemeindehaus Kellenhusen, Kirchweg 20, ein. Die Gäste erwartet bei stimmungsvoller Akkordeonmusik ein Kuchenbuffet, Kaffee, Punsch, Bockwurst und herzhaft belegte Brote. Zum A",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Adventspunsch der Freiwilligen Feuerwehr",
+   "date": "2026-12-06",
+   "dates_found": 1,
+   "time": "14:00–17:00",
+   "town": "Altratjensdorf",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/adventspunsch-der-freiwilligen-feuerwehr-1",
+   "recurring": null,
+   "description": "Altratjensdorf. Am Sonntag, 6. Dezember, lädt die Freiwillige Feuerwehr Altratjensdorf von 14 bis 17 Uhr zum Adventspunsch ein. Im Gerätehaus warten Punsch, Kaffee und Kuchen und Bratwurst. Jeder ist willkommen. (red)",
+   "lnglat": null,
    "first_seen": "2026-12-02"
   },
   {
@@ -1437,6 +1535,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Weihnachtliches Seniorenfrühstück",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": "09:00",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliches-seniorenfruehstueck",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Der Seniorenbeirat der Stadt Neustadt lädt zum weihnachtlichen Frühstück am Dienstag, 8. Dezember, um 9 Uhr im Gemeindehaus in der Kirchenstraße 7 ein. Es ist das letzte gemeinsame Frühstück im Jahr 2026. Eine Anmeldung ist nicht erforderlich. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
    "title": "Senioren-Adventsfeier",
    "date": "2026-12-08",
    "dates_found": 3,
@@ -1479,6 +1591,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Damensauna",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/damensauna",
+   "recurring": "2 weitere Termine",
+   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
+   "lnglat": "11.0179389,54.4901715",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Vorlesezeit in der Stadtbücherei",
    "date": "2026-12-08",
    "dates_found": 1,
@@ -1503,6 +1629,20 @@
    "recurring": null,
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "„Salon Dahme“",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": "19:00",
+   "town": "Dahme",
+   "venue": "Haus",
+   "url": "https://www.der-reporter.de/neustadt/artikel/salon-dahme-15",
+   "recurring": null,
+   "description": "Dahme. Am Mittwoch, 9. Dezember, um 19 Uhr lädt Pater Ralf von der Urlaubseelsorge Ostholstein zum „Salon Dahme“ im Haus am Kurpark, An der Allee 21, ein. Zum Thema „In der Weihnachtsbäckerei - Meet & Bake“ sind Gäste aus Dahme und Umgebung eingeladen, um gemeinsam zu backen und in entspannter Atmos",
+   "lnglat": null,
    "first_seen": "2026-12-02"
   },
   {
@@ -1531,6 +1671,34 @@
    "recurring": null,
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Anzeige: Weihnachtskonzert in der St. Jürgen Kirche",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "19:30",
+   "town": "Grube",
+   "venue": "Grube",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-weihnachtskonzert-in-der-st-juergen-kirche",
+   "recurring": null,
+   "description": "Grube. Das Gruber Weihnachtskonzert hat Tradition. Auch in diesem Jahr wird die weihnachtlich geschmückte St. Jürgen Kirche in Grube alle Konzertbesucher am Donnerstag, 10. Dezember, um 19.30 Uhr stimmungsvoll auf die Weihnachtszeit einstimmen. „Le-Jo-To-Ni“ - die vier Vollblutmusiker Lene Krämer, J",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Anzeige: Tina Benz Konzert in der Kulturscheune Süsel",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "19:30",
+   "town": "Süsel",
+   "venue": "Kulturscheune Süsel",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-tina-benz-konzert-in-der-kulturscheune-suesel",
+   "recurring": null,
+   "description": "Süsel. Am Donnerstag, 10. Dezember, um 19.30 Uhr stimmt Tina Benz in der Kulturscheune Süsel mit ihrem Konzert auf eine besinnliche und fröhliche Weihnachtszeit ein. Die Mezzosopranistin hat eine klassische Gesangsausbildung, dank ihrer Stimmanlage mit der Richtung Musical Belt ist es ihr möglich, n",
+   "lnglat": null,
    "first_seen": "2026-12-02"
   },
   {
@@ -1717,6 +1885,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Weihnachtskonzert in der St.-Laurentius Kirche",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "19:00",
+   "town": "Süsel",
+   "venue": "Weihnachtskonzert",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtskonzert-in-der-st-laurentius-kirche",
+   "recurring": null,
+   "description": "Süsel. Am Samstag, 12. Dezember, um 19 Uhr spielt „Le-Jo-To-Ni“ ein Weihnachtskonzert in der St.-Laurentius Kirche in Süsel. „Le-Jo-To-Ni“ steht für Lene Krämer, Joachim Roth, Jens Tolksdorf und Nini Übel und eine Formation, die gute Laune auf die Bühne bringt. Neben ihrem Können und musikalischer S",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
    "title": "Buchvorstellung „Lieder und Bilder vom Reisen und Bleiben“",
    "date": "2026-12-12",
    "dates_found": 2,
@@ -1898,6 +2080,20 @@
    "recurring": null,
    "description": "Wintermarkt auf Hof Johannisberg mit lokalen Labels, Musik und FELDLER Drinks",
    "lnglat": "11.1789251,54.501349",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Anzeige: Weihnachtstombola und Basar der Pfadfinder beim Tannenbaumverkauf",
+   "date": "2026-12-13",
+   "dates_found": 2,
+   "time": "10:00–16:00",
+   "town": "Lensahn",
+   "venue": "Pfadfindergelände Lensahn",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-weihnachtstombola-und-basar-der-pfadfinder-beim-tannenbaumverkauf",
+   "recurring": null,
+   "description": "Lensahn. Der Förderverein Pfadfindergelände Lensahn veranstaltet zusammen mit den Lensahner Pfadfindern auch in diesem Jahr zum Tannenbaumverkauf bei der Försterei Lensahn, Eutiner Straße 40, am Samstag und Sonntag, 12. und 13. Dezember, sowie am 19. und 20. Dezember jeweils von 10 bis 16 Uhr eine g",
+   "lnglat": null,
    "first_seen": "2026-12-02"
   },
   {
@@ -2124,6 +2320,20 @@
    "recurring": null,
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Mit der Kutsche durch die Weihnachtsstadt",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "14:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Einkauf",
+   "url": "https://www.der-reporter.de/neustadt/artikel/mit-der-kutsche-durch-die-weihnachtsstadt",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Eine etwas andere Entdeckungstour durch die weihnachtliche Neustädter Innenstadt bieten die Kutschfahrten an den Adventssamstagen. Am 5., 12. und 19. Dezember starten die Fahrten jeweils zwischen 12.30 und 14.30 Uhr am eska Kaufhaus. Eine Kutschfahrt kostet für Kinder einen Eur",
+   "lnglat": null,
    "first_seen": "2026-12-02"
   },
   {
@@ -3761,6 +3971,20 @@
    "description": "Neustadt in Holstein. Im Gemeindehaus der ev.-luth. Kirchengemeinde Neustadt wird es auch in diesem Jahr die Gelegenheit geben, den Heiligen Abend in Gemeinschaft zu verbringen. Bei einem gemeinsamen Essen wird auch wieder „Schrottjulklapp“ durchgeführt. Wer mag, kann den Gottesdienst in der Stadtki",
    "lnglat": null,
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Nachts im Museum",
+   "date": null,
+   "dates_found": 0,
+   "time": null,
+   "town": null,
+   "venue": null,
+   "url": "",
+   "recurring": null,
+   "description": "",
+   "lnglat": "",
+   "first_seen": "2026-12-02"
   }
  ]
 }
