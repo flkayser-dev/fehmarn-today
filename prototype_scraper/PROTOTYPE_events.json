@@ -1,11 +1,13 @@
 {
- "generated": "2026-12-03T02:59:33",
- "dupes_removed": 0,
- "errors": {},
- "new": 5,
+ "generated": "2026-12-03T22:10:56",
+ "dupes_removed": 1,
+ "errors": {
+  "Hochberg Flohmarkt": "<HTTPError 502: 'Bad Gateway'>"
+ },
+ "new": 10,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 45,
+  "timmendorfer-strand.de": {
+   "events": 1,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -20,22 +22,6 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 4,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 75,
-   "date": 97,
-   "time": 97,
-   "town": 100,
-   "venue": 72,
-   "url": 100
-  },
   "Wochensuche": {
    "events": 30,
    "date": 100,
@@ -45,15 +31,31 @@
    "url": 100
   },
   "fehmarn.de": {
-   "events": 87,
-   "date": 99,
-   "time": 98,
-   "town": 94,
+   "events": 92,
+   "date": 98,
+   "time": 97,
+   "town": 93,
    "venue": 0,
-   "url": 99
+   "url": 98
   },
-  "timmendorfer-strand.de": {
-   "events": 1,
+  "der reporter": {
+   "events": 76,
+   "date": 97,
+   "time": 97,
+   "town": 100,
+   "venue": 74,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 4,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 45,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -181,20 +183,6 @@
    "description": "Heiligenhafen. Ab Montag, dem 23. November locken tausende LED-Lichter, verschiedene Stände, Kulinarik, Kinderattraktionen und Livemusik Besucher auf den Marktplatz von Heiligenhafen. Bis zum 31. Dezember findet hier wieder der Weihnachtstreff „Lichterglanz“ statt. Außer am 24. November und 29. Deze",
    "lnglat": null,
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "der reporter",
-   "title": "Orange Day - Aktionen zum Tag gegen Gewalt an Frauen",
-   "date": "2026-11-25",
-   "dates_found": 4,
-   "time": "19:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Kreis Ostholstein",
-   "url": "https://www.der-reporter.de/neustadt/artikel/orange-day-aktionen-zum-tag-gegen-gewalt-an-frauen",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Anlässlich des Internationalen Tages zur Beseitigung von Gewalt gegen Frauen finden verschiedene Aktionen statt: Mittwoch, 25. November , 19 Uhr: Vortrag „Gewalt ist eine Lösung“ - Wie ein verändertes Männerbild zu einer Welt ohne Männergewalt beitragen kann. Veranstaltet vom A",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -363,34 +351,6 @@
    "description": "Eutin. Am Dienstag, 1. Dezember um 18 Uhr findet im Dachgeschoss des Ostholstein-Museums eine Abendführung durch die Ausstellung „Eutin zieht blank“ statt. Bei der Führung werden die Vielfalt der aus Privatbesitz stammenden Leihgaben und die spannende Bandbreite von Aktdarstellungen in der Kunstgesc",
    "lnglat": null,
    "first_seen": "2026-11-19"
-  },
-  {
-   "source": "der reporter",
-   "title": "Häkelgruppe sucht Verstärkung",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Neustadt in Holstein ",
-   "venue": "BUND-Umwelthaus Neustadt",
-   "url": "https://www.der-reporter.de/neustadt/artikel/haekelgruppe-sucht-verstaerkung",
-   "recurring": null,
-   "description": "Neustadt in Holstein . Seit zwei Jahren häkeln Teilnehmende im BUND-Umwelthaus Neustadt die Unterwasserwelt der Ostsee nach, und sie sind noch immer mit Begeisterung dabei. Im Projekt „Die Ostsee: Eine gewobene Welt“ sind schon ganze Unterwasserlandschaften entstanden. Das nächste Treffen ist am Mit",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
-   "title": "Vortrag der SHUG",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Eutin",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/vortrag-der-shug-14",
-   "recurring": null,
-   "description": "Eutin. Die Schleswig-Holsteinische Universitäts-Gesellschaft - Sektion Eutin und Neustädter Bucht - lädt am Mittwoch, dem 2. Dezember um 19 Uhr zu einem Vortrag in die Eutiner Landesbibliothek, Schlossplatz 4, ein. Prof. Dr. Andreas Müller referiert zum Thema „Der Bordesholmer Altar - Ein bedeutende",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
   },
   {
    "source": "Wochensuche",
@@ -757,6 +717,48 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "„Fischers Wiehnacht“ vom 4. bis 6. Dezember im Niendorfer Hafen",
+   "date": "2026-12-05",
+   "dates_found": 3,
+   "time": "16:00",
+   "town": "Niendorf/Ostsee",
+   "venue": "Hafen",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/fischers-wiehnacht-vom-4-bis-6-dezember-im-niendorfer-hafen",
+   "recurring": null,
+   "description": "Niendorf/Ostsee. Vom 4. bis 6. Dezember lädt Fischers Wiehnacht wieder zu einem stimmungsvollen Adventswochenende in den Hafen ein. Beleuchtete Schiffe, weihnachtliche Musik, liebevoll gestaltete Ausstellerstände und zahlreiche kulinarische Leckereien sorgen für eine vorweihnachtliche Atmos­phäre. O",
+   "lnglat": null,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "der reporter",
+   "title": "Auf Reisen mit Nasi Nashorn",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "13:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Lisa Jöhnk",
+   "url": "https://www.der-reporter.de/neustadt/artikel/auf-reisen-mit-nasi-nashorn",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Die Neustädter Kinderbuchautorin und freie Rednerin Lisa Jöhnk nimmt ihre kleinen Zuhörer am Samstag, dem 5. Dezember, um 13 Uhr in der Eska-Spielewelt mit auf eine besondere Reise. Sie liest aus ihrem Kinderbuch „Nasi Nashorn geht auf Reisen“. Mittlerweile hat die Autorin bere",
+   "lnglat": null,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachtsmarkt bei der Feuerwehr",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Lensahn",
+   "venue": "Geschenk",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsmarkt-bei-der-feuerwehr",
+   "recurring": null,
+   "description": "Lensahn. Nachdem der Lensahner Weihnachtsmarkt kurzfristig abgesagt wurde, hat sich die Feuerwehr Lensahn zusammen mit ihrer Jugendfeuerwehr etwas ausgedacht, um zumindest an einem Tag vorweihnachtliche Stimmung zu verbreiten. Am Samstag, 5. Dezember, lädt die Feuerwehr Lensahn ab 15 Uhr zu einem vo",
+   "lnglat": null,
+   "first_seen": "2026-12-03"
   },
   {
    "source": "der reporter",
@@ -1294,6 +1296,20 @@
    "first_seen": "2026-11-24"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Lichterzauber der Landwirte ",
+   "date": "2026-12-06",
+   "dates_found": 1,
+   "time": "16:30–18:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lichterzauber-der-landwirte",
+   "recurring": null,
+   "description": "Lichterzauber der Landwirte durch die Burger Innenstadt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-03"
+  },
+  {
    "source": "heiligenhafen-touristik.de",
    "title": "Adventskonzert",
    "date": "2026-12-06",
@@ -1408,6 +1424,20 @@
    "first_seen": "2026-11-21"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2026-12-07",
+   "dates_found": 1,
+   "time": "17:00–17:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
+   "recurring": "3 weitere Termine",
+   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-03"
+  },
+  {
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-08",
@@ -1420,6 +1450,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Grömitzer Tourismusabend",
+   "date": "2026-12-08",
+   "dates_found": 2,
+   "time": "17:00",
+   "town": "Grömitz",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/groemitzer-tourismusabend-2",
+   "recurring": null,
+   "description": "Grömitz. Der Tourismus-Service Grömitz lädt am Dienstag, 8. Dezember, ab 17 Uhr, zum Grömitzer Tourismusabend in den Dünenwelten ein. Das Jahr 2026 neigt sich dem Ende zu und die Planungen für das Jahr 2027 laufen auf Hochtouren. Auf dem Tourismusabend möchte der Tourismus-Service Grömitz allen Part",
+   "lnglat": null,
+   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -1450,18 +1494,46 @@
    "first_seen": "2026-11-21"
   },
   {
-   "source": "der reporter",
-   "title": "Grömitzer Tourismusabend",
+   "source": "fehmarn.de",
+   "title": "Jahresabschluss-Event im DB-Infocenter",
    "date": "2026-12-08",
-   "dates_found": 2,
-   "time": "17:00",
-   "town": "Grömitz",
+   "dates_found": 1,
+   "time": "13:00–18:00",
+   "town": "Burg auf Fehmarn",
    "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/groemitzer-tourismusabend-1",
+   "url": "https://www.fehmarn.de/event/jahresabschluss-event-im-db-infocenter",
    "recurring": null,
-   "description": "Grömitz. Der Tourismus-Service Grömitz lädt am Dienstag, 8. Dezember, ab 17 Uhr, zum Grömitzer Tourismusabend in den Dünenwelten ein. Das Jahr 2026 neigt sich dem Ende zu und die Planungen für das Jahr 2027 laufen auf Hochtouren. Auf dem Tourismusabend möchte der Tourismus-Service Grömitz allen Part",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
+   "description": "Das DB-Projekt Schienenanbindung der Festen Fehmarnbeltquerung lädt zum Jahresabschluss-Event im Infocenter auf Fehmarn ein. Kommen Sie vorbei, lauschen Sie spannenden Impulsvorträgen und nutzen Sie die Gelegenheit, bei Kaffee und Keksen mit dem Team ins Gespräch zu kommen.",
+   "lnglat": "11.1822979,54.4481313",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Damensauna",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/damensauna",
+   "recurring": "2 weitere Termine",
+   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
+   "lnglat": "11.0179389,54.4901715",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Vorlesezeit in der Stadtbücherei",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": "15:30–16:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/vorlesezeit-in-der-stadtbuecherei-12",
+   "recurring": null,
+   "description": "Eingeladen sind Kinder ab 3 Jahren, die eine halbe Stunde zuhören und mitmachen können und wollen, die Größeren auch ohne Begleitung.",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "Wochensuche",
@@ -1503,20 +1575,6 @@
    "recurring": "55 weitere Termine",
    "description": "In meinen Workshops könnt ihr unter fachlicher Anleitung euere eigenen Drahtschmuck-Unikate herstellen.",
    "lnglat": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Aktives Yoga mit Annemarie",
-   "date": "2026-12-09",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/aktives-yoga-mit-annemarie",
-   "recurring": "94 weitere Termine",
-   "description": "Diese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
-   "lnglat": "11.0913506,54.4962621",
    "first_seen": "2026-12-03"
   },
   {
@@ -1577,6 +1635,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Anzeige: Weihnachtskonzert in der Kulturscheune Süsel",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "19:30",
+   "town": "Süsel",
+   "venue": "Kulturscheune Süsel",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-tina-benz-konzert-in-der-kulturscheune-suesel",
+   "recurring": null,
+   "description": "Süsel. Am Donnerstag, 10. Dezember, um 19.30 Uhr stimmt Tina Benz in der Kulturscheune Süsel mit ihrem Konzert auf eine besinnliche und fröhliche Weihnachtszeit ein. Die Mezzosopranistin hat eine klassische Gesangsausbildung. Mit ihrer klangvollen, tiefen und runden Stimme bezaubert sie mit Zarah Le",
+   "lnglat": null,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "der reporter",
    "title": "Anzeige: Weihnachtskonzert in der St. Jürgen Kirche",
    "date": "2026-12-10",
    "dates_found": 1,
@@ -1586,20 +1658,6 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-weihnachtskonzert-in-der-st-juergen-kirche",
    "recurring": null,
    "description": "Grube. Das Gruber Weihnachtskonzert hat Tradition. Auch in diesem Jahr wird die weihnachtlich geschmückte St. Jürgen Kirche in Grube alle Konzertbesucher am Donnerstag, 10. Dezember, um 19.30 Uhr stimmungsvoll auf die Weihnachtszeit einstimmen. „Le-Jo-To-Ni“ - die vier Vollblutmusiker Lene Krämer, J",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Tina Benz Konzert in der Kulturscheune Süsel",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Süsel",
-   "venue": "Kulturscheune Süsel",
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-tina-benz-konzert-in-der-kulturscheune-suesel",
-   "recurring": null,
-   "description": "Süsel. Am Donnerstag, 10. Dezember, um 19.30 Uhr stimmt Tina Benz in der Kulturscheune Süsel mit ihrem Konzert auf eine besinnliche und fröhliche Weihnachtszeit ein. Die Mezzosopranistin hat eine klassische Gesangsausbildung, dank ihrer Stimmanlage mit der Richtung Musical Belt ist es ihr möglich, n",
    "lnglat": null,
    "first_seen": "2026-12-02"
   },
@@ -1616,6 +1674,20 @@
    "description": "Eutin. Am Donnerstag, 10. Dezember, um 15 Uhr findet im Erdgeschoss des Ostholstein-Museums eine Nachmittagsführung durch die Ausstellung „Damals war alles ... anders.“ statt. Bei einem Rundgang durch die Ausstellung wird Regine Jepp vom Büro für Eutiner Stadtgeschichte anhand der historischen Fotog",
    "lnglat": null,
    "first_seen": "2026-11-19"
+  },
+  {
+   "source": "der reporter",
+   "title": "Anzeige: Tina Benz Konzert in der Kulturscheune Süsel",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "19:30",
+   "town": "Süsel",
+   "venue": "Kulturscheune Süsel",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-tina-benz-konzert-in-der-kulturscheune-suesel",
+   "recurring": null,
+   "description": "Süsel. Am Donnerstag, 10. Dezember, um 19.30 Uhr stimmt Tina Benz in der Kulturscheune Süsel mit ihrem Konzert auf eine besinnliche und fröhliche Weihnachtszeit ein. Die Mezzosopranistin hat eine klassische Gesangsausbildung, dank ihrer Stimmanlage mit der Richtung Musical Belt ist es ihr möglich, n",
+   "lnglat": null,
+   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -3487,7 +3559,7 @@
    "title": "Musik und Kinonacht Burg ",
    "date": "2027-03-20",
    "dates_found": 1,
-   "time": "19:00",
+   "time": "18:30",
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/musik-und-kinonacht-burg",
@@ -3887,6 +3959,20 @@
    "description": "",
    "lnglat": "",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Aktives Yoga mit Annemarie",
+   "date": null,
+   "dates_found": 0,
+   "time": null,
+   "town": null,
+   "venue": null,
+   "url": "",
+   "recurring": null,
+   "description": "",
+   "lnglat": "",
+   "first_seen": "2026-12-03"
   }
  ]
 }
