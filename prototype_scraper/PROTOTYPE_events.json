@@ -1,21 +1,13 @@
 {
- "generated": "2026-12-02T18:23:34",
+ "generated": "2026-12-03T02:59:33",
  "dupes_removed": 0,
  "errors": {},
- "new": 23,
+ "new": 5,
  "stats": {
-  "fehmarn.de": {
-   "events": 93,
-   "date": 99,
-   "time": 98,
-   "town": 95,
-   "venue": 0,
-   "url": 99
-  },
-  "Hochberg Flohmarkt": {
-   "events": 4,
+  "luebecker-bucht-ostsee.de": {
+   "events": 45,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -28,18 +20,10 @@
    "venue": 100,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 19,
+  "Hochberg Flohmarkt": {
+   "events": 4,
    "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 45,
-   "date": 100,
-   "time": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -53,15 +37,31 @@
    "url": 100
   },
   "Wochensuche": {
-   "events": 31,
+   "events": 30,
    "date": 100,
-   "time": 16,
+   "time": 17,
    "town": 100,
    "venue": 10,
    "url": 100
   },
+  "fehmarn.de": {
+   "events": 87,
+   "date": 99,
+   "time": 98,
+   "town": 94,
+   "venue": 0,
+   "url": 99
+  },
   "timmendorfer-strand.de": {
    "events": 1,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 19,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -393,104 +393,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Strandsauna Wallnau",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
-   "recurring": "9 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "26 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Workshop Drahtschmuck",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
-   "recurring": "56 weitere Termine",
-   "description": "In meinen Workshops könnt ihr unter fachlicher Anleitung euere eigenen Drahtschmuck-Unikate herstellen.",
-   "lnglat": "",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Aktives Yoga mit Annemarie",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/aktives-yoga-mit-annemarie",
-   "recurring": "95 weitere Termine",
-   "description": "Diese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "56 weitere Termine",
-   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Dynamisches Yoga mit Annemarie",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "18:30–21:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/dynamisches-yoga-mit-annemarie",
-   "recurring": "3 weitere Termine",
-   "description": "DYNAMISCHES YOGA – KRAFT, BEWEGLICHKEIT & ENTSPANNUNG\nmit Annemarie\n\nDiese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreatives Treffen für jeden",
-   "date": "2026-12-02",
-   "dates_found": 1,
-   "time": "19:00–22:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreatives-treffen-fuer-jeden",
-   "recurring": null,
-   "description": "Gönn dir eine kreative Auszeit: Atme tief durch, lass den Alltag hinter dir und tauche ein ins KreativWerk in Lemkenhafen.",
-   "lnglat": "11.08905,54.44644",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "Wochensuche",
    "title": "Bosche erzählt: Die Weihnachtsgeschichte",
    "date": "2026-12-03",
@@ -505,20 +407,6 @@
    "description": "Lesung in der Reihe „Kultur am Donnerstag“: Gerhard P. Bosche trägt eine Bearbeitung von Dickens’ Weihnachtsgeschichte vor.",
    "lnglat": null,
    "first_seen": "2026-11-29"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "der reporter",
@@ -616,6 +504,20 @@
    "recurring": "5 weitere Termine",
    "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
    "lnglat": "11.1944988,54.4362296",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-03",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "25 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
   {
@@ -729,6 +631,20 @@
    "description": "Neustadt in Holstein. Am Freitag, dem 4. Dezember um 19.30 Uhr sind Bob Bales & Friends zu Gast in der Aula der Jacob-Lienau-Schule. Wenn sich Bob Bales (geboren in der Grafschaft Mayo in West Ireland) mit Majciek Paszek (Violine), Michel Crosio (Pianist und Keyboarder) und Harry Sawatzki (Bodhran T",
    "lnglat": null,
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Strandsauna Wallnau",
+   "date": "2026-12-04",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
+   "recurring": "8 weitere Termine",
+   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
+   "lnglat": "11.0179389,54.4901715",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "fehmarn.de",
@@ -1378,20 +1294,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Lichterzauber der Landwirte ",
-   "date": "2026-12-06",
-   "dates_found": 1,
-   "time": "16:30–18:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lichterzauber-der-landwirte",
-   "recurring": null,
-   "description": "Lichterzauber der Landwirte durch die Burger Innenstadt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "heiligenhafen-touristik.de",
    "title": "Adventskonzert",
    "date": "2026-12-06",
@@ -1506,20 +1408,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Achtsamkeitsmeditation",
-   "date": "2026-12-07",
-   "dates_found": 1,
-   "time": "17:00–17:45",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
-   "recurring": "3 weitere Termine",
-   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-01"
-  },
-  {
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-08",
@@ -1576,48 +1464,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Jahresabschluss-Event im DB-Infocenter",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "13:00–18:00",
-   "town": "Burg auf Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jahresabschluss-event-im-db-infocenter",
-   "recurring": null,
-   "description": "Das DB-Projekt Schienenanbindung der Festen Fehmarnbeltquerung lädt zum Jahresabschluss-Event im Infocenter auf Fehmarn ein. Kommen Sie vorbei, lauschen Sie spannenden Impulsvorträgen und nutzen Sie die Gelegenheit, bei Kaffee und Keksen mit dem Team ins Gespräch zu kommen.",
-   "lnglat": "11.1822979,54.4481313",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Damensauna",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/damensauna",
-   "recurring": "2 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Vorlesezeit in der Stadtbücherei",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "15:30–16:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/vorlesezeit-in-der-stadtbuecherei-12",
-   "recurring": null,
-   "description": "Eingeladen sind Kinder ab 3 Jahren, die eine halbe Stunde zuhören und mitmachen können und wollen, die Größeren auch ohne Begleitung.",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-11-24"
-  },
-  {
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-09",
@@ -1644,6 +1490,62 @@
    "description": "Dahme. Am Mittwoch, 9. Dezember, um 19 Uhr lädt Pater Ralf von der Urlaubseelsorge Ostholstein zum „Salon Dahme“ im Haus am Kurpark, An der Allee 21, ein. Zum Thema „In der Weihnachtsbäckerei - Meet & Bake“ sind Gäste aus Dahme und Umgebung eingeladen, um gemeinsam zu backen und in entspannter Atmos",
    "lnglat": null,
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Workshop Drahtschmuck",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
+   "recurring": "55 weitere Termine",
+   "description": "In meinen Workshops könnt ihr unter fachlicher Anleitung euere eigenen Drahtschmuck-Unikate herstellen.",
+   "lnglat": "",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Aktives Yoga mit Annemarie",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/aktives-yoga-mit-annemarie",
+   "recurring": "94 weitere Termine",
+   "description": "Diese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
+   "lnglat": "11.0913506,54.4962621",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
+   "recurring": "55 weitere Termine",
+   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Dynamisches Yoga mit Annemarie",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": "18:30–21:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/dynamisches-yoga-mit-annemarie",
+   "recurring": "2 weitere Termine",
+   "description": "DYNAMISCHES YOGA – KRAFT, BEWEGLICHKEIT & ENTSPANNUNG\nmit Annemarie\n\nDiese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
+   "lnglat": "11.0913506,54.4962621",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "heiligenhafen-touristik.de",
