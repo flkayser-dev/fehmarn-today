@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-04T04:44:36",
+ "generated": "2026-12-04T11:36:16",
  "dupes_removed": 1,
  "errors": {},
- "new": 4,
+ "new": 2,
  "stats": {
+  "luebecker-bucht-ostsee.de": {
+   "events": 45,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "Hochberg Flohmarkt": {
    "events": 4,
    "date": 100,
@@ -12,16 +20,24 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 28,
+  "fehmarn.de": {
+   "events": 94,
+   "date": 98,
+   "time": 97,
+   "town": 94,
+   "venue": 0,
+   "url": 98
+  },
+  "grossenbrode.de": {
+   "events": 10,
    "date": 100,
-   "time": 14,
+   "time": 100,
    "town": 100,
-   "venue": 7,
+   "venue": 100,
    "url": 100
   },
   "der reporter": {
-   "events": 75,
+   "events": 72,
    "date": 97,
    "time": 97,
    "town": 100,
@@ -44,29 +60,13 @@
    "venue": 100,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 10,
+  "Wochensuche": {
+   "events": 28,
    "date": 100,
-   "time": 100,
+   "time": 14,
    "town": 100,
-   "venue": 100,
+   "venue": 7,
    "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 45,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 92,
-   "date": 98,
-   "time": 97,
-   "town": 93,
-   "venue": 0,
-   "url": 98
   }
  },
  "events": [
@@ -338,20 +338,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Frauen mitten im Leben",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Kellenhusen",
-   "venue": "Leben",
-   "url": "https://www.der-reporter.de/neustadt/artikel/frauen-mitten-im-leben-27",
-   "recurring": null,
-   "description": "Kellenhusen. Das nächste Treffen der Initiative „Frauen mitten im Leben“ trifft sich am Donnerstag, 3. Dezember, um 19 Uhr im Gemeindehaus St. Petri in Kellenhusen. An diesem Abend geht es um das Thema „Weihnachtsbriefe an unbekannt“. Mit individuell verfassten Weihnachtsgrüßen soll alten Menschen e",
-   "lnglat": null,
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "der reporter",
    "title": "Nachts im Museum: Taschenlampen-Führung",
    "date": "2026-12-03",
    "dates_found": 2,
@@ -363,34 +349,6 @@
    "description": "Eutin. Am Donnerstag, 3. Dezember, 19 bis 20 Uhr und Dienstag, 29. Dezember, 18 bis 19 Uhr finden im Ostholstein-Museum Taschenlampen-Führungen für Kinder ab acht Jahren statt. Kunst sieht im Tageslicht oder perfekt ausgeleuchtet natürlich immer toll aus - aber wie wirken ein altes Gemälde oder eine",
    "lnglat": null,
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
-   "title": "Politischer Klönabend",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Grube",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/politischer-kloenabend",
-   "recurring": null,
-   "description": "Grube. Die CDU Ortsverbände Grube, Dahme, Kellenhusen, Riepsdorf und Grömitz laden zum offenen politischen Klönabend am Donnerstag, 3. Dezember um 19 Uhr, im „Gruber Hof“, Hauptstraße 55, ein. Unter der Überschrift „Was gibt‘s Neues aus Kiel und Berlin?“ werden MdL Peer Knöfler und MdB Sebastian Sch",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "KI - Experimentierworkshop",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "10:00–11:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Stadtbücherei",
-   "url": "https://www.der-reporter.de/neustadt/artikel/ki-experimentierworkshop-1",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Donnerstag, dem 3. Dezember findet in der Stadtbücherei von 10 bis 11.30 Uhr ein Workshop für Erwachsene zum Thema Künstliche Intelligenz statt. Unter dem Motto „Experimentieren mit KI“ erhalten alle Interessierten zunächst eine kurzen Einführung in die Grundlagen des Umgang",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
   },
   {
    "source": "der reporter",
@@ -604,6 +562,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Weihnachtsmarkt bei der Feuerwehr",
+   "date": "2026-12-05",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Lensahn",
+   "venue": "Geschenk",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsmarkt-bei-der-feuerwehr",
+   "recurring": null,
+   "description": "Lensahn. Nachdem der Lensahner Weihnachtsmarkt kurzfristig abgesagt wurde, hat sich die Feuerwehr Lensahn zusammen mit ihrer Jugendfeuerwehr etwas ausgedacht, um zumindest an einem Tag vorweihnachtliche Stimmung zu verbreiten. Am Samstag, 5. Dezember, lädt die Feuerwehr Lensahn ab 15 Uhr zu einem vo",
+   "lnglat": null,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "der reporter",
    "title": "„Fischers Wiehnacht“ vom 4. bis 6. Dezember im Niendorfer Hafen",
    "date": "2026-12-05",
    "dates_found": 3,
@@ -627,20 +599,6 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/auf-reisen-mit-nasi-nashorn",
    "recurring": null,
    "description": "Neustadt in Holstein. Die Neustädter Kinderbuchautorin und freie Rednerin Lisa Jöhnk nimmt ihre kleinen Zuhörer am Samstag, dem 5. Dezember, um 13 Uhr in der Eska-Spielewelt mit auf eine besondere Reise. Sie liest aus ihrem Kinderbuch „Nasi Nashorn geht auf Reisen“. Mittlerweile hat die Autorin bere",
-   "lnglat": null,
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtsmarkt bei der Feuerwehr",
-   "date": "2026-12-05",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Lensahn",
-   "venue": "Geschenk",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsmarkt-bei-der-feuerwehr",
-   "recurring": null,
-   "description": "Lensahn. Nachdem der Lensahner Weihnachtsmarkt kurzfristig abgesagt wurde, hat sich die Feuerwehr Lensahn zusammen mit ihrer Jugendfeuerwehr etwas ausgedacht, um zumindest an einem Tag vorweihnachtliche Stimmung zu verbreiten. Am Samstag, 5. Dezember, lädt die Feuerwehr Lensahn ab 15 Uhr zu einem vo",
    "lnglat": null,
    "first_seen": "2026-12-03"
   },
@@ -3538,6 +3496,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Comedy Abend „Schöne Sonndaach“ mit Maddin Schneider",
+   "date": "2027-04-03",
+   "dates_found": 1,
+   "time": "20:00–22:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/comedy-abend-schoene-sonndaach-mit-maddin-schneider",
+   "recurring": null,
+   "description": "Das neue Programm des hessischen Comedians Maddin Schneider ist wie ein sonntägliches\nÜberraschungsmenü: Es enthält köstliche Comedy-Leckerbissen in verschiedenen Variationen für jeden Geschmack! Maddin serviert Geschichten und Gesang, Improvisation und Interaktion.",
+   "lnglat": "11.1974102,54.4380588",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Kirchenführung St. Petri Landkirchen",
    "date": "2027-04-07",
    "dates_found": 1,
@@ -3787,6 +3759,20 @@
    "description": "Das jährliche Weinfest auf dem Burger Marktplatz auf Fehmarn",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Open-Air Kino direkt am Strand ",
+   "date": "2027-08-07",
+   "dates_found": 1,
+   "time": "17:00–22:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/open-air-kino-am-strand-1",
+   "recurring": "1 weiterer Termin",
+   "description": "Open-Air Kino direkt am Strand in Burgtiefe, Höhe Haus des Gastes, für die ganze Familie: Filmgenuss unter freiem Himmel auf Fehmarn.",
+   "lnglat": "11.20876,54.41078",
+   "first_seen": "2026-12-04"
   },
   {
    "source": "fehmarn.de",
