@@ -1,11 +1,41 @@
 {
- "generated": "2026-12-03T22:10:56",
+ "generated": "2026-12-04T04:44:36",
  "dupes_removed": 1,
- "errors": {
-  "Hochberg Flohmarkt": "<HTTPError 502: 'Bad Gateway'>"
- },
- "new": 10,
+ "errors": {},
+ "new": 4,
  "stats": {
+  "Hochberg Flohmarkt": {
+   "events": 4,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 28,
+   "date": 100,
+   "time": 14,
+   "town": 100,
+   "venue": 7,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 75,
+   "date": 97,
+   "time": 97,
+   "town": 100,
+   "venue": 76,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 18,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "timmendorfer-strand.de": {
    "events": 1,
    "date": 100,
@@ -22,12 +52,12 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 30,
+  "luebecker-bucht-ostsee.de": {
+   "events": 45,
    "date": 100,
-   "time": 17,
+   "time": 100,
    "town": 100,
-   "venue": 10,
+   "venue": 100,
    "url": 100
   },
   "fehmarn.de": {
@@ -37,38 +67,6 @@
    "town": 93,
    "venue": 0,
    "url": 98
-  },
-  "der reporter": {
-   "events": 76,
-   "date": 97,
-   "time": 97,
-   "town": 100,
-   "venue": 74,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 4,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 45,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 19,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
   }
  },
  "events": [
@@ -155,20 +153,6 @@
    "description": "Stockelsdorf. Ein Fingerabdruck, eine Fußspur oder ein einzelnes Haar: Schon kleine Spuren können helfen, ein Verbrechen aufzuklären. Doch wie finden Kommissare heraus, was an einem Tatort geschehen ist? Was kann ein blauer Fleck verraten? Wie werden Fingerabdrücke genommen und Blutspuren gesichert?",
    "lnglat": null,
    "first_seen": "2026-11-19"
-  },
-  {
-   "source": "der reporter",
-   "title": "„Violine!Klasse!“ im Oldenburger Stadttheater",
-   "date": "2026-11-22",
-   "dates_found": 1,
-   "time": "17:00",
-   "town": "Oldenburg in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/oldenburg/artikel/violineklasse-im-oldenburger-stadttheater",
-   "recurring": null,
-   "description": "Oldenburg in Holstein. Der Kulturbund Wagrien setzt am Sonntag, 22. November, seine Zusammenarbeit mit der Musikhochschule Lübeck mit einem Violin-Konzert fort. Die international besetzte Klasse der Violin-Professorin Maria Egelhof an der Musikhochschule Lübeck (MHL) reist nach Oldenburg, begleitet ",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -353,22 +337,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "source": "Wochensuche",
-   "title": "Bosche erzählt: Die Weihnachtsgeschichte",
-   "date": "2026-12-03",
-   "dates_found": [
-    "2026-12-03"
-   ],
-   "time": "19:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "Bildungs- und Kulturzentrum",
-   "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/bosche-erzaehlt-die-weihnachtsgeschichte-oldenburg-in-holstein/",
-   "recurring": false,
-   "description": "Lesung in der Reihe „Kultur am Donnerstag“: Gerhard P. Bosche trägt eine Bearbeitung von Dickens’ Weihnachtsgeschichte vor.",
-   "lnglat": null,
-   "first_seen": "2026-11-29"
-  },
-  {
    "source": "der reporter",
    "title": "Frauen mitten im Leben",
    "date": "2026-12-03",
@@ -423,104 +391,6 @@
    "description": "Neustadt in Holstein. Am Donnerstag, dem 3. Dezember findet in der Stadtbücherei von 10 bis 11.30 Uhr ein Workshop für Erwachsene zum Thema Künstliche Intelligenz statt. Unter dem Motto „Experimentieren mit KI“ erhalten alle Interessierten zunächst eine kurzen Einführung in die Grundlagen des Umgang",
    "lnglat": null,
    "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "10. Neustädter Wirtschafts-Lounge: Welche Chancen bietet die feste Fehmarnbeltquerung?",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Neustadt-Pelzerhaken",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/10-neustaedter-wirtschafts-lounge-welche-chancen-bietet-die-feste-fehmarnbeltquerung",
-   "recurring": null,
-   "description": "Neustadt-Pelzerhaken. Welche neuen Verbindungen und Chancen ergeben sich mit der festen Fehmarnbeltquerung? Dieser Frage widmet sich die zehnte Neustädter Wirtschafts-Lounge am Donnerstag, dem 3. Dezember, ab 18.30 Uhr in der Tourist-Information Pelzerhaken. Veranstalter sind das Stadtmarketing Neus",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Morgenmeditation Suprabatham",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "08:30–09:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
-   "recurring": "4 weitere Termine",
-   "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": "5 weitere Termine",
-   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
-   "lnglat": "11.1944988,54.4362296",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "25 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Qigong",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "18:00–19:15",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/qigong",
-   "recurring": "2 weitere Termine",
-   "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Vorlesen im Winter - Stadtbücherei Heiligenhafen",
-   "date": "2026-12-03",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Heiligenhafen",
-   "venue": "Lauritz-Maßmann-Straße 1, Stadtbücherei Heiligenhafen",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=101133&secraternr=1348613",
-   "recurring": null,
-   "description": "Vorlesezeit für Kinder in der Stadtbücherei.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-04",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "der reporter",
@@ -605,6 +475,20 @@
    "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
    "lnglat": "11.0179389,54.4901715",
    "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-04",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "24 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -1495,6 +1379,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": "11:00–11:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": "4 weitere Termine",
+   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
+   "lnglat": "11.1944988,54.4362296",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Jahresabschluss-Event im DB-Infocenter",
    "date": "2026-12-08",
    "dates_found": 1,
@@ -1690,6 +1588,34 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Morgenmeditation Suprabatham",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "08:30–09:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
+   "recurring": "3 weitere Termine",
+   "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Qigong",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "18:00–19:15",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/qigong",
+   "recurring": "1 weiterer Termin",
+   "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
+   "lnglat": "11.0913506,54.4962621",
+   "first_seen": "2026-12-04"
+  },
+  {
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-11",
@@ -1702,6 +1628,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Lichterfahrten",
+   "date": "2026-12-11",
+   "dates_found": 2,
+   "time": "16:30",
+   "town": "Fehmarn",
+   "venue": "Parkplatz",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/lichterfahrten",
+   "recurring": null,
+   "description": "Fehmarn. Traditionell am zweiten Advent findet dieses Jahr am 6. Dezember um 16.30 Uhr die Lichterfahrt der weihnachtlich geschmückten Trecker durch die Burger Innenstadt statt. Anders als in den vergangenen Jahren beginnt die Lichterparade auf dem Parkplatz von Fleggaard. Die Route verläuft vom Mum",
+   "lnglat": null,
+   "first_seen": "2026-12-04"
   },
   {
    "source": "der reporter",
@@ -3948,20 +3888,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Nachts im Museum",
-   "date": null,
-   "dates_found": 0,
-   "time": null,
-   "town": null,
-   "venue": null,
-   "url": "",
-   "recurring": null,
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "Aktives Yoga mit Annemarie",
    "date": null,
    "dates_found": 0,
@@ -3973,6 +3899,20 @@
    "description": "",
    "lnglat": "",
    "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Nachts im Museum",
+   "date": null,
+   "dates_found": 0,
+   "time": null,
+   "town": null,
+   "venue": null,
+   "url": "",
+   "recurring": null,
+   "description": "",
+   "lnglat": "",
+   "first_seen": "2026-12-02"
   }
  ]
 }
