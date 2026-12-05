@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-05T04:30:12",
+ "generated": "2026-12-05T12:31:07",
  "dupes_removed": 1,
  "errors": {},
- "new": 70,
+ "new": 9,
  "stats": {
+  "fehmarn.de": {
+   "events": 113,
+   "date": 98,
+   "time": 97,
+   "town": 95,
+   "venue": 0,
+   "url": 98
+  },
+  "der reporter": {
+   "events": 80,
+   "date": 99,
+   "time": 98,
+   "town": 100,
+   "venue": 72,
+   "url": 100
+  },
   "grossenbrode.de": {
    "events": 10,
    "date": 100,
@@ -12,16 +28,8 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 51,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 41,
+  "heiligenhafen-touristik.de": {
+   "events": 18,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -36,28 +44,20 @@
    "venue": 7,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 18,
+  "luebecker-bucht-ostsee.de": {
+   "events": 41,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 113,
-   "date": 98,
-   "time": 97,
-   "town": 95,
-   "venue": 0,
-   "url": 98
-  },
-  "der reporter": {
-   "events": 72,
-   "date": 97,
-   "time": 97,
+  "Hochberg Flohmarkt": {
+   "events": 51,
+   "date": 100,
+   "time": 0,
    "town": 100,
-   "venue": 76,
+   "venue": 100,
    "url": 100
   }
  },
@@ -1301,6 +1301,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Adventsfeier des Café 60plus",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": "15:00–17:00",
+   "town": "Altenkrempe ",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/adventsfeier-des-cafe-60plus",
+   "recurring": null,
+   "description": "Altenkrempe . Die Kirchengemeinde Altenkrempe lädt zur traditionellen Adventsfeier am Mittwoch, 9. Dezember, von 15 bis 17 Uhr ins Pastorat ein. Der Helferkreis hat bereits mit den Vorbereitungen begonnen und freut sich auf einen fröhlichen Nachmittag. Bei Kaffee, Kuchen sowie Musik und netten Gespr",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
    "title": "„Salon Dahme“",
    "date": "2026-12-09",
    "dates_found": 1,
@@ -1382,6 +1396,34 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Stadtverordnetenversammlung",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/stadtverordnetenversammlung-34",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Die Stadtverordnetenversammlung der Stadt Neustadt tagt am Donnerstag, 10. Dezember, ab 16 Uhr im Sitzungssaal des Rathauses. Der öffentliche Sitzungsteil startet nach einigen Änderungen in den Ausschussmitgliedschaften und -stellvertretungen mit den Beratungen über den Stellen",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
+   "title": "Bücherei-Spieletreff",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "17:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Stadtbücherei",
+   "url": "https://www.der-reporter.de/neustadt/artikel/buecherei-spieletreff",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Donnerstag, 10. Dezember, findet um 17.30 Uhr der letzte Bücherei-Spieletreff in diesem Jahr in der Stadtbücherei, Waschgrabenallee 7, statt. Dabei sind Spielbegeisterte von 9 bis 99 Jahren willkommen. Es werden Lieblingsbrett- oder Kartenspiele von zu Hause und aus dem Büch",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
   },
   {
    "source": "der reporter",
@@ -1480,6 +1522,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Adventssingen",
+   "date": "2026-12-11",
+   "dates_found": 4,
+   "time": "18:00",
+   "town": "Grube",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/adventssingen-14",
+   "recurring": null,
+   "description": "Grube. Die evangelische Kirchengemeinde Grube lädt auch dieses Jahr zum Adventssingen ein. Treffen sind bei Tee, Punsch und Gebäck jeweils um 18 Uhr am Freitag, 11. Dezember, bei Alison und Axel Plön, Haakestraße 9 in Dahme, am Sonntag, 13. Dezember, bei Helge Siems und Kerstin Schmidt, Fährkamp 6 i",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
   },
   {
    "source": "der reporter",
@@ -1648,6 +1704,20 @@
    "description": "Wintermarkt auf Hof Johannisberg mit lokalen Labels, Musik und FELDLER Drinks",
    "lnglat": "11.1789251,54.501349",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Anzeige: Drei Bands aus der Region rocken die Bühne",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "20:00",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-drei-bands-aus-der-region-rocken-die-buehne",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Lokale Musik, handgemachter Sound und jede Menge Live-Energie: Unter dem Motto „Heimspiel“ lädt die Kulturwerkstatt Forum am Samstag, 12. Dezember, zu einem Konzertabend mit drei Bands aus der Region ein. Ab 20 Uhr verwandelt sich die alte Güterabfertigung in Neustadt in einen ",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
   },
   {
    "source": "der reporter",
@@ -1850,6 +1920,48 @@
   },
   {
    "source": "der reporter",
+   "title": "Kirchenschmaus",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "12:30",
+   "town": "Lensahn",
+   "venue": "Gemeindehaus",
+   "url": "https://www.der-reporter.de/neustadt/artikel/kirchenschmaus-41",
+   "recurring": null,
+   "description": "Lensahn. Am Sonntag, 13. Dezember, lädt die Ev.-Luth. Kirchengemeinde Lensahn nach dem Gottesdienst gegen 12.30 Uhr zum Kirchenschmaus ein. Das kostenlose Mittagessen wird im Gemeindehaus hinter der St. Katharinen-Kirche für alle, die kommen mögen, angeboten. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
+   "title": "Kirchenkonzerte des Blasorchester Lensahn",
+   "date": "2026-12-13",
+   "dates_found": 2,
+   "time": "19:30",
+   "town": "Lensahn/Altenkrempe",
+   "venue": "St",
+   "url": "https://www.der-reporter.de/neustadt/artikel/kirchenkonzerte-des-blasorchester-lensahn-1",
+   "recurring": null,
+   "description": "Lensahn/Altenkrempe. Am Wochenende, 11 bis 13. Dezember, findet in der St. Katharinenkirche Lensahn und in der Basilika Altenkrempe jeweils das traditionelle Kirchenkonzert des Blasorchester Lensahn statt. Das Publikum erwartet ein abwechslungsreiches Programm, das klassische Werke, moderne Pop-Klas",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
+   "title": "Scharbeutzer Adventsmarkt",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "18:00",
+   "town": "Scharbeutz",
+   "venue": "Mitte",
+   "url": "https://www.der-reporter.de/neustadt/artikel/scharbeutzer-adventsmarkt",
+   "recurring": null,
+   "description": "Scharbeutz. Alle Jahre wieder verwandelt sich am dritten Adventssonntag der Bürgerhausvorplatz in ein weihnachtliches Wintermärchen. Bereits zum 22. Mal öffnet am 13. Dezember der Scharbeutzer Adventsmarkt seine Türen und lässt die Vorfreude auf das schönste Fest des Jahres wachsen. Zwischen 13 und ",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
    "title": "Anzeige: Weihnachtstombola und Basar der Pfadfinder beim Tannenbaumverkauf",
    "date": "2026-12-13",
    "dates_found": 2,
@@ -1905,6 +2017,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Montagskreis feiert Weihnachten",
+   "date": "2026-12-14",
+   "dates_found": 2,
+   "time": "15:00",
+   "town": "Grube",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/montagskreis-feiert-weihnachten",
+   "recurring": null,
+   "description": "Grube. Die Seniorinnen und Senioren des Montagskreises der Kirchengemeinde Grube sind am Montag, 14. Dezember, um 15 Uhr zur Weihnachtsfeier im ev. Gemeindehaus eingeladen. Wer lange nicht oder nur sporadisch dabei war, ist ebenfalls willkommen. Kuchen und Kaffee, aber auch Lieder und weihnachtliche",
+   "lnglat": null,
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Wochensuche",
@@ -4736,20 +4862,6 @@
    "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
    "lnglat": null,
    "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachten gemeinsam feiern",
-   "date": null,
-   "dates_found": 0,
-   "time": "17:00–18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Gemeinschaft",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachten-gemeinsam-feiern",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Im Gemeindehaus der ev.-luth. Kirchengemeinde Neustadt wird es auch in diesem Jahr die Gelegenheit geben, den Heiligen Abend in Gemeinschaft zu verbringen. Bei einem gemeinsamen Essen wird auch wieder „Schrottjulklapp“ durchgeführt. Wer mag, kann den Gottesdienst in der Stadtki",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "fehmarn.de",
