@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-07T04:21:15",
+ "generated": "2026-12-07T14:05:03",
  "dupes_removed": 1,
  "errors": {},
- "new": 1,
+ "new": 3,
  "stats": {
+  "grossenbrode.de": {
+   "events": 10,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 15,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 30,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "Hochberg Flohmarkt": {
    "events": 48,
    "date": 100,
@@ -20,45 +44,21 @@
    "venue": 26,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 15,
+  "fehmarn.de": {
+   "events": 108,
    "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
+   "time": 99,
+   "town": 96,
+   "venue": 0,
    "url": 100
   },
   "der reporter": {
-   "events": 58,
-   "date": 98,
+   "events": 59,
+   "date": 97,
    "time": 97,
    "town": 100,
-   "venue": 74,
+   "venue": 75,
    "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 30,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 10,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 109,
-   "date": 98,
-   "time": 97,
-   "town": 94,
-   "venue": 0,
-   "url": 98
   }
  },
  "events": [
@@ -397,20 +397,6 @@
    "description": "Schönberg. Wenn der Duft von frisch gebackenen Waffeln und Crêpes durch die winterliche Luft zieht, Glühwein für wohlige Wärme sorgt und festlich geschmückte Stände zum Stöbern einladen, hält in Schönberg die Weihnachtszeit Einzug. Am Samstag, 5. Dezember, und Sonntag, 6. Dezember, verwandelt sich d",
    "lnglat": null,
    "first_seen": "2026-11-28"
-  },
-  {
-   "source": "der reporter",
-   "title": "„… Und ab die Post!“ mit dem Figurentheater Wolkenschieber",
-   "date": "2026-12-06",
-   "dates_found": 1,
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Vordergrund",
-   "url": "https://www.der-reporter.de/neustadt/artikel/und-ab-die-post-mit-dem-figurentheater-wolkenschieber",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Nikolaustag, Sonntag, 6. Dezember, um 11 Uhr stehen die kleinsten Besucher im Vordergrund bei der „Neustädter Kulturmatinee“ im Theatersaal an der Jacob-Lienau-Schule. Die Matinee für Kinder gestaltet das Figurentheater Wolkenschieber mit dem Stück „… Und ab die Post!“. Post",
-   "lnglat": null,
-   "first_seen": "2026-11-29"
   },
   {
    "source": "der reporter",
@@ -1888,6 +1874,20 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "der reporter",
+   "title": "Jahresrückblick beim Pilgern im Schlossgarten",
+   "date": "2026-12-26",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Eutin",
+   "venue": "Pilgern",
+   "url": "https://www.der-reporter.de/eutin/artikel/jahresrueckblick-beim-pilgern-im-schlossgarten",
+   "recurring": null,
+   "description": "Eutin. Am zweiten Weihnachtsfeiertag, 26. Dezember, ist noch einmal eine gute Gelegenheit, beim Pilgern durch den Schlossgarten auf das zu Ende gehende Jahr zu blicken, Ziele und Wünsche für 2027 zu formulieren oder persönlich ganz obenauf liegende Themen zu bedenken. Pilgerbegleiterin Maria Ulrich ",
+   "lnglat": null,
+   "first_seen": "2026-12-07"
+  },
+  {
    "source": "heiligenhafen-touristik.de",
    "title": "Weihnachtstreff \"Lichterglanz\"",
    "date": "2026-12-26",
@@ -2167,6 +2167,20 @@
    "description": "Nimm dir zeit für dich und richte dich auf das neue Jahr aus. Mit einer geführten Meditation, mit Karten und einer liebevoll gestalteten Atmosphäre schaffen wir Raum für Visionen, Klarheit und neue Ausrichtung.",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Konzert zum Jahresausklang ",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "18:00–19:30",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/j",
+   "recurring": null,
+   "description": "Der Fremdenverkehrsverein Westfehmarn und die Fehmarns Kirchengemeinde Petersdorf lassen das Jahr musikalisch ausklingen.",
+   "lnglat": "11.0681906,54.4800876",
+   "first_seen": "2026-12-07"
   },
   {
    "source": "fehmarn.de",
@@ -4342,6 +4356,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Weihnachtliche Gewürzausstellung in japanischen Keramiken",
+   "date": null,
+   "dates_found": 0,
+   "time": "10:00–19:00",
+   "town": "Cismar",
+   "venue": "Benutzung",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliche-gewuerzausstellung-in-japanischen-keramiken",
+   "recurring": null,
+   "description": "Cismar. In der Advents- und Weihnachtszeit lädt das Haus der Natur - Cismar wieder gemeinsam mit dem international bekannten Keramiker Jan Kollwitz zur weihnachtlichen Gewürzausstellung in japanischen Keramiken ein. Über 100 Gewürze, Räucherstoffe, Düfte und Nüsse gehen mit Keramiken aus dem anagama",
+   "lnglat": null,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "der reporter",
    "title": "Alzheimer Gesellschaft lädt zum Gedankenaustausch",
    "date": null,
    "dates_found": 0,
@@ -4353,34 +4381,6 @@
    "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
    "lnglat": null,
    "first_seen": "2026-11-21"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Aktives Yoga mit Annemarie",
-   "date": null,
-   "dates_found": 0,
-   "time": null,
-   "town": null,
-   "venue": null,
-   "url": "",
-   "recurring": null,
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Nachts im Museum",
-   "date": null,
-   "dates_found": 0,
-   "time": null,
-   "town": null,
-   "venue": null,
-   "url": "",
-   "recurring": null,
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-02"
   }
  ]
 }
