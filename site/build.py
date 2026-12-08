@@ -504,7 +504,7 @@ for k, v in {
     page = page.replace("{{" + k + "}}", v)
 import time as _t
 _v = str(int(_t.time()))
-for f in ["style.css", "app.js", "strand.js", "aktiv.js", "upload.js", "night.js"]:
+for f in ["style.css", "app.js", "strand.js", "aktiv.js", "upload.js", "night.js", "track.js"]:
     page = page.replace(f'"{f}"', f'"{f}?v={_v}"')  # Browser-Cache umgehen
 page = re.sub(r"(\d) €", "\\1\u00a0€", page)
 (HERE / "index.html").write_text(page)
@@ -541,6 +541,8 @@ LEGAL = """<!doctype html>
     <ul class="legal-links"><li><a href="./">Startseite</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></li></ul>
   </div>
 </footer>
+<script data-goatcounter="https://flo.goatcounter.com/count" async src="vendor/goatcounter/count.js"></script>
+<script src="track.js?v={v}"></script>
 </body>
 </html>
 """
