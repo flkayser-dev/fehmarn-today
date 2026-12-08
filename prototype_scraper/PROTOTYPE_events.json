@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-08T08:19:56",
- "dupes_removed": 1,
+ "generated": "2026-12-08T14:50:56",
+ "dupes_removed": 2,
  "errors": {},
- "new": 1,
+ "new": 2,
  "stats": {
-  "der reporter": {
-   "events": 54,
-   "date": 96,
-   "time": 98,
-   "town": 100,
-   "venue": 78,
+  "fehmarn.de": {
+   "events": 109,
+   "date": 100,
+   "time": 99,
+   "town": 96,
+   "venue": 0,
    "url": 100
   },
   "grossenbrode.de": {
@@ -28,24 +28,24 @@
    "venue": 27,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 15,
+  "luebecker-bucht-ostsee.de": {
+   "events": 30,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 108,
-   "date": 100,
-   "time": 99,
-   "town": 96,
-   "venue": 0,
+  "der reporter": {
+   "events": 55,
+   "date": 96,
+   "time": 98,
+   "town": 100,
+   "venue": 76,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 30,
+  "heiligenhafen-touristik.de": {
+   "events": 15,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -596,13 +596,27 @@
   },
   {
    "source": "der reporter",
+   "title": "Frauenfrühstück",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "09:30–11:00",
+   "town": "Grömitz",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/frauenfruehstueck-68",
+   "recurring": null,
+   "description": "Grömitz. Das Grömitzer Frauenfrühstück findet wieder statt am Donnerstag, 10. Dezember, von 9.30 bis 11 Uhr. Alle interessierten Frauen sind eingeladen, in das Gemeindehaus „Nicolaiblick“ neben der Kirche zu kommen. Das Thema lautet „Ein jeder habe etwas“ - so können an diesem Vormittag Lieder, Gesc",
+   "lnglat": null,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "der reporter",
    "title": "Stadtverordnetenversammlung",
    "date": "2026-12-10",
    "dates_found": 1,
    "time": "16:00",
    "town": "Neustadt in Holstein",
    "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/stadtverordnetenversammlung-34",
+   "url": "https://www.der-reporter.de/neustadt/artikel/stadtverordnetenversammlung-35",
    "recurring": null,
    "description": "Neustadt in Holstein. Die Stadtverordnetenversammlung der Stadt Neustadt tagt am Donnerstag, 10. Dezember, ab 16 Uhr im Sitzungssaal des Rathauses. Der öffentliche Sitzungsteil startet nach einigen Änderungen in den Ausschussmitgliedschaften und -stellvertretungen mit den Beratungen über den Stellen",
    "lnglat": null,
@@ -2526,6 +2540,20 @@
    "description": "Fackelwanderung am Strand, Treffpunkt Fischerplatz.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Neujahrsspecial",
+   "date": "2027-01-02",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/neujahrsspecial",
+   "recurring": null,
+   "description": "Detox · Düfte · Wohlfühlen",
+   "lnglat": "11.0181219,54.4872752",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "fehmarn.de",
