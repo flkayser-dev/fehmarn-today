@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-07T14:05:03",
+ "generated": "2026-12-08T08:19:56",
  "dupes_removed": 1,
  "errors": {},
- "new": 3,
+ "new": 1,
  "stats": {
+  "der reporter": {
+   "events": 54,
+   "date": 96,
+   "time": 98,
+   "town": 100,
+   "venue": 78,
+   "url": 100
+  },
   "grossenbrode.de": {
    "events": 10,
    "date": 100,
@@ -12,12 +20,28 @@
    "venue": 100,
    "url": 100
   },
+  "Wochensuche": {
+   "events": 30,
+   "date": 100,
+   "time": 33,
+   "town": 100,
+   "venue": 27,
+   "url": 100
+  },
   "heiligenhafen-touristik.de": {
    "events": 15,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 108,
+   "date": 100,
+   "time": 99,
+   "town": 96,
+   "venue": 0,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -35,75 +59,9 @@
    "town": 100,
    "venue": 100,
    "url": 100
-  },
-  "Wochensuche": {
-   "events": 31,
-   "date": 100,
-   "time": 32,
-   "town": 100,
-   "venue": 26,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 108,
-   "date": 100,
-   "time": 99,
-   "town": 96,
-   "venue": 0,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 59,
-   "date": 97,
-   "time": 97,
-   "town": 100,
-   "venue": 75,
-   "url": 100
   }
  },
  "events": [
-  {
-   "source": "der reporter",
-   "title": "450 Gäste feiern das CLASSICAL BEAT-Festivalfinale in Travemünde",
-   "date": "2026-11-08",
-   "dates_found": 1,
-   "time": null,
-   "town": "Travemünde",
-   "venue": null,
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/450-gaeste-feiern-das-classical-beat-festivalfinale-in-travemuende",
-   "recurring": null,
-   "description": "Travemünde. Das Abschlusskonzert „CHAMPAGNER! – Das prickelnde Finale“ am Sonntag, dem 8. November 2026, im Maritim Strandhotel Travemünde setzte einen festlichen Schlusspunkt unter das Festivaljahr 2026. Zu Beginn des Konzerts erinnerte Hans-Wilhelm Hagen, Leiter des CLASSICAL BEAT Festivals, an di",
-   "lnglat": null,
-   "first_seen": "2026-11-18"
-  },
-  {
-   "source": "der reporter",
-   "title": "Digitalcafé",
-   "date": "2026-11-11",
-   "dates_found": 3,
-   "time": "16:00–17:30",
-   "town": "Lensahn",
-   "venue": "Raum",
-   "url": "https://www.der-reporter.de/neustadt/artikel/digitalcafe",
-   "recurring": null,
-   "description": "Lensahn. Am Mittwoch, dem 11. November findet von 16 bis 17.30 Uhr das Digitalcafé Lensahn erstmals im Raum der AWO, Dr.-Julius-Stinde-Straße 11a, statt. Thema ist „Betrügerische Nachrichten erkennen“. Gemeinsam schauen die Teilnehmenden auf verdächtige SMS, E-Mails und Messenger-Nachrichten und übe",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Deutschlands größte mobile Eisbahn: Eiswelt Scharbeutz ist eröffnet",
-   "date": "2026-11-13",
-   "dates_found": 1,
-   "time": "12:00–18:00",
-   "town": "Scharbeutz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/deutschlands-groesste-mobile-eisbahn-eiswelt-scharbeutz-ist-eroeffnet",
-   "recurring": null,
-   "description": "Scharbeutz. Mit einem Pre-Opening für geladene Gäste hat die Eiswelt Scharbeutz am Freitag, dem 13. November 2026, im Kurpark den Auftakt zur Saison 2026/27 gefeiert. Die nach Angaben der Tourismus-Agentur Lübecker Bucht größte mobile Eisbahn Deutschlands geht damit in ihre dritte Saison in dieser G",
-   "lnglat": null,
-   "first_seen": "2026-11-18"
-  },
   {
    "source": "der reporter",
    "title": "„Up to Dad“ - Digitale Vätergruppe in Ostholstein",
@@ -117,20 +75,6 @@
    "description": "Eutin. Anlässlich des Weltmännertags am 19. November startet die digitale Vätergruppe „Up to Dad“ in Ostholstein. Viele Väter fühlen sich zwischen beruflichem Druck, familiären Erwartungen und eigenen Ansprüchen permanent unter Spannung. Dabei unterschätzen sie ihren Einfluss auf die Gesamtatmosphär",
    "lnglat": null,
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "Kinder-Uni Stockelsdorf: So werden Verbrecher überführt",
-   "date": "2026-11-21",
-   "dates_found": 1,
-   "time": "10:30",
-   "town": "Stockelsdorf",
-   "venue": "Fingerabdruck",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/kinder-uni-stockelsdorf-so-werden-verbrecher-ueberfuehrt",
-   "recurring": null,
-   "description": "Stockelsdorf. Ein Fingerabdruck, eine Fußspur oder ein einzelnes Haar: Schon kleine Spuren können helfen, ein Verbrechen aufzuklären. Doch wie finden Kommissare heraus, was an einem Tatort geschehen ist? Was kann ein blauer Fleck verraten? Wie werden Fingerabdrücke genommen und Blutspuren gesichert?",
-   "lnglat": null,
-   "first_seen": "2026-11-19"
   },
   {
    "source": "der reporter",
@@ -400,62 +344,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Weihnachtliches Bilderbuchkino",
-   "date": "2026-12-07",
-   "dates_found": 1,
-   "time": "14:30",
-   "town": "Lensahn",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliches-bilderbuchkino",
-   "recurring": null,
-   "description": "Lensahn. Die Geschichte „Tomte Tummetott“ wird am Montag, 7. Dezember, um 14.30 Uhr in der Gemeindebücherei Lensahn vorgelesen. „Wenn die Sterne am Himmel funkeln und der Schnee weiß leuchtet, schleicht auf leisen Sohlen der Wichtel Tomte Tummetott im Mondlicht umher und hinterlässt winzige Fußstapf",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-07",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "21 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Achtsamkeitsmeditation",
-   "date": "2026-12-07",
-   "dates_found": 1,
-   "time": "17:00–17:45",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
-   "recurring": "3 weitere Termine",
-   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
    "title": "Grömitzer Tourismusabend",
    "date": "2026-12-08",
    "dates_found": 2,
@@ -551,6 +439,20 @@
    "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
    "lnglat": "11.0179389,54.4901715",
    "first_seen": "2026-12-03"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-08",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "20 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -1370,6 +1272,20 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2026-12-14",
+   "dates_found": 1,
+   "time": "17:00–17:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
+   "recurring": "2 weitere Termine",
+   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-15",
@@ -2178,7 +2094,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/j",
    "recurring": null,
-   "description": "Der Fremdenverkehrsverein Westfehmarn und die Fehmarns Kirchengemeinde Petersdorf lassen das Jahr musikalisch ausklingen.",
+   "description": "Der Fremdenverkehrsverein Westfehmarn und die Kirchengemeinde Petersdorf lassen das Jahr musikalisch ausklingen.",
    "lnglat": "11.0681906,54.4800876",
    "first_seen": "2026-12-07"
   },
