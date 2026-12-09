@@ -1,11 +1,43 @@
 {
- "generated": "2026-12-08T14:50:56",
+ "generated": "2026-12-09T07:45:24",
  "dupes_removed": 2,
  "errors": {},
- "new": 2,
+ "new": 10,
  "stats": {
+  "luebecker-bucht-ostsee.de": {
+   "events": 30,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 62,
+   "date": 97,
+   "time": 98,
+   "town": 100,
+   "venue": 79,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 48,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 15,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "fehmarn.de": {
-   "events": 109,
+   "events": 107,
    "date": 100,
    "time": 99,
    "town": 96,
@@ -21,43 +53,11 @@
    "url": 100
   },
   "Wochensuche": {
-   "events": 30,
+   "events": 29,
    "date": 100,
-   "time": 33,
+   "time": 34,
    "town": 100,
-   "venue": 27,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 30,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 55,
-   "date": 96,
-   "time": 98,
-   "town": 100,
-   "venue": 76,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 15,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 48,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
+   "venue": 28,
    "url": 100
   }
  },
@@ -117,6 +117,20 @@
    "description": "Dahme. Kornelia Schlundt und ihr engagiertes Team freuen sich darauf, die Dahmer Bürgerinnen und Bürger auch in diesem Jahr wieder mit Torten, frisch gebrühtem Kaffee und herzhaften Leckereien zu verwöhnen. An den folgenden Terminen beginnen jeweils um 15 Uhr im Haus des Gastes die gemütlichen Stund",
    "lnglat": null,
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "Klavierzauber bei den Winterlichtern",
+   "date": "2026-11-27",
+   "dates_found": 3,
+   "time": "16:00–18:00",
+   "town": "Grömitz",
+   "venue": "Szene",
+   "url": "https://www.der-reporter.de/neustadt/artikel/klavierzauber-bei-den-winterlichtern",
+   "recurring": null,
+   "description": "Grömitz. Vom 27. November bis zum 7. Februar kehren die Grömitzer Winterlichter zurück und tauchen das Ostseebad in ein farbenfrohes, stimmungsvolles Lichtermeer. Gäste und Einheimische können sich auf ein großflächiges Lichtspektakel freuen, das zentrale Orte wie den Sonnenkreisel, den Dünenpark un",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "der reporter",
@@ -385,104 +399,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": "4 weitere Termine",
-   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
-   "lnglat": "11.1944988,54.4362296",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Jahresabschluss-Event im DB-Infocenter",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "13:00–18:00",
-   "town": "Burg auf Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jahresabschluss-event-im-db-infocenter",
-   "recurring": null,
-   "description": "Das DB-Projekt Schienenanbindung der Festen Fehmarnbeltquerung lädt zum Jahresabschluss-Event im Infocenter auf Fehmarn ein. Kommen Sie vorbei, lauschen Sie spannenden Impulsvorträgen und nutzen Sie die Gelegenheit, bei Kaffee und Keksen mit dem Team ins Gespräch zu kommen.",
-   "lnglat": "11.1822979,54.4481313",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
-   "recurring": "4 weitere Termine",
-   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Damensauna",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/damensauna",
-   "recurring": "2 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "20 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Vorlesezeit in der Stadtbücherei",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "15:30–16:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/vorlesezeit-in-der-stadtbuecherei-12",
-   "recurring": null,
-   "description": "Eingeladen sind Kinder ab 3 Jahren, die eine halbe Stunde zuhören und mitmachen können und wollen, die Größeren auch ohne Begleitung.",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-09",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
    "source": "der reporter",
    "title": "Adventsfeier des Café 60plus",
    "date": "2026-12-09",
@@ -523,6 +439,20 @@
    "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
    "lnglat": "11.0179389,54.4901715",
    "first_seen": "2026-12-06"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-09",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "19 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -593,6 +523,34 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Sprechstunde des Bürgermeisters fällt aus",
+   "date": "2026-12-10",
+   "dates_found": 2,
+   "time": "11:00",
+   "town": "Kellenhusen",
+   "venue": "Kellenhusen",
+   "url": "https://www.der-reporter.de/neustadt/artikel/sprechstunde-des-buergermeisters-faellt-aus",
+   "recurring": null,
+   "description": "Kellenhusen. Die Bürgermeister-Sprechstunde am 10. Dezember in Kellenhusen fällt aus. Kellenhusens Bürgermeister Stefan Schwardt bietet den Einheimischen regelmäßig die Möglichkeit, sich mit Fragen und Anregungen persönlich an ihn zu wenden. Die Sprechstunde findet in der Regel jeden zweiten Donners",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Karten für das Weihnachtskonzert zu gewinnen",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "11:00",
+   "town": "Grube",
+   "venue": "Grube",
+   "url": "https://www.der-reporter.de/neustadt/artikel/karten-fuer-das-weihnachtskonzert-zu-gewinnen",
+   "recurring": null,
+   "description": "Grube. Auch in diesem Jahr wird die weihnachtlich geschmückte St. Jürgen Kirche in Grube alle Konzertbesucher am Donnerstag, 10. Dezember, stimmungsvoll auf die Weihnachtszeit einstimmen. Le-Jo-To-Ni - die vier Vollblutmusiker Lene Krämer, Joachim Roth, Jens Tolksdorf und Nini Übel haben eine besond",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "der reporter",
@@ -708,6 +666,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "11:00–11:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": "3 weitere Termine",
+   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
+   "lnglat": "11.1944988,54.4362296",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Qigong",
    "date": "2026-12-10",
    "dates_found": 1,
@@ -750,20 +722,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Lichterfahrten",
-   "date": "2026-12-11",
-   "dates_found": 2,
-   "time": "16:30",
-   "town": "Fehmarn",
-   "venue": "Parkplatz",
-   "url": "https://www.der-reporter.de/fehmarn/artikel/lichterfahrten",
-   "recurring": null,
-   "description": "Fehmarn. Traditionell am zweiten Advent findet dieses Jahr am 6. Dezember um 16.30 Uhr die Lichterfahrt der weihnachtlich geschmückten Trecker durch die Burger Innenstadt statt. Anders als in den vergangenen Jahren beginnt die Lichterparade auf dem Parkplatz von Fleggaard. Die Route verläuft vom Mum",
-   "lnglat": null,
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "der reporter",
    "title": "Weihnachtlicher Dorfabend",
    "date": "2026-12-11",
    "dates_found": 1,
@@ -789,6 +747,20 @@
    "description": "Lensahn/Altenkrempe. Am Freitag, 11. Dezember, um 19.30 Uhr findet in der St. Katharinenkirche Lensahn und am Sonntag, 13. Dezember, um 18 Uhr in der Basilika Altenkrempe jeweils ein festliches Konzert des Blasorchesters Lensahn statt. Das Publikum erwartet ein abwechslungsreiches Programm, das klas",
    "lnglat": null,
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "der reporter",
+   "title": "Lichterfahrten",
+   "date": "2026-12-11",
+   "dates_found": 2,
+   "time": "16:30",
+   "town": "Fehmarn",
+   "venue": "Parkplatz",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/lichterfahrten",
+   "recurring": null,
+   "description": "Fehmarn. Traditionell am zweiten Advent findet dieses Jahr am 6. Dezember um 16.30 Uhr die Lichterfahrt der weihnachtlich geschmückten Trecker durch die Burger Innenstadt statt. Anders als in den vergangenen Jahren beginnt die Lichterparade auf dem Parkplatz von Fleggaard. Die Route verläuft vom Mum",
+   "lnglat": null,
+   "first_seen": "2026-12-04"
   },
   {
    "source": "fehmarn.de",
@@ -1002,6 +974,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
+   "recurring": "3 weitere Termine",
+   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Ausdrucksmalen in der Villa FarbenFroh ",
    "date": "2026-12-12",
    "dates_found": 1,
@@ -1173,6 +1159,48 @@
   },
   {
    "source": "der reporter",
+   "title": "Weihnachtskonzert",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "17:00",
+   "town": "Schönwalde",
+   "venue": "Kirche Schönwalde",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtskonzert-9",
+   "recurring": null,
+   "description": "Schönwalde. Am Sonntag, 13. Dezember, um 17 Uhr präsentieren der Kirchenchor „Dreiklang“, der Gospelchor „Sangena“, der Kinderchor und das Blockflötenensemble in der Kirche Schönwalde ein abwechslungsreiches Programm mit traditionellen Weihnachtsliedern, schwungvollen Gospels und internationalen Mel",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Am 3. Advent am und im Bürgerhaus: 22. Adventsmarkt",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "18:00",
+   "town": "Scharbeutz",
+   "venue": "Mitte",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/am-3-advent-am-und-im-buergerhaus-22-adventsmarkt",
+   "recurring": null,
+   "description": "Scharbeutz. Alle Jahre wieder verwandelt sich am dritten Adventssonntag der Bürgerhausvorplatz in ein weihnachtliches Wintermärchen. Bereits zum 22. Mal öffnet am 13. Dezember der Scharbeutzer Adventsmarkt seine Türen und lässt die Vorfreude auf das schönste Fest des Jahres wachsen. Zwischen 13 und ",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weltgedenktag für verstorbene Kinder",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Heiligenhafen",
+   "venue": "Heiligenhafen",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/weltgedenktag-fuer-verstorbene-kinder-1",
+   "recurring": null,
+   "description": "Heiligenhafen. Am Sonntag, dem 13. Dezember findet um 15 Uhr erstmals in Heiligenhafen eine Gedenkfeier im Rahmen des weltweiten „Worldwide Candle Lighting“ statt. Veranstaltungsort ist die Meereslounge auf der Seebrücke. Der zweite Sonntag im Dezember ist weltweit ein Tag des Erinnerns. Unter dem G",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
    "title": "Kirchenschmaus",
    "date": "2026-12-13",
    "dates_found": 1,
@@ -1314,6 +1342,20 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Damensauna",
+   "date": "2026-12-15",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/damensauna",
+   "recurring": "1 weiterer Termin",
+   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
+   "lnglat": "11.0179389,54.4901715",
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "heiligenhafen-touristik.de",
    "title": "Weihnachtslieder mit Gitarre am Strandkorb",
    "date": "2026-12-15",
@@ -1340,6 +1382,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "DRK Blutspendetermin",
+   "date": "2026-12-16",
+   "dates_found": 1,
+   "time": "15:00–19:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Gemeinschaftsschule",
+   "url": "https://www.der-reporter.de/neustadt/artikel/drk-blutspendetermin-75",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Mittwoch, 16. Dezember, von 15 bis 19.30 Uhr findet in der Jacob-Lienau-Gemeinschaftsschule, Schulstraße 2, ein Blutspendetermin des DRK Ortsvereins Neustadt statt. Terminreservierung online unter www.blutspendenordost.de/blutspendetermine oder telefonisch unter der kostenlo",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "fehmarn.de",
