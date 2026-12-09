@@ -1,33 +1,9 @@
 {
- "generated": "2026-12-09T07:45:24",
- "dupes_removed": 2,
+ "generated": "2026-12-09T17:15:36",
+ "dupes_removed": 1,
  "errors": {},
- "new": 10,
+ "new": 13,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 30,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 62,
-   "date": 97,
-   "time": 98,
-   "town": 100,
-   "venue": 79,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 48,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "heiligenhafen-touristik.de": {
    "events": 15,
    "date": 100,
@@ -36,11 +12,19 @@
    "venue": 100,
    "url": 100
   },
+  "luebecker-bucht-ostsee.de": {
+   "events": 30,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "fehmarn.de": {
-   "events": 107,
+   "events": 108,
    "date": 100,
    "time": 99,
-   "town": 96,
+   "town": 94,
    "venue": 0,
    "url": 100
   },
@@ -52,12 +36,28 @@
    "venue": 100,
    "url": 100
   },
+  "der reporter": {
+   "events": 73,
+   "date": 97,
+   "time": 99,
+   "town": 100,
+   "venue": 78,
+   "url": 100
+  },
   "Wochensuche": {
    "events": 29,
    "date": 100,
    "time": 34,
    "town": 100,
    "venue": 28,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 48,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
@@ -372,20 +372,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Weihnachtliches Seniorenfrühstück",
-   "date": "2026-12-08",
-   "dates_found": 1,
-   "time": "09:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliches-seniorenfruehstueck",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Der Seniorenbeirat der Stadt Neustadt lädt zum weihnachtlichen Frühstück am Dienstag, 8. Dezember, um 9 Uhr im Gemeindehaus in der Kirchenstraße 7 ein. Es ist das letzte gemeinsame Frühstück im Jahr 2026. Eine Anmeldung ist nicht erforderlich. (red)",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
    "title": "Senioren-Adventsfeier",
    "date": "2026-12-08",
    "dates_found": 3,
@@ -432,12 +418,12 @@
    "date": "2026-12-09",
    "dates_found": 1,
    "time": "15:00–21:00",
-   "town": "Fehmarn",
+   "town": null,
    "venue": null,
    "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
    "recurring": "6 weitere Termine",
    "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
+   "lnglat": "",
    "first_seen": "2026-12-06"
   },
   {
@@ -708,6 +694,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Plattdeutscher Nachmittag",
+   "date": "2026-12-11",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Grube",
+   "venue": "Grube",
+   "url": "https://www.der-reporter.de/neustadt/artikel/plattdeutscher-nachmittag-49",
+   "recurring": null,
+   "description": "Grube. Der Heimat- und Kulturverein Grube lädt am Freitag, 11. Dezember, um 15 Uhr zum plattdeutschen Nachmittag im Haus des Gastes ein. Gemeinsam wird in gemütlicher Runde Kaffee getrunken, Weihnachtslieder gesungen, erzählt und vorgelesen. Alle sind willkommen. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
    "title": "Adventssingen",
    "date": "2026-12-11",
    "dates_found": 4,
@@ -901,6 +901,48 @@
    "description": "Wintermarkt auf Hof Johannisberg mit lokalen Labels, Musik und FELDLER Drinks",
    "lnglat": "11.1789251,54.501349",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Advents- und Weihnachtskonzert",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Dahme",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/advents-und-weihnachtskonzert-2",
+   "recurring": null,
+   "description": "Dahme. Zu einem Advents- und Weihnachtskonzert mit dem Vokalensemble „Classic Soul Mates“ aus Ostholstein wird am Samstag, dem 12. Dezember um 16 Uhr in die Kath. Kirche St. Stephanus eingeladen. Nicola Meyer (Gesang), India Roll (Gitarre) und Daiva Krätzig (Piano und Orgel) haben ein vorweihnachtli",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Tanzfieber und Hüttengaudi",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Grömitz",
+   "venue": "Almhütte",
+   "url": "https://www.der-reporter.de/neustadt/artikel/tanzfieber-und-huettengaudi",
+   "recurring": null,
+   "description": "Grömitz. Am Samstag, 12. Dezember, um 16 Uhr präsentiert die „Central Dance Academy“ aus Neustadt eines ihrer fulminanten Tanzprogramme in der Almhütte der Grömitzer Eiszeit. Das Publikum darf sich auf eine energiegeladene und mitreißende Show voller Leidenschaft und Rhythmus freuen, die das gesamte",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Santa Lucia bringt das Licht nach Neustadt",
+   "date": "2026-12-12",
+   "dates_found": 2,
+   "time": "14:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Stück",
+   "url": "https://www.der-reporter.de/neustadt/artikel/santa-lucia-bringt-das-licht-nach-neustadt",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Ein Stück skandinavische Weihnachtstradition hält am Samstag, dem 12. Dezember, Einzug in die Neustädter Innenstadt. Die Lichterkönigin Santa Lucia und ihr Gefolge werden auf dem Wintertreff auf dem Marktplatz erwartet. Traditionell wird das Lucia-Fest in Skandinavien am 13. De",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "der reporter",
@@ -1159,6 +1201,48 @@
   },
   {
    "source": "der reporter",
+   "title": "Musik unterm Tannenbaum",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Kellenhusen",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/musik-unterm-tannenbaum-3",
+   "recurring": null,
+   "description": "Kellenhusen. Zum traditionellen „Musik unterm Tannenbaum“ laden der Tourismus-Service und der DRK-Ortsverband Kellenhusen alle Einheimischen und Gäste am Sonntag, 13. Dezember, ab 16 Uhr in den Kurpark ein. In vorweihnachtlicher Atmosphäre wird bei Musik für eine festliche Stimmung gesorgt. Der DRK-",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachtsbaumverkauf bei der Feuerwehr",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "11:00–15:00",
+   "town": "Scharbeutz",
+   "venue": "Feuerwehr Scharbeutz",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsbaumverkauf-bei-der-feuerwehr-2",
+   "recurring": null,
+   "description": "Scharbeutz. Am Samstag und Sonntag, 12. und 13. Dezember, jeweils von 11 bis 15 Uhr findet der Weihnachtsbaumverkauf der Feuerwehr Scharbeutz statt. Der Verkauf von den frisch geschlagenen Nordmanntannen findet direkt am Feuerwehrgerätehaus in der Schulstraße 7 statt. „Wir bieten wie gewohnt den Run",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
+   "title": "Ausstellung in der Schön Klinik",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "10:00–17:00",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/ausstellung-in-der-schoen-klinik-30",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Samstag und Sonntag, 12. und 13. Dezember, von 10 bis 17 Uhr findet im großen Konferenzraum der Schön Klinik eine Ausstellung statt. Gezeigt werden Lochsteine vom Ostseestrand, handgefertigte Anlasskarten und Schmuck sowie handgenähte Taschen. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
    "title": "Weihnachtskonzert",
    "date": "2026-12-13",
    "dates_found": 1,
@@ -1342,17 +1426,31 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "der reporter",
+   "title": "Weihnachtliches Vorlesen und Basteln",
+   "date": "2026-12-15",
+   "dates_found": 1,
+   "time": "15:30–16:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Stadtbücherei Neustadt",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliches-vorlesen-und-basteln",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Dienstag, 15. Dezember, findet in der Stadtbücherei Neustadt die letzte monatliche Vorlese- und Bastelveranstaltung für Kinder in diesem Jahr statt. Von 15.30 bis 16 Uhr wird in der Kinderbücherei für Kinder von vier bis acht Jahren vorgelesen. Anschließend wird zu einem wei",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Damensauna",
    "date": "2026-12-15",
    "dates_found": 1,
    "time": "15:00–21:00",
-   "town": "Fehmarn",
+   "town": null,
    "venue": null,
    "url": "https://www.fehmarn.de/event/damensauna",
    "recurring": "1 weiterer Termin",
    "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
-   "lnglat": "11.0179389,54.4901715",
+   "lnglat": "",
    "first_seen": "2026-12-09"
   },
   {
@@ -1382,6 +1480,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Senioren-Weihnachtsfeier",
+   "date": "2026-12-16",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Kellenhusen",
+   "venue": "Diekhuus",
+   "url": "https://www.der-reporter.de/neustadt/artikel/senioren-weihnachtsfeier-1",
+   "recurring": null,
+   "description": "Kellenhusen. Die Dorfkümmerei Kellenhusen lädt alle Seniorinnen und Senioren zur diesjährigen Weihnachtsfeier der Gemeinde ein. Am Mittwoch, 16. Dezember, um 15 Uhr möchte man gemeinsam im Diekhuus eine gemütliche und besinnliche Zeit verbringen. Die Seniorinnen und Senioren dürfen sich auf ein schö",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "der reporter",
@@ -1494,6 +1606,20 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "der reporter",
+   "title": "Trauercafé",
+   "date": "2026-12-18",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Lensahn",
+   "venue": "Trauercafé",
+   "url": "https://www.der-reporter.de/neustadt/artikel/trauercafe-54",
+   "recurring": null,
+   "description": "Lensahn. Am Freitag, 18. Dezember, um 16 Uhr findet wieder das Treffen im Trauercafé im Gemeindehaus Lensahn, hinter der Kirche, im Obergeschoss statt. Das Trauercafé ist ein Angebot für alle, die einen erwachsenen Angehörigen oder eine Freundin, einen Freund verloren haben. In der Trauer nicht alle",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "fehmarn.de",
@@ -2260,6 +2386,20 @@
    "first_seen": "2026-12-06"
   },
   {
+   "source": "der reporter",
+   "title": "DRK Blutspendetermin",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "15:00–19:00",
+   "town": "Lensahn",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/drk-blutspendetermin-76",
+   "recurring": null,
+   "description": "Lensahn. Das Deutsche Rote Kreuz ruft zur Blutspende am Mittwoch, 30. Dezember, von 15 bis 19 Uhr in der Grund- und Gemeinschaftsschule, Schulstraße 8, Eingang Jahnstraße, auf. Im Anschluss an die Spende gibt es ein Kuchenbüfett und ab circa 16 Uhr ein warmes Gericht. Terminreservierung online oder ",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Yoga Daily Hero Flow",
    "date": "2026-12-30",
@@ -2740,6 +2880,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Vorlesezeit im Januar in der Stadtbücherei Fehmarn",
+   "date": "2027-01-12",
+   "dates_found": 1,
+   "time": "15:30–16:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/vorlesezeit-im-januar-in-der-stadtbuecherei-fehmarn",
+   "recurring": null,
+   "description": "Wir lesen zwei Geschichten über Begegnungen mit Tieren im eigenen Haus! Ob Elefanten als Nachbarn oder ein Bär zu Besuch, Aufregung und wilde Geschichten garantiert!",
+   "lnglat": "11.1918845,54.4414114",
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "der reporter",
    "title": "Erste Hilfe Auffrischungskurse für Senioren",
    "date": "2027-01-13",
@@ -2808,6 +2962,20 @@
    "description": "Theater nach dem Krimi-Bestseller im Theatersaal der Jacob-Lienau-Schule.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "der reporter",
+   "title": "VHS-Kurse",
+   "date": "2027-01-23",
+   "dates_found": 6,
+   "time": "10:00–14:00",
+   "town": "Süsel",
+   "venue": "Januar",
+   "url": "https://www.der-reporter.de/neustadt/artikel/vhs-kurse-92",
+   "recurring": null,
+   "description": "Süsel. Bei der Volkshochschule Süsel beginnen im Januar folgende Kurse: „Resilienztraing“ - Grundlagen-Workshop mit Übungen und Anregungen für jedermann am Samstag 23. Januar, 10 bis 14 Uhr im Dorftreff Süsel. „Plattdeutsch - Snack platt, dat gifft di wat“ ab 11. Januar montags 19 bis 20.30 Uhr im D",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
   },
   {
    "source": "fehmarn.de",
@@ -3107,7 +3275,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/musik-und-kinonacht-burg",
    "recurring": null,
-   "description": "Musik und Kinonacht Burg",
+   "description": "Musik, Tanz und Kurzfilme in der Burger Altstadt. Mit einem Ticket können Sie alle teilnehmenden Spielorte besuchen.",
    "lnglat": "11.19696,54.43922",
    "first_seen": "2026-11-17"
   },
@@ -3397,7 +3565,7 @@
    "url": "https://www.fehmarn.de/event/surf-festival-fehmarn-1",
    "recurring": "3 weitere Termine",
    "description": "Wir starten wie jedes Jahr mit dem Surf-Festival in die Wassersport-Saison!",
-   "lnglat": "11.208527684212,54.411769058846",
+   "lnglat": "11.19725,54.4074",
    "first_seen": "2026-11-17"
   },
   {
@@ -4232,8 +4400,8 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/drachenfest-fehmarn-1",
    "recurring": "2 weitere Termine",
-   "description": "Das Drachenfest am Südstrand auf Fehmarn - ein Erlebnis für die ganze Familie",
-   "lnglat": "11.2051556,54.4102521",
+   "description": "Vom 15. bis 17. Oktober 2027 findet das Drachenfest wieder auf der großen Wiese vor der Westmole am Südstrand statt. Der Eintritt ist frei.",
+   "lnglat": "11.19725,54.4074",
    "first_seen": "2026-11-17"
   },
   {
