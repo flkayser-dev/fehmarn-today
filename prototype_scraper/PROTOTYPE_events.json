@@ -1,39 +1,23 @@
 {
- "generated": "2026-12-10T05:41:22",
+ "generated": "2026-12-10T11:22:13",
  "dupes_removed": 1,
  "errors": {},
- "new": 4,
+ "new": 16,
  "stats": {
-  "Wochensuche": {
-   "events": 28,
-   "date": 100,
-   "time": 36,
-   "town": 100,
-   "venue": 29,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 10,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 73,
-   "date": 97,
-   "time": 99,
-   "town": 100,
-   "venue": 78,
-   "url": 100
-  },
   "heiligenhafen-touristik.de": {
    "events": 14,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 103,
+   "date": 100,
+   "time": 99,
+   "town": 94,
+   "venue": 0,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -44,16 +28,32 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 108,
+  "Wochensuche": {
+   "events": 69,
    "date": 100,
+   "time": 61,
+   "town": 100,
+   "venue": 71,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 75,
+   "date": 97,
    "time": 99,
-   "town": 94,
-   "venue": 0,
+   "town": 99,
+   "venue": 77,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 10,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "Hochberg Flohmarkt": {
-   "events": 48,
+   "events": 57,
    "date": 100,
    "time": 0,
    "town": 100,
@@ -372,34 +372,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Senioren-Adventsfeier",
-   "date": "2026-12-08",
-   "dates_found": 3,
-   "time": "17:00",
-   "town": "Lensahn",
-   "venue": "Lensahn",
-   "url": "https://www.der-reporter.de/neustadt/artikel/senioren-adventsfeier",
-   "recurring": null,
-   "description": "Lensahn. Das Amt und die Gemeinde Lensahn, die Ev.-Luth. Kirchengemeinde Lensahn sowie das Deutsche Rote Kreuz laden zu diesjährigen Adventsnachmittagen im „Haus der Begegnung“ in Lensahn ein, am Dienstag, 8. Dezember, und Mittwoch, 9. Dezember, jeweils von 15 bis circa 17 Uhr. Den Besucher erwartet",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "source": "der reporter",
-   "title": "Adventsfeier des Café 60plus",
-   "date": "2026-12-09",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Altenkrempe ",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventsfeier-des-cafe-60plus",
-   "recurring": null,
-   "description": "Altenkrempe . Die Kirchengemeinde Altenkrempe lädt zur traditionellen Adventsfeier am Mittwoch, 9. Dezember, von 15 bis 17 Uhr ins Pastorat ein. Der Helferkreis hat bereits mit den Vorbereitungen begonnen und freut sich auf einen fröhlichen Nachmittag. Bei Kaffee, Kuchen sowie Musik und netten Gespr",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
    "title": "„Salon Dahme“",
    "date": "2026-12-09",
    "dates_found": 1,
@@ -568,6 +540,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-10",
+   "dates_found": 1,
+   "time": "14:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "27 weitere Termine",
+   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-10",
    "dates_found": 1,
@@ -607,6 +593,62 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-11",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Winterlichter: Klavierzauber",
+   "date": "2026-12-11",
+   "dates_found": [
+    "2026-12-11"
+   ],
+   "time": "16:00–18:00",
+   "town": "Grömitz",
+   "venue": "Dünenwelten, Kurpromenade 6",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/winterlichter-klavierzauber-9514140",
+   "recurring": false,
+   "description": "Klaviermusik auf der Terrasse der Dünenwelten zwischen beleuchteten Strandkörben, dazu gibt es Punsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Es war die Lerche (Komödie von Ephraim Kishon)",
+   "date": "2026-12-11",
+   "dates_found": [
+    "2026-12-11"
+   ],
+   "time": "20:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "Freiherr-vom-Stein-Schule (Theater), Adolf-Friedrich-Straße 1",
+   "url": "https://oazis.app/en/event/es-war-die-lerche-neues-globe-theater-potsdam-2026-12-11",
+   "recurring": false,
+   "description": "Komödie über das Eheleben von Romeo und Julia, die mehr als 30 Jahre nach ihrem vermeintlichen Tod wieder auftauchen. Karten über Eventim.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -833,6 +875,91 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-12",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Große Weihnachtstombola beim Tannenbaumverkauf",
+   "date": "2026-12-12",
+   "dates_found": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "time": "10:00–16:00",
+   "town": "Lensahn",
+   "venue": "Försterei Lensahn, Eutiner Str. 40",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/grosse-weihnachtstombola-beim-tannenbaumverkauf-9511315",
+   "recurring": false,
+   "description": "Weihnachtstombola mit Tannenbaumverkauf, Punsch und Waffeln. Der Erlös kommt den Pfadfindern zugute.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dahmer Dorfdisco",
+   "date": "2026-12-12",
+   "dates_found": [
+    "2026-12-12"
+   ],
+   "time": "20:00",
+   "town": "Dahme",
+   "venue": "Strandhus, An der Strandpromenade 32",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/dahmer-dorfdisco-9214747",
+   "recurring": false,
+   "description": "Tanzen, lachen und feiern bis in die frühen Morgenstunden. Mit Ostseecard frei, Einlass ab 16 Jahren.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "der reporter",
+   "title": "Dorfdisco-Weihnachtsfeierei",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "20:00",
+   "town": "Dahme",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/dorfdisco-weihnachtsfeierei",
+   "recurring": null,
+   "description": "Dahme. Unter dem Motto „Weihnachtsfeierei“ findet am Samstag, 12. Dezember, die zweite Dorfdisco der Wintersaison statt. Abgefeiert wird unter anderem mit großer Bescherung und ganz vielen Geschenken ab 20 Uhr im Dahmer Strandhus. Für beste Partymusik für alle Generationen garantieren Star-DJ Steve ",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "der reporter",
+   "title": "Zwei Adventskonzerte in Gleschendorf",
+   "date": "2026-12-12",
+   "dates_found": 2,
+   "time": "16:00",
+   "town": "Gleschendorf",
+   "venue": null,
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/zwei-adventskonzerte-in-gleschendorf",
+   "recurring": null,
+   "description": "Gleschendorf. Die Kirchengemeinde Gleschendorf lädt zu zwei Adventskonzerte um den 3. Advent in die Gleschendorfer Feldsteinkirche ein. Am Samstag, dem 12. Dezember, um 16 Uhr präsentiert der Singekreis Timmendorfer Strand sein aktuelles Adventsprogramm. An einigen Stellen sind die Zuhörer zum Mitsi",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "der reporter",
    "title": "Advents- und Weihnachtskonzert",
    "date": "2026-12-12",
@@ -915,20 +1042,6 @@
    "description": "Eutin. Im Format „ELB im Gespräch“ lädt die Eutiner Landesbibliothek zu einem Austausch am 12. Dezember 2026 um 15 Uhr ein. „Lieder vom Reisen und Bleiben“ lautet der Titel der Veranstaltung, die schon einmal im Juli dieses Jahres stattfand und nun aufgrund der damaligen großen Nachfrage wiederholt ",
    "lnglat": null,
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Adventsbasteln",
-   "date": "2026-12-12",
-   "dates_found": 1,
-   "time": "13:00–17:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/adventsbasteln-1",
-   "recurring": "1 weiterer Termin",
-   "description": "Am Wochenende 12. und 13.12. jeweils von 13 bis 17 Uhr könnt Ihr für Eure Schätze Schatzkisten falten und diese individuell dekorieren. Damit Eure \"Schätze\" für ihre Schätze einen wunderbaren Ort haben. Spontanes Erscheinen möglich.",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-24"
   },
   {
    "source": "fehmarn.de",
@@ -1130,6 +1243,63 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-13",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Große Weihnachtstombola beim Tannenbaumverkauf",
+   "date": "2026-12-13",
+   "dates_found": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "time": "10:00–16:00",
+   "town": "Lensahn",
+   "venue": "Försterei Lensahn, Eutiner Str. 40",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/grosse-weihnachtstombola-beim-tannenbaumverkauf-9511315",
+   "recurring": false,
+   "description": "Weihnachtstombola mit Tannenbaumverkauf, Punsch und Waffeln. Der Erlös kommt den Pfadfindern zugute.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "8. Oldenburger Advents- und Weihnachtsliedersingen",
+   "date": "2026-12-13",
+   "dates_found": [
+    "2026-12-13"
+   ],
+   "time": "16:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "St.-Johannis-Kirche, Wallstraße 3",
+   "url": "https://www.nordkirche.de/event/?nkce=1476697",
+   "recurring": false,
+   "description": "Gemeinsames Weihnachtsliedersingen mit Posaunenchor und Orgel in der St.-Johannis-Kirche. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "der reporter",
    "title": "Musik unterm Tannenbaum",
    "date": "2026-12-13",
@@ -1314,6 +1484,23 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "Wochensuche",
+   "title": "Lagerfeuer mit Stockbrot",
+   "date": "2026-12-14",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "time": "18:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536989",
+   "recurring": false,
+   "description": "Familienabend am offenen Feuer mit Stockbrot, Kinderpunsch oder Glühwein. Fällt bei starkem Regen oder Wind aus.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "der reporter",
    "title": "Montagskreis feiert Weihnachten",
    "date": "2026-12-14",
@@ -1412,6 +1599,39 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "Wochensuche",
+   "title": "Dünebühne: Duo-Konzert am Abend mit Nikolai Juretzka",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-16"
+   ],
+   "time": "19:00",
+   "town": "Grömitz",
+   "venue": "Dünenwelten, Kurpromenade 6",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/duenebuehne-duo-pianokonzert-am-abend-9514205",
+   "recurring": false,
+   "description": "Konzert mit dem Pianisten Nikolai Juretzka von virtuoser Klassik über Csárdás und Tango bis Swing. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "LED-/Fackelwanderung",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "time": "18:00–19:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319582",
+   "recurring": false,
+   "description": "Familienwanderung mit LED-Licht oder Fackelschein bei Nacht. Fackel oder LED-Licht 4 Euro, Kinder nur in Begleitung eines Erwachsenen.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "der reporter",
    "title": "Senioren-Weihnachtsfeier",
    "date": "2026-12-16",
@@ -1483,6 +1703,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk - Freies Töpfern – kreative Auszeit für Klein & Groß",
+   "date": "2026-12-16",
+   "dates_found": 1,
+   "time": "18:00–21:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-freies-toepfern-kreative-auszeit-fuer-klein-gross",
+   "recurring": "7 weitere Termine",
+   "description": "Freies Töpfern – kreative Auszeit für Klein & Groß Für alle die Lust haben, mit ihren eigenen Händen etwas Besonderes zu erschaffen.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Dynamisches Yoga mit Annemarie",
    "date": "2026-12-16",
    "dates_found": 1,
@@ -1522,6 +1756,36 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsbasar der Gemeinschaftsschule Grömitz",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-17"
+   ],
+   "time": "16:00–19:00",
+   "town": "Grömitz",
+   "venue": "Gemeinschaftsschule Grömitz, Gildestraße 12",
+   "url": "https://oazis.app/en/event/weihnachtsbasar-der-gemeinschaftsschule-gromitz-gromitz",
+   "recurring": false,
+   "description": "Weihnachtsbasar unter dem Motto „Ihr Kinderlein kommet“ mit Aktionen der Klassen, Tombola und Essen. Der Erlös kommt den Schülerinnen und Schülern zugute.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "der reporter",
+   "title": "Strickabend der AWO",
+   "date": "2026-12-17",
+   "dates_found": 1,
+   "time": "18:30",
+   "town": "Kellenhusen",
+   "venue": "AWO-Kellenhusen",
+   "url": "https://www.der-reporter.de/neustadt/artikel/strickabend-der-awo",
+   "recurring": null,
+   "description": "Kellenhusen. Der Ortsverein der AWO-Kellenhusen lädt am Donnerstag, 17. Dezember, um 18.30 Uhr zu einem Strickabend in das Gemeindehaus Kellenhusen, Kirchweg 20, ein. Jeder ist willkommen. In gemütlicher Runde kann man seiner Kreativität freien Lauf lassen und Tipps und Anregungen bekommen. Die Teil",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -1578,6 +1842,62 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fackelwanderung mit anschließendem Punschtrinken",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-18"
+   ],
+   "time": "19:00–20:00",
+   "town": "Grömitz",
+   "venue": "Strandhaus Grömitz, Kurpromenade 20",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/fackelwanderung-mit-anschliessendem-punschtrinken-9514161",
+   "recurring": false,
+   "description": "Fackelwanderung mit Naturführer an der Ostsee mit Geschichten zur Küste und Punsch-Gutschein. Keine Anmeldung nötig.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dünebühne: Grömitz feiert!",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-18"
+   ],
+   "time": "19:00–00:00",
+   "town": "Grömitz",
+   "venue": "Dünenwelten, Kurpromenade 6",
+   "url": "https://oazis.app/en/event/dunebuhne-gromitz-feiert-2026-12-18-2",
+   "recurring": false,
+   "description": "Partyreihe in den Dünenwelten mit DJ Gordan. Eintritt 5 Euro, ab 16 Jahren.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -1648,6 +1968,95 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Eiszeit: Eiskunstlauf-Show",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19"
+   ],
+   "time": "16:00–17:00",
+   "town": "Grömitz",
+   "venue": "Eisbahn Wiese Uferstraße",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/groemitzer-eiszeit-eiskunstlauf-show-timmendorfer-eissportverein-9513082",
+   "recurring": false,
+   "description": "Eiskunstlauf-Show des Timmendorfer Eissportvereins mit Choreografien auf dem Eis. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Eiszeit: Metro-Lounge Live",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19"
+   ],
+   "time": "19:00–23:00",
+   "town": "Grömitz",
+   "venue": "Eisbahn Wiese Uferstraße",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/groemitzer-eiszeit-metro-lounge-live-9487717",
+   "recurring": false,
+   "description": "Die Liveband Metro-Lounge spielt an der Eisbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dünebühne: Zauberabend mit Tjark Schlößer",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19"
+   ],
+   "time": "19:00",
+   "town": "Grömitz",
+   "venue": "Dünenwelten, Kurpromenade 6a",
+   "url": "https://oazis.app/en/event/dunebuhne-zauberabend-mit-tjark-schlosser",
+   "recurring": false,
+   "description": "Ein Abend zwischen Magie, Comedy und Interaktion. Eintritt 9 Euro, Kinder bis 14 Jahre 5 Euro.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Klosterführung im Kloster Cismar",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-23"
+   ],
+   "time": "15:00–16:00",
+   "town": "Cismar",
+   "venue": "Kloster Cismar, Bäderstraße 42",
+   "url": "https://oazis.app/en/event/klosterfuhrung-gromitz-2026-12-19",
+   "recurring": false,
+   "description": "Führung durch das Kloster Cismar mit dem ältesten geschnitzten Flügelaltar-Schrein. Eintritt 3 Euro.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -1762,6 +2171,46 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Familiensonntag mit Theater von Pettersson und Findus",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-20"
+   ],
+   "time": "10:00–18:00",
+   "town": "Grömitz",
+   "venue": "Dünenwelten, Kurpromenade 6",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/familiensonntag-in-der-tobeduene-mit-theater-von-pettersson-und-findus-9514188",
+   "recurring": false,
+   "description": "Familientag mit Kinderschminken, Ballonkunst und um 15 Uhr dem Weihnachtstheater von Pettersson und Findus.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Open-Air-Gottesdienst zum 4. Advent",
    "date": "2026-12-20",
@@ -1805,6 +2254,23 @@
   },
   {
    "source": "Wochensuche",
+   "title": "Lagerfeuer mit Stockbrot",
+   "date": "2026-12-21",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "time": "18:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536989",
+   "recurring": false,
+   "description": "Familienabend am offenen Feuer mit Stockbrot, Kinderpunsch oder Glühwein. Fällt bei starkem Regen oder Wind aus.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-22",
    "dates_found": 1,
@@ -1816,6 +2282,22 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Astrid Lindgrens Weihnachtswelt: Lesung",
+   "date": "2026-12-22",
+   "dates_found": [
+    "2026-12-22"
+   ],
+   "time": "15:00–16:00",
+   "town": "Dahme",
+   "venue": "Haus des Gastes, An der Strandpromenade 15",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/astrid-lindgrens-weihnachtswelt-lesung-9511248",
+   "recurring": false,
+   "description": "Susanne Hövelmann liest Weihnachtsgeschichten von Bullerbü bis Lönneberga für Kinder und Erwachsene. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
@@ -1844,6 +2326,40 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "LED-/Fackelwanderung",
+   "date": "2026-12-23",
+   "dates_found": [
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "time": "18:00–19:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319582",
+   "recurring": false,
+   "description": "Familienwanderung mit LED-Licht oder Fackelschein bei Nacht. Fackel oder LED-Licht 4 Euro, Kinder nur in Begleitung eines Erwachsenen.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Klosterführung im Kloster Cismar",
+   "date": "2026-12-23",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-23"
+   ],
+   "time": "15:00–16:00",
+   "town": "Cismar",
+   "venue": "Kloster Cismar, Bäderstraße 42",
+   "url": "https://oazis.app/en/event/klosterfuhrung-gromitz-2026-12-19",
+   "recurring": false,
+   "description": "Führung durch das Kloster Cismar mit dem ältesten geschnitzten Flügelaltar-Schrein. Eintritt 3 Euro.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -1902,6 +2418,70 @@
    "first_seen": "2026-11-27"
   },
   {
+   "source": "Wochensuche",
+   "title": "Christvesper mit Krippenspiel und Posaunenchor",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "15:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "St.-Johannis-Kirche, Wallstraße 3",
+   "url": "https://www.nordkirche.de/event/?nkce=1476722",
+   "recurring": false,
+   "description": "Christvesper an Heiligabend mit Krippenspiel und Posaunenchor, Leitung Kirchenmusikerin Annemarie Voget und Pastor Jörn Lauenroth.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christvesper mit der Kantorei",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "17:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "St.-Johannis-Kirche, Wallstraße 3",
+   "url": "https://www.nordkirche.de/event/?nkce=1476726",
+   "recurring": false,
+   "description": "Christvesper an Heiligabend mit der Kantorei, Leitung Pastor Andreas Gruben.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Ökumenischer Weihnachtsgottesdienst mit Heiligabend in Gemeinschaft",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "17:00",
+   "town": "Dahme",
+   "venue": "St. Stephanus-Kirche, An der Allee 21",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/oekum-weihnachts-gottesdienst-9488261",
+   "recurring": false,
+   "description": "Ökumenischer Gottesdienst mit Pater Ralf und Pastor Kolbe. Anschließend Einladung zu „Heiligabend in Gemeinschaft“.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christmette mit der youGO!-Band",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "23:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "St.-Johannis-Kirche, Wallstraße 3",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/heiligabend-christmette-mit-yougo-band-9508724",
+   "recurring": false,
+   "description": "Christmette an Heiligabend mit der youGO!-Band in der St.-Johannis-Kirche.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "grossenbrode.de",
    "title": "Kuscheltierandacht-für die Kleinsten in der St. Katharinen-Kirche",
    "date": "2026-12-24",
@@ -1914,6 +2494,53 @@
    "description": "Andacht für kleine Kinder mit Kuscheltier an Heiligabend.",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-25",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt Grömitz",
+   "date": "2026-12-25",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "time": "12:00",
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz, Kurpromenade",
+   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
+   "recurring": false,
+   "description": "Wintermarkt mit Heißgetränken, Essen, Kunsthandwerk und Accessoires. Abends DJ oder Livemusik.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "fehmarn.de",
@@ -1956,6 +2583,69 @@
    "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt Grömitz",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "time": "12:00",
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz, Kurpromenade",
+   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
+   "recurring": false,
+   "description": "Wintermarkt mit Heißgetränken, Essen, Kunsthandwerk und Accessoires. Abends DJ oder Livemusik.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "2. Weihnachtstag: Weihnachtskonzert",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-26"
+   ],
+   "time": "17:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "St.-Johannis-Kirche, Wallstraße 3",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/2-weihnachtstag-weihnachtskonzert/",
+   "recurring": false,
+   "description": "Weihnachtskonzert mit Posaunenchor, Kirchenchor und Jugendchor, Leitung Pastor Jörn Lauenroth und Kirchenmusiker Matthias Voget.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -2019,6 +2709,101 @@
    "description": "Winterlicher Markt im Kurpark mit Essens- und Getränkeständen, Kunsthandwerk und abends Livemusik auf der Parkbühne.",
    "lnglat": null,
    "first_seen": "2026-12-06"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt am Weissenhäuser Strand",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "time": "",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
+   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
+   "recurring": false,
+   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Wintermarkt Grömitz",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "time": "12:00",
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz, Kurpromenade",
+   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
+   "recurring": false,
+   "description": "Wintermarkt mit Heißgetränken, Essen, Kunsthandwerk und Accessoires. Abends DJ oder Livemusik.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Open Ship: Seenotrettungskreuzer „Felix Sand“",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-27"
+   ],
+   "time": "12:00–16:00",
+   "town": "Grömitz",
+   "venue": "Seebrückenkopf, Kurpromenade",
+   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
+   "recurring": false,
+   "description": "Besichtigung des Seenotrettungskreuzers „Felix Sand“, die Crew erzählt vom Leben an Bord.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Candlelight-Konzert: Highlights der Filmmusik",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-27"
+   ],
+   "time": "17:00",
+   "town": "Großenbrode",
+   "venue": "St.-Katharinen-Kirche",
+   "url": "https://oazis.app/en/event/candlelight-konzert-grossenbrode",
+   "recurring": false,
+   "description": "Das Prima Streichquartett spielt bei Kerzenschein Filmmusik von Hans Zimmer und John Williams, etwa 60 Minuten ohne Pause. Karten 19 Euro, Kinder 12 Euro.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Die NIXEN: EMOCEANS (Streichquartett)",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-27"
+   ],
+   "time": "19:30",
+   "town": "Cismar",
+   "venue": "Kloster Cismar, Gewölbesaal, Bäderstr. 42",
+   "url": "https://www.kloster-cismar.de/",
+   "recurring": false,
+   "description": "Streichquartett mit einem Programm zwischen Klassik, Filmmusik, Jazz, Pop und Rock.",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "fehmarn.de",
@@ -2373,34 +3158,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Yoga Daily Hero Flow",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "09:30–10:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/yoga-daily-hero-flow",
-   "recurring": null,
-   "description": "Gönn dir eine Bewusste Auszeit zwischen den Jahren! Im Daily Hero Flow verbinden wir Atem und Bewegung in einem kraftvollen, fließenden Vinyasa Flow. Stärke deinen Körper, finde innere Balance und starte Mit neuer Energie in den Tag.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Winter-Schneekugel aus Papier basteln",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-winter-schneekugel-aus-papier-basteln",
-   "recurring": null,
-   "description": "Tauche ein in die winterliche Bastelwelt! Gemeinsam gestalten wir eine liebevolle Winter-Schneekugel aus Papier mit Schneemann, bunten Häusern und flauschigem Watte-Schnee. Ein kreatives Winterhighlight für Kinder und Familien – einfach, gemütlich und voller Fantasie.",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "Intensivtraining für Hund & Halter:in auf Fehmarn",
    "date": "2026-12-30",
    "dates_found": 1,
@@ -2503,6 +3260,20 @@
    "description": "Winterlicher Markt im Kurpark mit Essens- und Getränkeständen, Kunsthandwerk und abends Livemusik auf der Parkbühne.",
    "lnglat": null,
    "first_seen": "2026-12-06"
+  },
+  {
+   "source": "der reporter",
+   "title": "Silvesterparties in Timmendorfer Strand und Niendorf/Ostsee",
+   "date": "2026-12-31",
+   "dates_found": 2,
+   "time": "21:00",
+   "town": null,
+   "venue": "Gemeinde Timmendorfer Strand",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/silvesterparties-in-timmendorfer-strand-und-niendorf-ostsee",
+   "recurring": null,
+   "description": "Timmendorfer Strand-Niendorf/Ostsee. Der Jahreswechsel wird in der Gemeinde Timmendorfer Strand wieder an zwei Standorten gefeiert: Am Donnerstag, dem 31. Dezember, sind Einheimische und Gäste ab 21 Uhr eingeladen, gemeinsam ins neue Jahr zu starten. In Timmendorfer Strand verwandelt sich der Strand",
+   "lnglat": null,
+   "first_seen": "2026-12-10"
   },
   {
    "source": "fehmarn.de",
@@ -3031,7 +3802,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/kinderkarneval-ff-burg",
    "recurring": null,
-   "description": "Kinderkarneval FF Burg",
+   "description": "Karneval für Kinder mit Musik, Tanz und Ballonkunst im Festzelt.",
    "lnglat": "11.19695,54.4392",
    "first_seen": "2026-11-17"
   },
@@ -3059,7 +3830,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/inselkarneval-ff-burg-1",
    "recurring": null,
-   "description": "Inselkarneval FF Burg",
+   "description": "Karnevalsparty in Burg mit aktuellen Hits, Karnevalsklassikern und Musik aus den 80ern.",
    "lnglat": "11.19695,54.4392",
    "first_seen": "2026-11-17"
   },
@@ -3093,20 +3864,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Digitaler Engel - \"Sicherheit im Internet\"",
-   "date": "2027-02-15",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitaler-engel-sicherheit-im-internet",
-   "recurring": null,
-   "description": "Spielerisches Quiz zur Internetsicherheit mit praktischen Tipps, Austausch und leicht verständlichem Lernen für alle Interessierten.",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "der reporter",
    "title": "Anzeige: Junges Theater Spektakulum spielt Schillers „Don Carlos“",
    "date": "2027-02-19",
@@ -3119,20 +3876,6 @@
    "description": "Schönberg. Mit der Inszenierung von Friedrich Schillers „Don Carlos“ verabschiedet sich das Junge Theater Spektakulum von seinem Publikum. Am 19. Februar beginnt in der Villa Tripaldi in Schönberg die definitiv letzte Aufführungsserie. Damit beenden Gunter Hagelberg (Text und Regie) und Lothar Köhrs",
    "lnglat": null,
    "first_seen": "2026-11-27"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Serhat Dogan Kabarett",
-   "date": "2027-02-20",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/serhat-dogan-kabarett",
-   "recurring": null,
-   "description": "Was passiert, wenn ein Türke mit Grönemeyer-Songs Deutsch lernt, sich in eine deutsche Sozialpädagogin verliebt, und in Sachsen Baseball spielen will? Serhat Dogan bietet eine mitreißende Mischung aus Humor und kultureller Vielfalt.",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -3221,6 +3964,21 @@
    "lnglat": null,
    "region": "außerhalb",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt CITTI-PARK Kiel",
+   "date": "2027-03-14",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "CITTI-PARK",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3005",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "Hochberg Flohmarkt",
@@ -3366,6 +4124,21 @@
    "lnglat": null,
    "region": "außerhalb",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt REWE Center Kiel",
+   "date": "2027-04-11",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "REWE Center",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3001",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "Hochberg Flohmarkt",
@@ -3570,6 +4343,21 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt CITTI-PARK Kiel",
+   "date": "2027-05-16",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "CITTI-PARK",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3006",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Aktionstag mit den Seenotrettern",
    "date": "2027-05-16",
@@ -3621,7 +4409,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/rapsbluetenfest-2027",
    "recurring": "2 weitere Termine",
-   "description": "Rapsblütenfest in Petersdorf",
+   "description": "Drei Tage Livemusik, Marktstände und ein Festumzug rund um den Petersdorfer Dorfteich. Der Eintritt ist frei.",
    "lnglat": "11.07115,54.48045",
    "first_seen": "2026-11-17"
   },
@@ -3756,6 +4544,21 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt CITTI-PARK Kiel",
+   "date": "2027-06-13",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "CITTI-PARK",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3007",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Geführte Wasservogelreservat-Fahrradtour",
    "date": "2027-06-17",
@@ -3793,7 +4596,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/midsummer-bulli-festival-1",
    "recurring": "3 weitere Termine",
-   "description": "Die längsten Tage des Jahres, 2840 Bullis, ein Konvoi um die Insel - das Bulli-Festival auf Fehmarn",
+   "description": "Bulli-Treffen in Sahrensdorf mit Livemusik, Foodtrucks und einer gemeinsamen Ausfahrt über die Insel.",
    "lnglat": "",
    "first_seen": "2026-11-17"
   },
@@ -3914,6 +4717,21 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt REWE Center Kiel",
+   "date": "2027-07-11",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "REWE Center",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3002",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Geführte Dänemark-Fahrradtour",
    "date": "2027-07-15",
@@ -3965,7 +4783,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/weinfest-fehmarn-1",
    "recurring": "3 weitere Termine",
-   "description": "Das jährliche Weinfest auf dem Burger Marktplatz auf Fehmarn",
+   "description": "Weine aus deutschen Anbaugebieten, Flammkuchen und Livemusik auf dem Burger Marktplatz. Der Eintritt ist frei.",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-11-17"
   },
@@ -4045,6 +4863,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Kindertage auf Fehmarn",
+   "date": "2027-08-02",
+   "dates_found": 1,
+   "time": "10:00–02:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/eine-woche-voller-spiel-bewegung-und-kreativer-angebote-fuer-kinder-und-familien-auf-fehma",
+   "recurring": "6 weitere Termine",
+   "description": "Eine Woche voller Spiel, Bewegung und kreativer Angebote für Kinder und Familien auf Fehmarn.",
+   "lnglat": "11.20937,54.4123",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Open-Air Kino direkt am Strand ",
    "date": "2027-08-07",
    "dates_found": 1,
@@ -4053,9 +4885,24 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/open-air-kino-am-strand-1",
    "recurring": "1 weiterer Termin",
-   "description": "Open-Air Kino direkt am Strand in Burgtiefe, Höhe Haus des Gastes, für die ganze Familie: Filmgenuss unter freiem Himmel auf Fehmarn.",
+   "description": "Am Samstag und Sonntag, 7. und 8. August 2027, wird der Südstrand in Burgtiefe zum Freiluftkino für die ganze Familie. Das Open-Air-Kino findet an beiden Tagen von 17 bis 22 Uhr am Strandzugang 10 gegenüber dem Haus des Gastes statt.",
    "lnglat": "11.20876,54.41078",
    "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt REWE Center Kiel",
+   "date": "2027-08-08",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "REWE Center",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3003",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "Hochberg Flohmarkt",
@@ -4132,48 +4979,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Geführte Heiligenhafen-Fahrradtour",
-   "date": "2027-08-26",
-   "dates_found": 1,
-   "time": "10:00–15:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/gefuehrte-heiligenhafen-fahrradtour",
-   "recurring": null,
-   "description": "Geführte Fahrradtour auf Fehmarn",
-   "lnglat": "11.200604438782,54.437928097791",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Internationale Deutsche Meisterschaft im Speedsurfen",
-   "date": "2027-08-28",
-   "dates_found": 1,
-   "time": "13:00–19:00",
-   "town": "Fehmarn OT Orth",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/internationale-deutsche-meisterschaft-im-speedsurfen",
-   "recurring": "7 weitere Termine",
-   "description": "Action pur auf dem Wasser\nNicht nur für Profies, auch Amateursurfer sind herzlich willkommen zu der Formel 1 des Surfens",
-   "lnglat": "11.05097,54.44752",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Geführte Einmal Orth und zurück-Fahrradtour",
-   "date": "2027-09-02",
-   "dates_found": 1,
-   "time": "10:00–14:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/gefuehrte-westkuestentour-fahrradtour",
-   "recurring": null,
-   "description": "Geführte Fahrradtour auf Fehmarn",
-   "lnglat": "11.200604438782,54.437928097791",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "Fehmarn-Marathon",
    "date": "2027-09-04",
    "dates_found": 1,
@@ -4182,7 +4987,7 @@
    "venue": null,
    "url": "https://www.fehmarn.de/event/fehmarn-marathon-3",
    "recurring": null,
-   "description": "Marathon\nHalbmarathon",
+   "description": "Fünf Laufstrecken auf Fehmarn, vom Minilauf über 1,4 Kilometer bis zum Marathon.",
    "lnglat": "11.218222,54.4407295",
    "first_seen": "2026-11-30"
   },
@@ -4215,6 +5020,21 @@
    "lnglat": null,
    "region": "Nachbar (HL)",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt CITTI-PARK Kiel",
+   "date": "2027-09-12",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "CITTI-PARK",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3008",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "Hochberg Flohmarkt",
@@ -4303,6 +5123,21 @@
    "lnglat": null,
    "region": "außerhalb",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt REWE Center Kiel",
+   "date": "2027-10-03",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "REWE Center",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3004",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "fehmarn.de",
@@ -4422,6 +5257,21 @@
   },
   {
    "source": "Hochberg Flohmarkt",
+   "title": "Flohmarkt CITTI-PARK Kiel",
+   "date": "2027-10-31",
+   "dates_found": 1,
+   "time": null,
+   "town": "Kiel",
+   "venue": "CITTI-PARK",
+   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=3009",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "region": "außerhalb",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Hochberg Flohmarkt",
    "title": "Flohmarkt CITTI-PARK Lübeck",
    "date": "2027-10-31",
    "dates_found": 1,
@@ -4521,763 +5371,6 @@
    "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
    "lnglat": null,
    "first_seen": "2026-11-21"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-11",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-12",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-25",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Winterlichter: Klavierzauber",
-   "date": "2026-12-11",
-   "dates_found": [
-    "2026-12-11"
-   ],
-   "time": "16:00–18:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/winterlichter-klavierzauber-9514140",
-   "recurring": false,
-   "description": "Klaviermusik auf der Terrasse der Dünenwelten zwischen beleuchteten Strandkörben, dazu gibt es Punsch.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Es war die Lerche (Komödie von Ephraim Kishon)",
-   "date": "2026-12-11",
-   "dates_found": [
-    "2026-12-11"
-   ],
-   "time": "20:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "Freiherr-vom-Stein-Schule (Theater), Adolf-Friedrich-Straße 1",
-   "url": "https://oazis.app/en/event/es-war-die-lerche-neues-globe-theater-potsdam-2026-12-11",
-   "recurring": false,
-   "description": "Komödie über das Eheleben von Romeo und Julia, die mehr als 30 Jahre nach ihrem vermeintlichen Tod wieder auftauchen. Karten über Eventim.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Große Weihnachtstombola beim Tannenbaumverkauf",
-   "date": "2026-12-12",
-   "dates_found": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "time": "10:00–16:00",
-   "town": "Lensahn",
-   "venue": "Försterei Lensahn, Eutiner Str. 40",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/grosse-weihnachtstombola-beim-tannenbaumverkauf-9511315",
-   "recurring": false,
-   "description": "Weihnachtstombola mit Tannenbaumverkauf, Punsch und Waffeln. Der Erlös kommt den Pfadfindern zugute.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Große Weihnachtstombola beim Tannenbaumverkauf",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "time": "10:00–16:00",
-   "town": "Lensahn",
-   "venue": "Försterei Lensahn, Eutiner Str. 40",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/grosse-weihnachtstombola-beim-tannenbaumverkauf-9511315",
-   "recurring": false,
-   "description": "Weihnachtstombola mit Tannenbaumverkauf, Punsch und Waffeln. Der Erlös kommt den Pfadfindern zugute.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dahmer Dorfdisco",
-   "date": "2026-12-12",
-   "dates_found": [
-    "2026-12-12"
-   ],
-   "time": "20:00",
-   "town": "Dahme",
-   "venue": "Strandhus, An der Strandpromenade 32",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/dahmer-dorfdisco-9214747",
-   "recurring": false,
-   "description": "Tanzen, lachen und feiern bis in die frühen Morgenstunden. Mit Ostseecard frei, Einlass ab 16 Jahren.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "8. Oldenburger Advents- und Weihnachtsliedersingen",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-13"
-   ],
-   "time": "16:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.nordkirche.de/event/?nkce=1476697",
-   "recurring": false,
-   "description": "Gemeinsames Weihnachtsliedersingen mit Posaunenchor und Orgel in der St.-Johannis-Kirche. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Lagerfeuer mit Stockbrot",
-   "date": "2026-12-14",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-21"
-   ],
-   "time": "18:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536989",
-   "recurring": false,
-   "description": "Familienabend am offenen Feuer mit Stockbrot, Kinderpunsch oder Glühwein. Fällt bei starkem Regen oder Wind aus.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Lagerfeuer mit Stockbrot",
-   "date": "2026-12-21",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-21"
-   ],
-   "time": "18:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536989",
-   "recurring": false,
-   "description": "Familienabend am offenen Feuer mit Stockbrot, Kinderpunsch oder Glühwein. Fällt bei starkem Regen oder Wind aus.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dünebühne: Duo-Konzert am Abend mit Nikolai Juretzka",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-16"
-   ],
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/duenebuehne-duo-pianokonzert-am-abend-9514205",
-   "recurring": false,
-   "description": "Konzert mit dem Pianisten Nikolai Juretzka von virtuoser Klassik über Csárdás und Tango bis Swing. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "LED-/Fackelwanderung",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-23"
-   ],
-   "time": "18:00–19:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319582",
-   "recurring": false,
-   "description": "Familienwanderung mit LED-Licht oder Fackelschein bei Nacht. Fackel oder LED-Licht 4 Euro, Kinder nur in Begleitung eines Erwachsenen.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "LED-/Fackelwanderung",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-23"
-   ],
-   "time": "18:00–19:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319582",
-   "recurring": false,
-   "description": "Familienwanderung mit LED-Licht oder Fackelschein bei Nacht. Fackel oder LED-Licht 4 Euro, Kinder nur in Begleitung eines Erwachsenen.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsbasar der Gemeinschaftsschule Grömitz",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-17"
-   ],
-   "time": "16:00–19:00",
-   "town": "Grömitz",
-   "venue": "Gemeinschaftsschule Grömitz, Gildestraße 12",
-   "url": "https://oazis.app/en/event/weihnachtsbasar-der-gemeinschaftsschule-gromitz-gromitz",
-   "recurring": false,
-   "description": "Weihnachtsbasar unter dem Motto „Ihr Kinderlein kommet“ mit Aktionen der Klassen, Tombola und Essen. Der Erlös kommt den Schülerinnen und Schülern zugute.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Fackelwanderung mit anschließendem Punschtrinken",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "19:00–20:00",
-   "town": "Grömitz",
-   "venue": "Strandhaus Grömitz, Kurpromenade 20",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/fackelwanderung-mit-anschliessendem-punschtrinken-9514161",
-   "recurring": false,
-   "description": "Fackelwanderung mit Naturführer an der Ostsee mit Geschichten zur Küste und Punsch-Gutschein. Keine Anmeldung nötig.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dünebühne: Grömitz feiert!",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "19:00–00:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://oazis.app/en/event/dunebuhne-gromitz-feiert-2026-12-18-2",
-   "recurring": false,
-   "description": "Partyreihe in den Dünenwelten mit DJ Gordan. Eintritt 5 Euro, ab 16 Jahren.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Eiszeit: Eiskunstlauf-Show",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "16:00–17:00",
-   "town": "Grömitz",
-   "venue": "Eisbahn Wiese Uferstraße",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/groemitzer-eiszeit-eiskunstlauf-show-timmendorfer-eissportverein-9513082",
-   "recurring": false,
-   "description": "Eiskunstlauf-Show des Timmendorfer Eissportvereins mit Choreografien auf dem Eis. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Eiszeit: Metro-Lounge Live",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "19:00–23:00",
-   "town": "Grömitz",
-   "venue": "Eisbahn Wiese Uferstraße",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/groemitzer-eiszeit-metro-lounge-live-9487717",
-   "recurring": false,
-   "description": "Die Liveband Metro-Lounge spielt an der Eisbahn. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dünebühne: Zauberabend mit Tjark Schlößer",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6a",
-   "url": "https://oazis.app/en/event/dunebuhne-zauberabend-mit-tjark-schlosser",
-   "recurring": false,
-   "description": "Ein Abend zwischen Magie, Comedy und Interaktion. Eintritt 9 Euro, Kinder bis 14 Jahre 5 Euro.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Klosterführung im Kloster Cismar",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-23"
-   ],
-   "time": "15:00–16:00",
-   "town": "Cismar",
-   "venue": "Kloster Cismar, Bäderstraße 42",
-   "url": "https://oazis.app/en/event/klosterfuhrung-gromitz-2026-12-19",
-   "recurring": false,
-   "description": "Führung durch das Kloster Cismar mit dem ältesten geschnitzten Flügelaltar-Schrein. Eintritt 3 Euro.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Klosterführung im Kloster Cismar",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-23"
-   ],
-   "time": "15:00–16:00",
-   "town": "Cismar",
-   "venue": "Kloster Cismar, Bäderstraße 42",
-   "url": "https://oazis.app/en/event/klosterfuhrung-gromitz-2026-12-19",
-   "recurring": false,
-   "description": "Führung durch das Kloster Cismar mit dem ältesten geschnitzten Flügelaltar-Schrein. Eintritt 3 Euro.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Familiensonntag mit Theater von Pettersson und Findus",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-20"
-   ],
-   "time": "10:00–18:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/familiensonntag-in-der-tobeduene-mit-theater-von-pettersson-und-findus-9514188",
-   "recurring": false,
-   "description": "Familientag mit Kinderschminken, Ballonkunst und um 15 Uhr dem Weihnachtstheater von Pettersson und Findus.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Astrid Lindgrens Weihnachtswelt: Lesung",
-   "date": "2026-12-22",
-   "dates_found": [
-    "2026-12-22"
-   ],
-   "time": "15:00–16:00",
-   "town": "Dahme",
-   "venue": "Haus des Gastes, An der Strandpromenade 15",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/astrid-lindgrens-weihnachtswelt-lesung-9511248",
-   "recurring": false,
-   "description": "Susanne Hövelmann liest Weihnachtsgeschichten von Bullerbü bis Lönneberga für Kinder und Erwachsene. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christvesper mit Krippenspiel und Posaunenchor",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "15:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.nordkirche.de/event/?nkce=1476722",
-   "recurring": false,
-   "description": "Christvesper an Heiligabend mit Krippenspiel und Posaunenchor, Leitung Kirchenmusikerin Annemarie Voget und Pastor Jörn Lauenroth.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christvesper mit der Kantorei",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "17:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.nordkirche.de/event/?nkce=1476726",
-   "recurring": false,
-   "description": "Christvesper an Heiligabend mit der Kantorei, Leitung Pastor Andreas Gruben.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Ökumenischer Weihnachtsgottesdienst mit Heiligabend in Gemeinschaft",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "17:00",
-   "town": "Dahme",
-   "venue": "St. Stephanus-Kirche, An der Allee 21",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/oekum-weihnachts-gottesdienst-9488261",
-   "recurring": false,
-   "description": "Ökumenischer Gottesdienst mit Pater Ralf und Pastor Kolbe. Anschließend Einladung zu „Heiligabend in Gemeinschaft“.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christmette mit der youGO!-Band",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "23:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/heiligabend-christmette-mit-yougo-band-9508724",
-   "recurring": false,
-   "description": "Christmette an Heiligabend mit der youGO!-Band in der St.-Johannis-Kirche.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz",
-   "date": "2026-12-25",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "Wintermarkt mit Heißgetränken, Essen, Kunsthandwerk und Accessoires. Abends DJ oder Livemusik.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "Wintermarkt mit Heißgetränken, Essen, Kunsthandwerk und Accessoires. Abends DJ oder Livemusik.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "Wintermarkt mit Heißgetränken, Essen, Kunsthandwerk und Accessoires. Abends DJ oder Livemusik.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "2. Weihnachtstag: Weihnachtskonzert",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-26"
-   ],
-   "time": "17:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/2-weihnachtstag-weihnachtskonzert/",
-   "recurring": false,
-   "description": "Weihnachtskonzert mit Posaunenchor, Kirchenchor und Jugendchor, Leitung Pastor Jörn Lauenroth und Kirchenmusiker Matthias Voget.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Open Ship: Seenotrettungskreuzer „Felix Sand“",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "12:00–16:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenkopf, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "Besichtigung des Seenotrettungskreuzers „Felix Sand“, die Crew erzählt vom Leben an Bord.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Candlelight-Konzert: Highlights der Filmmusik",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "17:00",
-   "town": "Großenbrode",
-   "venue": "St.-Katharinen-Kirche",
-   "url": "https://oazis.app/en/event/candlelight-konzert-grossenbrode",
-   "recurring": false,
-   "description": "Das Prima Streichquartett spielt bei Kerzenschein Filmmusik von Hans Zimmer und John Williams, etwa 60 Minuten ohne Pause. Karten 19 Euro, Kinder 12 Euro.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Die NIXEN: EMOCEANS (Streichquartett)",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "19:30",
-   "town": "Cismar",
-   "venue": "Kloster Cismar, Gewölbesaal, Bäderstr. 42",
-   "url": "https://www.kloster-cismar.de/",
-   "recurring": false,
-   "description": "Streichquartett mit einem Programm zwischen Klassik, Filmmusik, Jazz, Pop und Rock.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
   }
  ]
 }
