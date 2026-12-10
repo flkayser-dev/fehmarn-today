@@ -24,11 +24,13 @@ def town(t):
     t = (t or "").strip()
     if t.startswith("Fehmarn OT "):
         return t[11:] + " auf Fehmarn"
+    t = t.replace(" a.F.", " auf Fehmarn").replace(" a. F.", " auf Fehmarn")
     return t.replace(" in Holstein", "")
 
 
 def on_fehmarn(e):
-    return "Fehmarn" in (e.get("town") or "")
+    t = e.get("town") or ""
+    return "Fehmarn" in t or " a.F." in t or " a. F." in t
 
 
 FAR = re.compile(r"Kiel|Lübeck|Flensburg|Hamburg|HH-|Neumünster|Rendsburg|Schleswig|Husum")  # zu weit weg für "auf Fehmarn"
