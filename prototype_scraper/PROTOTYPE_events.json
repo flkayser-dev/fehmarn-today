@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-10T11:22:13",
+ "generated": "2026-12-10T18:50:16",
  "dupes_removed": 1,
  "errors": {},
- "new": 16,
+ "new": 8,
  "stats": {
+  "grossenbrode.de": {
+   "events": 10,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 30,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 111,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
   "heiligenhafen-touristik.de": {
    "events": 14,
    "date": 100,
@@ -12,18 +36,10 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 103,
+  "Hochberg Flohmarkt": {
+   "events": 57,
    "date": 100,
-   "time": 99,
-   "town": 94,
-   "venue": 0,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 30,
-   "date": 100,
-   "time": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -37,27 +53,11 @@
    "url": 100
   },
   "der reporter": {
-   "events": 75,
+   "events": 74,
    "date": 97,
    "time": 99,
    "town": 99,
    "venue": 77,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 10,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 57,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
    "url": 100
   }
  },
@@ -369,20 +369,6 @@
    "description": "Grömitz. Der Tourismus-Service Grömitz lädt am Dienstag, 8. Dezember, ab 17 Uhr, zum Grömitzer Tourismusabend in den Dünenwelten ein. Das Jahr 2026 neigt sich dem Ende zu und die Planungen für das Jahr 2027 laufen auf Hochtouren. Auf dem Tourismusabend möchte der Tourismus-Service Grömitz allen Part",
    "lnglat": null,
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "„Salon Dahme“",
-   "date": "2026-12-09",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Dahme",
-   "venue": "Haus",
-   "url": "https://www.der-reporter.de/neustadt/artikel/salon-dahme-15",
-   "recurring": null,
-   "description": "Dahme. Am Mittwoch, 9. Dezember, um 19 Uhr lädt Pater Ralf von der Urlaubseelsorge Ostholstein zum „Salon Dahme“ im Haus am Kurpark, An der Allee 21, ein. Zum Thema „In der Weihnachtsbäckerei - Meet & Bake“ sind Gäste aus Dahme und Umgebung eingeladen, um gemeinsam zu backen und in entspannter Atmos",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
   },
   {
    "source": "der reporter",
@@ -1045,6 +1031,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Adventsbasteln",
+   "date": "2026-12-12",
+   "dates_found": 1,
+   "time": "13:00–17:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/adventsbasteln-1",
+   "recurring": "1 weiterer Termin",
+   "description": "Am Wochenende 12. und 13.12. jeweils von 13 bis 17 Uhr könnt Ihr für Eure Schätze Schatzkisten falten und diese individuell dekorieren. Damit Eure \"Schätze\" für ihre Schätze einen wunderbaren Ort haben. Spontanes Erscheinen möglich.",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
    "date": "2026-12-12",
    "dates_found": 1,
@@ -1689,20 +1689,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "54 weitere Termine",
-   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "LemkenHafen KreativWerk - Freies Töpfern – kreative Auszeit für Klein & Groß",
    "date": "2026-12-16",
    "dates_found": 1,
@@ -1713,6 +1699,20 @@
    "recurring": "7 weitere Termine",
    "description": "Freies Töpfern – kreative Auszeit für Klein & Groß Für alle die Lust haben, mit ihren eigenen Händen etwas Besonderes zu erschaffen.",
    "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-16",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
+   "recurring": "54 weitere Termine",
+   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
+   "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-12-10"
   },
   {
@@ -3158,6 +3158,34 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Yoga Daily Hero Flow",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "09:30–10:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/yoga-daily-hero-flow",
+   "recurring": null,
+   "description": "Gönn dir eine Bewusste Auszeit zwischen den Jahren! Im Daily Hero Flow verbinden wir Atem und Bewegung in einem kraftvollen, fließenden Vinyasa Flow. Stärke deinen Körper, finde innere Balance und starte Mit neuer Energie in den Tag.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Kreativ Studio - Winter-Schneekugel aus Papier basteln",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "10:00–12:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/kreativ-studio-winter-schneekugel-aus-papier-basteln",
+   "recurring": null,
+   "description": "Tauche ein in die winterliche Bastelwelt! Gemeinsam gestalten wir eine liebevolle Winter-Schneekugel aus Papier mit Schneemann, bunten Häusern und flauschigem Watte-Schnee. Ein kreatives Winterhighlight für Kinder und Familien – einfach, gemütlich und voller Fantasie.",
+   "lnglat": "11.2092,54.41187",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Intensivtraining für Hund & Halter:in auf Fehmarn",
    "date": "2026-12-30",
    "dates_found": 1,
@@ -3864,6 +3892,20 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Digitaler Engel - \"Sicherheit im Internet\"",
+   "date": "2027-02-15",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/digitaler-engel-sicherheit-im-internet",
+   "recurring": null,
+   "description": "Spielerisches Quiz zur Internetsicherheit mit praktischen Tipps, Austausch und leicht verständlichem Lernen für alle Interessierten.",
+   "lnglat": "11.2092,54.41187",
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "der reporter",
    "title": "Anzeige: Junges Theater Spektakulum spielt Schillers „Don Carlos“",
    "date": "2027-02-19",
@@ -3876,6 +3918,20 @@
    "description": "Schönberg. Mit der Inszenierung von Friedrich Schillers „Don Carlos“ verabschiedet sich das Junge Theater Spektakulum von seinem Publikum. Am 19. Februar beginnt in der Villa Tripaldi in Schönberg die definitiv letzte Aufführungsserie. Damit beenden Gunter Hagelberg (Text und Regie) und Lothar Köhrs",
    "lnglat": null,
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Serhat Dogan Kabarett",
+   "date": "2027-02-20",
+   "dates_found": 1,
+   "time": "20:00–22:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/serhat-dogan-kabarett",
+   "recurring": null,
+   "description": "Was passiert, wenn ein Türke mit Grönemeyer-Songs Deutsch lernt, sich in eine deutsche Sozialpädagogin verliebt, und in Sachsen Baseball spielen will? Serhat Dogan bietet eine mitreißende Mischung aus Humor und kultureller Vielfalt.",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -4976,6 +5032,48 @@
    "description": "Fehmarnsches Kröpelfest",
    "lnglat": "11.0664636,54.4832186",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Geführte Heiligenhafen-Fahrradtour",
+   "date": "2027-08-26",
+   "dates_found": 1,
+   "time": "10:00–15:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/gefuehrte-heiligenhafen-fahrradtour",
+   "recurring": null,
+   "description": "Geführte Fahrradtour auf Fehmarn",
+   "lnglat": "11.200604438782,54.437928097791",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Internationale Deutsche Meisterschaft im Speedsurfen",
+   "date": "2027-08-28",
+   "dates_found": 1,
+   "time": "13:00–19:00",
+   "town": "Fehmarn OT Orth",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/internationale-deutsche-meisterschaft-im-speedsurfen",
+   "recurring": "7 weitere Termine",
+   "description": "Action pur auf dem Wasser\nNicht nur für Profies, auch Amateursurfer sind herzlich willkommen zu der Formel 1 des Surfens",
+   "lnglat": "11.05097,54.44752",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Geführte Einmal Orth und zurück-Fahrradtour",
+   "date": "2027-09-02",
+   "dates_found": 1,
+   "time": "10:00–14:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/gefuehrte-westkuestentour-fahrradtour",
+   "recurring": null,
+   "description": "Geführte Fahrradtour auf Fehmarn",
+   "lnglat": "11.200604438782,54.437928097791",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "fehmarn.de",
