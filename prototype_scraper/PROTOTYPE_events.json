@@ -1,49 +1,9 @@
 {
- "generated": "2026-12-11T12:08:45",
+ "generated": "2026-12-11T20:01:15",
  "dupes_removed": 0,
  "errors": {},
- "new": 6,
+ "new": 0,
  "stats": {
-  "Wochensuche": {
-   "events": 68,
-   "date": 100,
-   "time": 62,
-   "town": 100,
-   "venue": 72,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 111,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 14,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 57,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 69,
-   "date": 97,
-   "time": 99,
-   "town": 99,
-   "venue": 77,
-   "url": 100
-  },
   "grossenbrode.de": {
    "events": 10,
    "date": 100,
@@ -58,6 +18,46 @@
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 57,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 111,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 68,
+   "date": 100,
+   "time": 62,
+   "town": 100,
+   "venue": 72,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 14,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 69,
+   "date": 97,
+   "time": 99,
+   "town": 99,
+   "venue": 77,
    "url": 100
   }
  },
