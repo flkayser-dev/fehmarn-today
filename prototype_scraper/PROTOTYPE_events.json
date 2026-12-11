@@ -1,23 +1,15 @@
 {
- "generated": "2026-12-10T18:50:16",
- "dupes_removed": 1,
+ "generated": "2026-12-11T12:08:45",
+ "dupes_removed": 0,
  "errors": {},
- "new": 8,
+ "new": 6,
  "stats": {
-  "grossenbrode.de": {
-   "events": 10,
+  "Wochensuche": {
+   "events": 68,
    "date": 100,
-   "time": 100,
+   "time": 62,
    "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 30,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
+   "venue": 72,
    "url": 100
   },
   "fehmarn.de": {
@@ -44,38 +36,32 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 69,
-   "date": 100,
-   "time": 61,
-   "town": 100,
-   "venue": 71,
-   "url": 100
-  },
   "der reporter": {
-   "events": 74,
+   "events": 69,
    "date": 97,
    "time": 99,
    "town": 99,
    "venue": 77,
    "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 10,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 30,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
   }
  },
  "events": [
-  {
-   "source": "der reporter",
-   "title": "„Up to Dad“ - Digitale Vätergruppe in Ostholstein",
-   "date": "2026-11-19",
-   "dates_found": 2,
-   "time": "19:00–20:30",
-   "town": "Eutin",
-   "venue": "Ostholstein",
-   "url": "https://www.der-reporter.de/eutin/artikel/up-to-dad-digitale-vaetergruppe-in-ostholstein",
-   "recurring": null,
-   "description": "Eutin. Anlässlich des Weltmännertags am 19. November startet die digitale Vätergruppe „Up to Dad“ in Ostholstein. Viele Väter fühlen sich zwischen beruflichem Druck, familiären Erwartungen und eigenen Ansprüchen permanent unter Spannung. Dabei unterschätzen sie ihren Einfluss auf die Gesamtatmosphär",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
   {
    "source": "der reporter",
    "title": "Eröffnung der Weihnachtsmärkte",
@@ -145,20 +131,6 @@
    "description": "Grömitz. Wenn die Tage kürzer werden und die Vorfreude auf Weihnachten steigt, beginnt in Grömitz wieder die Zeit für winterliche Erlebnisse: Vom 27. November bis zum 6. Januar verwandelt sich die Wiese an der Uferstraße in die Grömitzer Eiszeit . Direkt an der Ostsee erwartet Einheimische und Gäste",
    "lnglat": null,
    "first_seen": "2026-11-23"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: „Oldenburger Salontage“",
-   "date": "2026-11-27",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Oldenburg in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/oldenburg/artikel/anzeige-oldenburger-salontage",
-   "recurring": null,
-   "description": "Oldenburg in Holstein. Der Kulturbund Wagrien möchte die früheren Matineen wiederbeleben und lädt am Freitag, 27. November, um 19 Uhr in die Mensa des Stadttheaters zu den ersten „Oldenburger Salontagen“ ein. Warum ein neuer Name? \"Matineen finden traditionell am Vormittag oder frühen Nachmittag sta",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -400,20 +372,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Frauenfrühstück",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "09:30–11:00",
-   "town": "Grömitz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/frauenfruehstueck-68",
-   "recurring": null,
-   "description": "Grömitz. Das Grömitzer Frauenfrühstück findet wieder statt am Donnerstag, 10. Dezember, von 9.30 bis 11 Uhr. Alle interessierten Frauen sind eingeladen, in das Gemeindehaus „Nicolaiblick“ neben der Kirche zu kommen. Das Thema lautet „Ein jeder habe etwas“ - so können an diesem Vormittag Lieder, Gesc",
-   "lnglat": null,
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "der reporter",
    "title": "Stadtverordnetenversammlung",
    "date": "2026-12-10",
    "dates_found": 1,
@@ -428,48 +386,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Bücherei-Spieletreff",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "17:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Stadtbücherei",
-   "url": "https://www.der-reporter.de/neustadt/artikel/buecherei-spieletreff",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Donnerstag, 10. Dezember, findet um 17.30 Uhr der letzte Bücherei-Spieletreff in diesem Jahr in der Stadtbücherei, Waschgrabenallee 7, statt. Dabei sind Spielbegeisterte von 9 bis 99 Jahren willkommen. Es werden Lieblingsbrett- oder Kartenspiele von zu Hause und aus dem Büch",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Weihnachtskonzert in der Kulturscheune Süsel",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Süsel",
-   "venue": "Kulturscheune Süsel",
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-tina-benz-konzert-in-der-kulturscheune-suesel",
-   "recurring": null,
-   "description": "Süsel. Am Donnerstag, 10. Dezember, um 19.30 Uhr stimmt Tina Benz in der Kulturscheune Süsel mit ihrem Konzert auf eine besinnliche und fröhliche Weihnachtszeit ein. Die Mezzosopranistin hat eine klassische Gesangsausbildung. Mit ihrer klangvollen, tiefen und runden Stimme bezaubert sie mit Zarah Le",
-   "lnglat": null,
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Weihnachtskonzert in der St. Jürgen Kirche",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Grube",
-   "venue": "Grube",
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-weihnachtskonzert-in-der-st-juergen-kirche",
-   "recurring": null,
-   "description": "Grube. Das Gruber Weihnachtskonzert hat Tradition. Auch in diesem Jahr wird die weihnachtlich geschmückte St. Jürgen Kirche in Grube alle Konzertbesucher am Donnerstag, 10. Dezember, um 19.30 Uhr stimmungsvoll auf die Weihnachtszeit einstimmen. „Le-Jo-To-Ni“ - die vier Vollblutmusiker Lene Krämer, J",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
    "title": "Anzeige: Nachmittagsführung „Damals war alles ... anders.“",
    "date": "2026-12-10",
    "dates_found": 2,
@@ -481,104 +397,6 @@
    "description": "Eutin. Am Donnerstag, 10. Dezember, um 15 Uhr findet im Erdgeschoss des Ostholstein-Museums eine Nachmittagsführung durch die Ausstellung „Damals war alles ... anders.“ statt. Bei einem Rundgang durch die Ausstellung wird Regine Jepp vom Büro für Eutiner Stadtgeschichte anhand der historischen Fotog",
    "lnglat": null,
    "first_seen": "2026-11-19"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Tina Benz Konzert in der Kulturscheune Süsel",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Süsel",
-   "venue": "Kulturscheune Süsel",
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-tina-benz-konzert-in-der-kulturscheune-suesel",
-   "recurring": null,
-   "description": "Süsel. Am Donnerstag, 10. Dezember, um 19.30 Uhr stimmt Tina Benz in der Kulturscheune Süsel mit ihrem Konzert auf eine besinnliche und fröhliche Weihnachtszeit ein. Die Mezzosopranistin hat eine klassische Gesangsausbildung, dank ihrer Stimmanlage mit der Richtung Musical Belt ist es ihr möglich, n",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Morgenmeditation Suprabatham",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "08:30–09:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
-   "recurring": "3 weitere Termine",
-   "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": "3 weitere Termine",
-   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
-   "lnglat": "11.1944988,54.4362296",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "14:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "27 weitere Termine",
-   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "18 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Qigong",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "18:00–19:15",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/qigong",
-   "recurring": "1 weiterer Termin",
-   "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-11",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -708,6 +526,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-11",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "26 weitere Termine",
+   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Wintermarkt auf Hof Johannisberg",
    "date": "2026-12-11",
    "dates_found": 1,
@@ -733,6 +565,20 @@
    "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
    "lnglat": "",
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-11",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "17 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -919,6 +765,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Santa Lucia bringt das Licht nach Neustadt",
+   "date": "2026-12-12",
+   "dates_found": 2,
+   "time": "14:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Stück",
+   "url": "https://www.der-reporter.de/neustadt/artikel/santa-lucia-bringt-das-licht-nach-neustadt",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Ein Stück skandinavische Weihnachtstradition hält am Samstag, dem 12. Dezember, Einzug in die Neustädter Innenstadt. Die Lichterkönigin Santa Lucia und ihr Gefolge werden auf dem Wintertreff auf dem Marktplatz erwartet. Traditionell wird das Lucia-Fest in Skandinavien am 13. De",
+   "lnglat": null,
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "der reporter",
    "title": "Dorfdisco-Weihnachtsfeierei",
    "date": "2026-12-12",
    "dates_found": 1,
@@ -970,20 +830,6 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/tanzfieber-und-huettengaudi",
    "recurring": null,
    "description": "Grömitz. Am Samstag, 12. Dezember, um 16 Uhr präsentiert die „Central Dance Academy“ aus Neustadt eines ihrer fulminanten Tanzprogramme in der Almhütte der Grömitzer Eiszeit. Das Publikum darf sich auf eine energiegeladene und mitreißende Show voller Leidenschaft und Rhythmus freuen, die das gesamte",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Santa Lucia bringt das Licht nach Neustadt",
-   "date": "2026-12-12",
-   "dates_found": 2,
-   "time": "14:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Stück",
-   "url": "https://www.der-reporter.de/neustadt/artikel/santa-lucia-bringt-das-licht-nach-neustadt",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Ein Stück skandinavische Weihnachtstradition hält am Samstag, dem 12. Dezember, Einzug in die Neustädter Innenstadt. Die Lichterkönigin Santa Lucia und ihr Gefolge werden auf dem Wintertreff auf dem Marktplatz erwartet. Traditionell wird das Lucia-Fest in Skandinavien am 13. De",
    "lnglat": null,
    "first_seen": "2026-12-09"
   },
@@ -1301,6 +1147,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Benefizkonzert mit Swinging Gospel",
+   "date": "2026-12-13",
+   "dates_found": 1,
+   "time": "16:30",
+   "town": "Heiligenhafen",
+   "venue": "Stadtkirche Heiligenhafen",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/benefizkonzert-mit-swinging-gospel",
+   "recurring": null,
+   "description": "Heiligenhafen. Am dritten Advent, dem 13. Dezember lädt der Holy Harbour Gospel Choir um 16.30 Uhr mit „Swinging Gospel“ zu einem stimmungsvollen Weihnachtskonzert in die Stadtkirche ein. Das lebendige Programm wird die Zuhörerinnen und Zuhörer mit klassischen Weihnachtsliedern sowie traditionellen ",
+   "lnglat": null,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "der reporter",
    "title": "Musik unterm Tannenbaum",
    "date": "2026-12-13",
    "dates_found": 1,
@@ -1544,6 +1404,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Lebendiger Adventskalender",
+   "date": "2026-12-15",
+   "dates_found": 1,
+   "time": "18:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.der-reporter.de/fehmarn/artikel/lebendiger-adventskalender-40",
+   "recurring": null,
+   "description": "Fehmarn. Der Ernst Ludwig Kirchner Verein lädt am Dienstag, 15. Dezember, ab 18.30 Uhr, im Rahmen des Lebendigen Adventskalenders vor den Kirchner-Wandtafeln \"Die Badenden\" im Gang am Burg Filmtheater zu einem Moment in der Adventszeit ein. Bei duftendem Punsch möchte der Verein einen Ort schaffen, ",
+   "lnglat": null,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "der reporter",
    "title": "Weihnachtliches Vorlesen und Basteln",
    "date": "2026-12-15",
    "dates_found": 1,
@@ -1555,6 +1429,20 @@
    "description": "Neustadt in Holstein. Am Dienstag, 15. Dezember, findet in der Stadtbücherei Neustadt die letzte monatliche Vorlese- und Bastelveranstaltung für Kinder in diesem Jahr statt. Von 15.30 bis 16 Uhr wird in der Kinderbücherei für Kinder von vier bis acht Jahren vorgelesen. Anschließend wird zu einem wei",
    "lnglat": null,
    "first_seen": "2026-12-09"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-15",
+   "dates_found": 1,
+   "time": "11:00–11:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": "2 weitere Termine",
+   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
+   "lnglat": "11.1944988,54.4362296",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "fehmarn.de",
@@ -1803,6 +1691,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Morgenmeditation Suprabatham",
+   "date": "2026-12-17",
+   "dates_found": 1,
+   "time": "08:30–09:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
+   "recurring": "2 weitere Termine",
+   "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Strandkorb-Adventskalender",
    "date": "2026-12-17",
    "dates_found": 1,
@@ -1814,6 +1716,20 @@
    "description": "Am 17.12. um 16:00 Uhr könnt Ihr auf dem Burger Weihnachtsmarkt das 17. Türchen des Strandkorb-Adventskalender erleben.",
    "lnglat": "11.19694,54.43929",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Qigong",
+   "date": "2026-12-17",
+   "dates_found": 1,
+   "time": "18:00–19:15",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/qigong",
+   "recurring": null,
+   "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
+   "lnglat": "11.0913506,54.4962621",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "fehmarn.de",
