@@ -1,39 +1,23 @@
 {
- "generated": "2026-12-12T12:23:11",
+ "generated": "2026-12-12T18:50:11",
  "dupes_removed": 0,
  "errors": {},
- "new": 7,
+ "new": 0,
  "stats": {
-  "der reporter": {
-   "events": 66,
-   "date": 97,
-   "time": 98,
-   "town": 98,
-   "venue": 74,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 10,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 29,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "Wochensuche": {
    "events": 63,
    "date": 100,
    "time": 62,
    "town": 100,
    "venue": 73,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 66,
+   "date": 97,
+   "time": 98,
+   "town": 98,
+   "venue": 74,
    "url": 100
   },
   "fehmarn.de": {
@@ -44,10 +28,10 @@
    "venue": 0,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 57,
+  "luebecker-bucht-ostsee.de": {
+   "events": 29,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -56,6 +40,22 @@
    "events": 11,
    "date": 100,
    "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 10,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 57,
+   "date": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
