@@ -1,17 +1,9 @@
 {
- "generated": "2026-12-13T06:10:00",
+ "generated": "2026-12-13T10:05:26",
  "dupes_removed": 0,
  "errors": {},
- "new": 7,
+ "new": 0,
  "stats": {
-  "grossenbrode.de": {
-   "events": 9,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "heiligenhafen-touristik.de": {
    "events": 9,
    "date": 100,
@@ -29,19 +21,19 @@
    "url": 100
   },
   "Wochensuche": {
-   "events": 58,
+   "events": 63,
    "date": 100,
-   "time": 62,
+   "time": 65,
    "town": 100,
-   "venue": 74,
+   "venue": 76,
    "url": 100
   },
-  "der reporter": {
-   "events": 66,
-   "date": 97,
-   "time": 98,
-   "town": 98,
-   "venue": 74,
+  "Hochberg Flohmarkt": {
+   "events": 57,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -52,10 +44,18 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 57,
+  "der reporter": {
+   "events": 66,
+   "date": 97,
+   "time": 98,
+   "town": 98,
+   "venue": 74,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -2797,6 +2797,22 @@
    "first_seen": "2026-12-06"
   },
   {
+   "source": "Wochensuche",
+   "title": "Grömitzer Eiszeit - DJ Silvester Party",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31"
+   ],
+   "time": "18:00",
+   "town": "Grömitz",
+   "venue": "Wiese Uferstraße, Uferstraße 3",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/groemitzer-eiszeit-dj-silvester-party/",
+   "recurring": false,
+   "description": "Silvesterparty mit DJ im beheizten Almhüttenzelt der Grömitzer Eiszeit, mit Getränken und Grillgerichten. Buffet mit DJ ab 18 Uhr, allgemeiner Eintritt ab 21 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-13"
+  },
+  {
    "source": "der reporter",
    "title": "Silvesterparties in Timmendorfer Strand und Niendorf/Ostsee",
    "date": "2026-12-31",
@@ -2937,22 +2953,6 @@
    "description": "Silvesterkonzert im Theatersaal der Jacob-Lienau-Schule.",
    "lnglat": null,
    "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Eiszeit - DJ Silvester Party",
-   "date": "2026-12-31",
-   "dates_found": [
-    "2026-12-31"
-   ],
-   "time": "18:00",
-   "town": "Grömitz",
-   "venue": "Wiese Uferstraße, Uferstraße 3",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/groemitzer-eiszeit-dj-silvester-party/",
-   "recurring": false,
-   "description": "Silvesterparty mit DJ im beheizten Almhüttenzelt der Grömitzer Eiszeit, mit Getränken und Grillgerichten. Buffet mit DJ ab 18 Uhr, allgemeiner Eintritt ab 21 Uhr.",
-   "lnglat": null,
-   "first_seen": "2026-12-13"
   },
   {
    "source": "Wochensuche",
@@ -3118,20 +3118,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Fackelwanderung in Scharbeutz",
-   "date": "2027-01-08",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Scharbeutz",
-   "venue": "Strandzugang rechts neben dem Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/210492/stammdaten/fackelwanderung-in-scharbeutz",
-   "recurring": null,
-   "description": "Fackelwanderung am Strand, Treffpunkt neben dem Seebrückenvorplatz.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
    "source": "Wochensuche",
    "title": "Irrlichter – Hommage an Rio Reiser",
    "date": "2027-01-08",
@@ -3162,6 +3148,20 @@
    "description": "Krimi-Dinner: Menü mit interaktiver Mitmach-Kriminalgeschichte im Restaurant Zum Farmer.",
    "lnglat": null,
    "first_seen": "2026-12-13"
+  },
+  {
+   "source": "luebecker-bucht-ostsee.de",
+   "title": "Fackelwanderung in Scharbeutz",
+   "date": "2027-01-08",
+   "dates_found": 1,
+   "time": "18:30",
+   "town": "Scharbeutz",
+   "venue": "Strandzugang rechts neben dem Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/210492/stammdaten/fackelwanderung-in-scharbeutz",
+   "recurring": null,
+   "description": "Fackelwanderung am Strand, Treffpunkt neben dem Seebrückenvorplatz.",
+   "lnglat": null,
+   "first_seen": "2026-11-27"
   },
   {
    "source": "fehmarn.de",
@@ -3306,6 +3306,22 @@
    "first_seen": "2026-11-27"
   },
   {
+   "source": "Wochensuche",
+   "title": "Passage des Todes – Dinner mit Leiche",
+   "date": "2027-01-23",
+   "dates_found": [
+    "2027-01-23"
+   ],
+   "time": "19:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "Restaurant Zum Farmer",
+   "url": "https://www.regioactive.de/freizeit/passage-des-todes-dinner-mit-leiche-oldenburg-in-holstein-restaurant-zum-farmer-2027-01-23-LdmSht6Lws",
+   "recurring": false,
+   "description": "Krimi-Dinner: Menü mit interaktiver Mitmach-Kriminalgeschichte im Restaurant Zum Farmer.",
+   "lnglat": null,
+   "first_seen": "2026-12-13"
+  },
+  {
    "source": "der reporter",
    "title": "VHS-Kurse",
    "date": "2027-01-23",
@@ -3332,22 +3348,6 @@
    "description": "Das Duo Sterehoecave möchte sein Publikum auf eine musikalische Reise mitnehmen und ein mitreißendes Programm aus Rock, Pop, Folk und südländischen Klängen präsentieren - mit zwei Stimmen und an zwei Klavieren.",
    "lnglat": "11.19525,54.44053",
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Passage des Todes – Dinner mit Leiche",
-   "date": "2027-01-23",
-   "dates_found": [
-    "2027-01-23"
-   ],
-   "time": "19:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "Restaurant Zum Farmer",
-   "url": "https://www.regioactive.de/freizeit/passage-des-todes-dinner-mit-leiche-oldenburg-in-holstein-restaurant-zum-farmer-2027-01-23-LdmSht6Lws",
-   "recurring": false,
-   "description": "Krimi-Dinner: Menü mit interaktiver Mitmach-Kriminalgeschichte im Restaurant Zum Farmer.",
-   "lnglat": null,
-   "first_seen": "2026-12-13"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
