@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T10:05:26",
+ "generated": "2026-12-13T18:19:39",
  "dupes_removed": 0,
  "errors": {},
  "new": 0,
  "stats": {
-  "heiligenhafen-touristik.de": {
-   "events": 9,
+  "Wochensuche": {
+   "events": 63,
    "date": 100,
-   "time": 100,
+   "time": 65,
    "town": 100,
-   "venue": 100,
+   "venue": 76,
    "url": 100
   },
   "fehmarn.de": {
@@ -20,24 +20,8 @@
    "venue": 0,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 63,
-   "date": 100,
-   "time": 65,
-   "town": 100,
-   "venue": 76,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 57,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -52,8 +36,24 @@
    "venue": 74,
    "url": 100
   },
-  "grossenbrode.de": {
+  "heiligenhafen-touristik.de": {
    "events": 9,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 57,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 25,
    "date": 100,
    "time": 100,
    "town": 100,
