@@ -1,23 +1,39 @@
 {
- "generated": "2026-12-13T18:19:39",
+ "generated": "2026-12-14T10:52:33",
  "dupes_removed": 0,
  "errors": {},
- "new": 0,
+ "new": 1,
  "stats": {
-  "Wochensuche": {
-   "events": 63,
+  "Hochberg Flohmarkt": {
+   "events": 56,
    "date": 100,
-   "time": 65,
+   "time": 0,
    "town": 100,
-   "venue": 76,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 53,
+   "date": 96,
+   "time": 98,
+   "town": 98,
+   "venue": 77,
    "url": 100
   },
   "fehmarn.de": {
-   "events": 108,
+   "events": 105,
    "date": 100,
    "time": 99,
    "town": 94,
    "venue": 0,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 8,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "grossenbrode.de": {
@@ -28,28 +44,12 @@
    "venue": 100,
    "url": 100
   },
-  "der reporter": {
-   "events": 66,
-   "date": 97,
-   "time": 98,
-   "town": 98,
-   "venue": 74,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 9,
+  "Wochensuche": {
+   "events": 59,
    "date": 100,
-   "time": 100,
+   "time": 66,
    "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 57,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
+   "venue": 76,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -92,20 +92,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Grömitzer Eiszeit: Wintervergnügen, Eisstockschießen und gemütliche Hüttenmomente",
-   "date": "2026-11-27",
-   "dates_found": 3,
-   "time": "17:00–21:00",
-   "town": "Grömitz",
-   "venue": "Grömitz",
-   "url": "https://www.der-reporter.de/neustadt/artikel/groemitzer-eiszeit-wintervergnuegen-eisstockschiessen-und-gemuetliche-huettenmomente",
-   "recurring": null,
-   "description": "Grömitz. Wenn die Tage kürzer werden und die Vorfreude auf Weihnachten steigt, beginnt in Grömitz wieder die Zeit für winterliche Erlebnisse: Vom 27. November bis zum 6. Januar verwandelt sich die Wiese an der Uferstraße in die Grömitzer Eiszeit . Direkt an der Ostsee erwartet Einheimische und Gäste",
-   "lnglat": null,
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "der reporter",
    "title": "Stockelsdorfer Weihnachtszauber rund um die Kirche",
    "date": "2026-11-28",
    "dates_found": 2,
@@ -145,20 +131,6 @@
    "description": "Neustadt in Holstein. Auch in diesem Jahr lädt die Evangelisch-Lutherische Kirchengemeinde Neustadt wieder zum „Lebendigen Adventskalender“ ein. An den aufgeführten Adventssamstagen wird sich ab 18 Uhr bei den Einladenden vor der Haustür getroffen, um weihnachtliche Lieder zu singen, eine Geschichte",
    "lnglat": null,
    "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "Faszination Familienforschung: Ahnen finden mit modernen Techniken",
-   "date": "2026-11-28",
-   "dates_found": 2,
-   "time": "14:00–17:00",
-   "town": "Eutin",
-   "venue": null,
-   "url": "https://www.der-reporter.de/eutin/artikel/faszination-familienforschung-ahnen-finden-mit-modernen-techniken",
-   "recurring": null,
-   "description": "Eutin. In der Reihe der Genealogie-Seminare veranstaltet die Eutiner Landesbibliothek am Samstag, 28. November, von 14 bis 17 Uhr ein Seminar, das sowohl für Anfänger als auch für Fortgeschrittene geeignet ist. Faszination Familienforschung: Ahnen finden mit modernen Techniken bietet einen Überblick",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -372,34 +344,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Santa Lucia bringt das Licht nach Neustadt",
-   "date": "2026-12-12",
-   "dates_found": 2,
-   "time": "14:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Stück",
-   "url": "https://www.der-reporter.de/neustadt/artikel/santa-lucia-bringt-das-licht-nach-neustadt",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Ein Stück skandinavische Weihnachtstradition hält am Samstag, dem 12. Dezember, Einzug in die Neustädter Innenstadt. Die Lichterkönigin Santa Lucia und ihr Gefolge werden auf dem Wintertreff auf dem Marktplatz erwartet. Traditionell wird das Lucia-Fest in Skandinavien am 13. De",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Dorfdisco-Weihnachtsfeierei",
-   "date": "2026-12-12",
-   "dates_found": 1,
-   "time": "20:00",
-   "town": "Dahme",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/dorfdisco-weihnachtsfeierei",
-   "recurring": null,
-   "description": "Dahme. Unter dem Motto „Weihnachtsfeierei“ findet am Samstag, 12. Dezember, die zweite Dorfdisco der Wintersaison statt. Abgefeiert wird unter anderem mit großer Bescherung und ganz vielen Geschenken ab 20 Uhr im Dahmer Strandhus. Für beste Partymusik für alle Generationen garantieren Star-DJ Steve ",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "der reporter",
    "title": "Zwei Adventskonzerte in Gleschendorf",
    "date": "2026-12-12",
    "dates_found": 2,
@@ -428,48 +372,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Tanzfieber und Hüttengaudi",
-   "date": "2026-12-12",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Grömitz",
-   "venue": "Almhütte",
-   "url": "https://www.der-reporter.de/neustadt/artikel/tanzfieber-und-huettengaudi",
-   "recurring": null,
-   "description": "Grömitz. Am Samstag, 12. Dezember, um 16 Uhr präsentiert die „Central Dance Academy“ aus Neustadt eines ihrer fulminanten Tanzprogramme in der Almhütte der Grömitzer Eiszeit. Das Publikum darf sich auf eine energiegeladene und mitreißende Show voller Leidenschaft und Rhythmus freuen, die das gesamte",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Drei Bands aus der Region rocken die Bühne",
-   "date": "2026-12-12",
-   "dates_found": 1,
-   "time": "20:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-drei-bands-aus-der-region-rocken-die-buehne",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Lokale Musik, handgemachter Sound und jede Menge Live-Energie: Unter dem Motto „Heimspiel“ lädt die Kulturwerkstatt Forum am Samstag, 12. Dezember, zu einem Konzertabend mit drei Bands aus der Region ein. Ab 20 Uhr verwandelt sich die alte Güterabfertigung in Neustadt in einen ",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtskonzert in der St.-Laurentius Kirche",
-   "date": "2026-12-12",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Süsel",
-   "venue": "Weihnachtskonzert",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtskonzert-in-der-st-laurentius-kirche",
-   "recurring": null,
-   "description": "Süsel. Am Samstag, 12. Dezember, um 19 Uhr spielt „Le-Jo-To-Ni“ ein Weihnachtskonzert in der St.-Laurentius Kirche in Süsel. „Le-Jo-To-Ni“ steht für Lene Krämer, Joachim Roth, Jens Tolksdorf und Nini Übel und eine Formation, die gute Laune auf die Bühne bringt. Neben ihrem Können und musikalischer S",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
    "title": "Buchvorstellung „Lieder und Bilder vom Reisen und Bleiben“",
    "date": "2026-12-12",
    "dates_found": 2,
@@ -481,78 +383,6 @@
    "description": "Eutin. Im Format „ELB im Gespräch“ lädt die Eutiner Landesbibliothek zu einem Austausch am 12. Dezember 2026 um 15 Uhr ein. „Lieder vom Reisen und Bleiben“ lautet der Titel der Veranstaltung, die schon einmal im Juli dieses Jahres stattfand und nun aufgrund der damaligen großen Nachfrage wiederholt ",
    "lnglat": null,
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "Hochberg Flohmarkt",
-   "title": "Flohmarkt famila Reinbek",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": null,
-   "town": "Reinbek",
-   "venue": "famila",
-   "url": "https://www.hochberg-flohmarkt.de/termin.php?id_termin=2806",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "region": "außerhalb",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Große Weihnachtstombola beim Tannenbaumverkauf",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "time": "10:00–16:00",
-   "town": "Lensahn",
-   "venue": "Försterei Lensahn, Eutiner Str. 40",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/grosse-weihnachtstombola-beim-tannenbaumverkauf-9511315",
-   "recurring": false,
-   "description": "Weihnachtstombola mit Tannenbaumverkauf, Punsch und Waffeln. Der Erlös kommt den Pfadfindern zugute.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "8. Oldenburger Advents- und Weihnachtsliedersingen",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-13"
-   ],
-   "time": "16:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.nordkirche.de/event/?nkce=1476697",
-   "recurring": false,
-   "description": "Gemeinsames Weihnachtsliedersingen mit Posaunenchor und Orgel in der St.-Johannis-Kirche. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
   },
   {
    "source": "der reporter",
@@ -567,62 +397,6 @@
    "description": "Heiligenhafen. Am dritten Advent, dem 13. Dezember lädt der Holy Harbour Gospel Choir um 16.30 Uhr mit „Swinging Gospel“ zu einem stimmungsvollen Weihnachtskonzert in die Stadtkirche ein. Das lebendige Programm wird die Zuhörerinnen und Zuhörer mit klassischen Weihnachtsliedern sowie traditionellen ",
    "lnglat": null,
    "first_seen": "2026-12-11"
-  },
-  {
-   "source": "der reporter",
-   "title": "Musik unterm Tannenbaum",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Kellenhusen",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/musik-unterm-tannenbaum-3",
-   "recurring": null,
-   "description": "Kellenhusen. Zum traditionellen „Musik unterm Tannenbaum“ laden der Tourismus-Service und der DRK-Ortsverband Kellenhusen alle Einheimischen und Gäste am Sonntag, 13. Dezember, ab 16 Uhr in den Kurpark ein. In vorweihnachtlicher Atmosphäre wird bei Musik für eine festliche Stimmung gesorgt. Der DRK-",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtsbaumverkauf bei der Feuerwehr",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "11:00–15:00",
-   "town": "Scharbeutz",
-   "venue": "Feuerwehr Scharbeutz",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsbaumverkauf-bei-der-feuerwehr-2",
-   "recurring": null,
-   "description": "Scharbeutz. Am Samstag und Sonntag, 12. und 13. Dezember, jeweils von 11 bis 15 Uhr findet der Weihnachtsbaumverkauf der Feuerwehr Scharbeutz statt. Der Verkauf von den frisch geschlagenen Nordmanntannen findet direkt am Feuerwehrgerätehaus in der Schulstraße 7 statt. „Wir bieten wie gewohnt den Run",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Ausstellung in der Schön Klinik",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "10:00–17:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/ausstellung-in-der-schoen-klinik-30",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Samstag und Sonntag, 12. und 13. Dezember, von 10 bis 17 Uhr findet im großen Konferenzraum der Schön Klinik eine Ausstellung statt. Gezeigt werden Lochsteine vom Ostseestrand, handgefertigte Anlasskarten und Schmuck sowie handgenähte Taschen. (red)",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtskonzert",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "17:00",
-   "town": "Schönwalde",
-   "venue": "Kirche Schönwalde",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtskonzert-9",
-   "recurring": null,
-   "description": "Schönwalde. Am Sonntag, 13. Dezember, um 17 Uhr präsentieren der Kirchenchor „Dreiklang“, der Gospelchor „Sangena“, der Kinderchor und das Blockflötenensemble in der Kirche Schönwalde ein abwechslungsreiches Programm mit traditionellen Weihnachtsliedern, schwungvollen Gospels und internationalen Mel",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
   },
   {
    "source": "der reporter",
@@ -654,48 +428,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Kirchenschmaus",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "12:30",
-   "town": "Lensahn",
-   "venue": "Gemeindehaus",
-   "url": "https://www.der-reporter.de/neustadt/artikel/kirchenschmaus-41",
-   "recurring": null,
-   "description": "Lensahn. Am Sonntag, 13. Dezember, lädt die Ev.-Luth. Kirchengemeinde Lensahn nach dem Gottesdienst gegen 12.30 Uhr zum Kirchenschmaus ein. Das kostenlose Mittagessen wird im Gemeindehaus hinter der St. Katharinen-Kirche für alle, die kommen mögen, angeboten. (red)",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
-   "title": "Kirchenkonzerte des Blasorchester Lensahn",
-   "date": "2026-12-13",
-   "dates_found": 2,
-   "time": "19:30",
-   "town": "Lensahn/Altenkrempe",
-   "venue": "St",
-   "url": "https://www.der-reporter.de/neustadt/artikel/kirchenkonzerte-des-blasorchester-lensahn-1",
-   "recurring": null,
-   "description": "Lensahn/Altenkrempe. Am Wochenende, 11 bis 13. Dezember, findet in der St. Katharinenkirche Lensahn und in der Basilika Altenkrempe jeweils das traditionelle Kirchenkonzert des Blasorchester Lensahn statt. Das Publikum erwartet ein abwechslungsreiches Programm, das klassische Werke, moderne Pop-Klas",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
-   "title": "Scharbeutzer Adventsmarkt",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Scharbeutz",
-   "venue": "Mitte",
-   "url": "https://www.der-reporter.de/neustadt/artikel/scharbeutzer-adventsmarkt",
-   "recurring": null,
-   "description": "Scharbeutz. Alle Jahre wieder verwandelt sich am dritten Adventssonntag der Bürgerhausvorplatz in ein weihnachtliches Wintermärchen. Bereits zum 22. Mal öffnet am 13. Dezember der Scharbeutzer Adventsmarkt seine Türen und lässt die Vorfreude auf das schönste Fest des Jahres wachsen. Zwischen 13 und ",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
    "title": "Anzeige: Weihnachtstombola und Basar der Pfadfinder beim Tannenbaumverkauf",
    "date": "2026-12-13",
    "dates_found": 2,
@@ -706,92 +438,6 @@
    "recurring": null,
    "description": "Lensahn. Der Förderverein Pfadfindergelände Lensahn veranstaltet zusammen mit den Lensahner Pfadfindern auch in diesem Jahr zum Tannenbaumverkauf bei der Försterei Lensahn, Eutiner Straße 40, am Samstag und Sonntag, 12. und 13. Dezember, sowie am 19. und 20. Dezember jeweils von 10 bis 16 Uhr eine g",
    "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "15 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Wintermarkt auf Hof Johannisberg",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "12:00–20:00",
-   "town": "Fehmarn OT Johannisberg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/wintermarkt-auf-hof-johannisberg-3",
-   "recurring": null,
-   "description": "Wintermarkt auf Hof Johannisberg mit lokalen Labels, Musik und FELDLER Drinks",
-   "lnglat": "11.1789251,54.501349",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Adventsbasteln",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "13:00–17:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/adventsbasteln-1",
-   "recurring": null,
-   "description": "Am Wochenende 12. und 13.12. jeweils von 13 bis 17 Uhr könnt Ihr für Eure Schätze Schatzkisten falten und diese individuell dekorieren. Damit Eure \"Schätze\" für ihre Schätze einen wunderbaren Ort haben. Spontanes Erscheinen möglich.",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtslieder-Singen",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "15:00–16:15",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtslieder-singen-1",
-   "recurring": null,
-   "description": "Die evangelisch-lutherischen Gemeinden Burg und Landkirchen laden alle Singbegeisterten zum diesjährigen Weihnachtsliedersingen ein. Es darf kräftig in die bekannten und beliebten Advents- und Weihnachtslieder mit eingestimmt werden.",
-   "lnglat": "11.19629,54.43605",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Konzert: Gospel-Christmas",
-   "date": "2026-12-13",
-   "dates_found": [
-    "2026-12-13"
-   ],
-   "time": "16:30",
-   "town": "Heiligenhafen",
-   "venue": "Stadtkirche Heiligenhafen",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=101149&secraternr=1372490",
-   "recurring": false,
-   "description": "Weihnachtliches Gospelkonzert in der Stadtkirche Heiligenhafen.",
-   "lnglat": null,
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-14",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
   {
@@ -838,6 +484,20 @@
    "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
    "lnglat": "11.0890163,54.4464411",
    "first_seen": "2026-12-13"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-14",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "14 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -1363,6 +1023,20 @@
    "description": "Partyreihe in den Dünenwelten mit DJ Gordan. Eintritt 5 Euro, ab 16 Jahren.",
    "lnglat": null,
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "der reporter",
+   "title": "Neue Partyreihe bringt die Dünenwelten zum Tanzen",
+   "date": "2026-12-18",
+   "dates_found": 4,
+   "time": "24:00",
+   "town": "Grömitz",
+   "venue": "Mittelpunkt",
+   "url": "https://www.der-reporter.de/neustadt/artikel/neue-partyreihe-bringt-die-duenenwelten-zum-tanzen",
+   "recurring": null,
+   "description": "Grömitz. Die neuen Dünenwelten werden zur Party-Location: Am Freitag, 18. Dezember, feiert „ Dünebühne - Grömitz feiert!“ Premiere. Mit DJ Gordan hinter den Turntables stehen Musik, Tanz und ausgelassene Stimmung im Mittelpunkt des Abends. Ob mit Freunden auf der Tanzfläche oder beim gemeinsamen Fei",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
   },
   {
    "source": "der reporter",
