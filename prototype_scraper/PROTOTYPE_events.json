@@ -4730,6 +4730,3243 @@
    "description": "Lensahn. Die Alzheimer Gesellschaft Ostholstein lädt an jedem ersten Mittwoch im Monat um 18 Uhr zum Gesprächskreis für pflegende Angehörige in die Räumlichkeiten des Betreuungsvereins „Nah dran“, Eutiner Straße 6 in Lensahn, ein. Als Ansprechpartnerin und Moderatorin steht die examinierte Krankensc",
    "lnglat": null,
    "first_seen": "2026-11-21"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Krippenspiel auf dem Marktplatz",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-17"
+   ],
+   "time": "16:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Marktplatz Burg auf Fehmarn",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Krippenspiel mit den Kinderchören an St. Nikolai unter der Leitung von Henning Rasch. Teil des Strandkorb-Adventskalenders auf dem Weihnachtsmarkt.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Friedenslicht-Gottesdienst auf dem Marktplatz",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-20"
+   ],
+   "time": "14:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Marktplatz Burg auf Fehmarn",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Pfadfinder aus Schönwalde bringen das Friedenslicht aus Bethlehem nach Fehmarn. Gottesdienst zum 4. Advent auf dem Weihnachtsmarkt mit Pastorin Bettina Axt.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Gottesdienst mit Krippenspiel",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-20"
+   ],
+   "time": "15:30",
+   "town": "Fehmarn OT Landkirchen",
+   "venue": "St.-Petri-Kirche Landkirchen",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Gottesdienst am 4. Advent mit Krippenspiel und Pastorin Anne Hillmann.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Heiligabend mit den Kleinsten",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "14:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "St.-Nikolai-Kirche Burg",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Eine halbe Stunde mit bekannten Liedern und der Weihnachtsgeschichte zum Mitmachen für alle ab 0 Jahren und ihre Begleitung.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Krippenspielgottesdienst mit den Kinderchören",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "15:30",
+   "town": "Burg auf Fehmarn",
+   "venue": "St.-Nikolai-Kirche Burg",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Die Kinderchöre an St. Nikolai präsentieren an Heiligabend das Krippenspiel.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christvesper",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "17:30",
+   "town": "Burg auf Fehmarn",
+   "venue": "St.-Nikolai-Kirche Burg",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Klassische Vesper an Heiligabend mit Musik, Liedern und Predigt, musikalisch gestaltet vom Gospelchor.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christmette",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "23:00",
+   "town": "Fehmarn OT Landkirchen",
+   "venue": "St.-Petri-Kirche Landkirchen",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Inselweite Christnacht in Landkirchen mit Pastor i.R. Bertolt Kark-Carlson.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Gottesdienst am 1. Weihnachtstag",
+   "date": "2026-12-25",
+   "dates_found": [
+    "2026-12-25"
+   ],
+   "time": "11:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": "St.-Johannis-Kirche Petersdorf",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Inselweiter Gottesdienst am 1. Weihnachtsfeiertag mit Pastorin Dr. Susanne Platzhoff.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Gottesdienst mit Weihnachtsbrunch",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-26"
+   ],
+   "time": "11:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "St.-Nikolai-Kirche Burg",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Gottesdienst am langen Tisch mit Erzählen und Brunch am 2. Weihnachtstag. Brötchen und Kaffee sind da, wer mag bringt etwas Belag mit.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Silvestergottesdienst für „Jung und Alt“",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31"
+   ],
+   "time": "15:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "St.-Nikolai-Kirche Burg",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Gottesdienst zum Jahresschluss für alle Generationen, noch bei Tageslicht. Mit Pastorin Bettina Axt und Henning Rasch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Gottesdienst am Altjahresabend",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31"
+   ],
+   "time": "17:00",
+   "town": "Fehmarn OT Landkirchen",
+   "venue": "St.-Petri-Kirche Landkirchen",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Gottesdienst zum Jahresende mit Pastorin Anne Hillmann.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "„Mit Sekt und Segen“",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2027-01-01"
+   ],
+   "time": "12:00",
+   "town": "Fehmarn OT Bannesdorf",
+   "venue": "St.-Johannis-Kirche Bannesdorf",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Gottesdienst an Neujahr, mit dem die Inselgemeinden das neue Jahr mit Sekt und Segen begrüßen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Lichterfest",
+   "date": "2027-01-03",
+   "dates_found": [
+    "2027-01-03"
+   ],
+   "time": "18:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": "St.-Johannis-Kirche Petersdorf",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Lichterfüllter Abendgottesdienst unter dem Weihnachtsbaum mit Musik, Texten und Aktionen zum Abschied der Weihnachtszeit. Danach gemütliches Beisammensein im Kerzenschein.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuerzangenbowle, der Film",
+   "date": "2026-12-28",
+   "dates_found": [
+    "2026-12-28"
+   ],
+   "time": "20:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Café liebevoll & KULTurlabor",
+   "url": "https://www.kulturlabor.biz/kulturprogramm",
+   "recurring": false,
+   "description": "Vorführung der Filmkomödie von 1944 mit Heinz Rühmann. Dazu gibt es Glühwein.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Carrerabahnrennen (inoffiz. Holstein-Meisterschaft)",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "13:00–17:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Café liebevoll & KULTurlabor",
+   "url": "https://www.fehmarn.de/event/carrerabahnrennen-inoffiz-holstein-meisterschaft",
+   "recurring": false,
+   "description": "Carrerabahnfahren gegen die Zeit oder einen Gegner in drei Altersklassen. Dazu gibt es Crêpes und Kuchen, spontanes Erscheinen ist möglich.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-15",
+    "2026-12-17",
+    "2026-12-22"
+   ],
+   "time": "11:00–11:30",
+   "town": "Burg auf Fehmarn",
+   "venue": "Infocenter Femern A/S, Ohrtstraße 40",
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": false,
+   "description": "Kostenlose Führung durch das Infocenter zum 18 Kilometer langen Fehmarnbelt-Tunnel. Eine Anmeldung ist nicht erforderlich.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-22",
+   "dates_found": [
+    "2026-12-15",
+    "2026-12-17",
+    "2026-12-22"
+   ],
+   "time": "11:00–11:30",
+   "town": "Burg auf Fehmarn",
+   "venue": "Infocenter Femern A/S, Ohrtstraße 40",
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": false,
+   "description": "Kostenlose Führung durch das Infocenter zum 18 Kilometer langen Fehmarnbelt-Tunnel. Eine Anmeldung ist nicht erforderlich.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Mord für Mord - Dinner mit Leiche",
+   "date": "2027-02-26",
+   "dates_found": [
+    "2027-02-26"
+   ],
+   "time": "19:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": "Strandhotel Bene, Am Südstrand 17",
+   "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/mord-fuer-mord-dinner-mit-leiche-strandhotel-bene-fehmarn-ot-burgtiefe/",
+   "recurring": false,
+   "description": "Krimidinner im Strandhotel Bene. Tickets über Eventim.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "\"Kreativkids\": Medien kreativ erleben",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-18"
+   ],
+   "time": "16:00–17:30",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=101131&secraternr=1372268",
+   "recurring": false,
+   "description": "Kinder entdecken spielerisch die Welt der Medien mit Basteln, Gestalten und kleinen Projekten. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fotoausstellung \"Schifferklavierspieler\"",
+   "date": "2027-01-06",
+   "dates_found": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "time": "14:00–18:00",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=102341&secraternr=1372492",
+   "recurring": false,
+   "description": "Zum 50-jährigen Jubiläum der Schifferklavierspieler zeigt der Seefahrerverein eine Bilderausstellung über fünf Jahrzehnte maritimer Musiktradition. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fotoausstellung \"Schifferklavierspieler\"",
+   "date": "2027-01-07",
+   "dates_found": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "time": "14:00–18:00",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=102341&secraternr=1372492",
+   "recurring": false,
+   "description": "Zum 50-jährigen Jubiläum der Schifferklavierspieler zeigt der Seefahrerverein eine Bilderausstellung über fünf Jahrzehnte maritimer Musiktradition. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fotoausstellung \"Schifferklavierspieler\"",
+   "date": "2027-01-08",
+   "dates_found": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "time": "14:00–18:00",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=102341&secraternr=1372492",
+   "recurring": false,
+   "description": "Zum 50-jährigen Jubiläum der Schifferklavierspieler zeigt der Seefahrerverein eine Bilderausstellung über fünf Jahrzehnte maritimer Musiktradition. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fotoausstellung \"Schifferklavierspieler\"",
+   "date": "2027-01-09",
+   "dates_found": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "time": "14:00–18:00",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=102341&secraternr=1372492",
+   "recurring": false,
+   "description": "Zum 50-jährigen Jubiläum der Schifferklavierspieler zeigt der Seefahrerverein eine Bilderausstellung über fünf Jahrzehnte maritimer Musiktradition. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fotoausstellung \"Schifferklavierspieler\"",
+   "date": "2027-01-10",
+   "dates_found": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "time": "14:00–18:00",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=102341&secraternr=1372492",
+   "recurring": false,
+   "description": "Zum 50-jährigen Jubiläum der Schifferklavierspieler zeigt der Seefahrerverein eine Bilderausstellung über fünf Jahrzehnte maritimer Musiktradition. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fotoausstellung \"Schifferklavierspieler\"",
+   "date": "2027-01-11",
+   "dates_found": [
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11"
+   ],
+   "time": "14:00–18:00",
+   "town": "Heiligenhafen",
+   "venue": "Stadtbücherei Heiligenhafen",
+   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=102341&secraternr=1372492",
+   "recurring": false,
+   "description": "Zum 50-jährigen Jubiläum der Schifferklavierspieler zeigt der Seefahrerverein eine Bilderausstellung über fünf Jahrzehnte maritimer Musiktradition. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Konzert mit \"Trio Varga\"",
+   "date": "2027-02-04",
+   "dates_found": [
+    "2027-02-04"
+   ],
+   "time": "19:00",
+   "town": "Heiligenhafen",
+   "venue": "Heimatmuseum, Thulboden 11a",
+   "url": "https://www.ostsee.de/heiligenhafen/veranstaltungen.php",
+   "recurring": false,
+   "description": "Das Trio Varga präsentiert erneut sein Programm \"Romantik neu gehört: Adolphe Sax und sein Traum\". Karten unter 04362 3876.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Konzert: Filmmusik auf dem Klavier",
+   "date": "2027-02-07",
+   "dates_found": [
+    "2027-02-07"
+   ],
+   "time": "15:00",
+   "town": "Heiligenhafen",
+   "venue": "Heimatmuseum, Thulboden 11a",
+   "url": "https://www.ostsee.de/heiligenhafen/veranstaltungen.php",
+   "recurring": false,
+   "description": "Klavierschülerinnen und Klavierschüler von Kinga Dierkes spielen bekannte Filmmelodien. Karten unter 04362 3876.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Konzert: Stringen Duo",
+   "date": "2027-03-04",
+   "dates_found": [
+    "2027-03-04"
+   ],
+   "time": "19:00",
+   "town": "Heiligenhafen",
+   "venue": "Heimatmuseum, Thulboden 11a",
+   "url": "https://www.ostsee.de/heiligenhafen/veranstaltungen.php",
+   "recurring": false,
+   "description": "Das Stringen Duo präsentiert sein Programm \"En concours\" für Flöte und Klavier. Karten unter 04362 3876.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Candlelight Konzert \"ABBA & Queen\"",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-27"
+   ],
+   "time": "19:00",
+   "town": "Großenbrode",
+   "venue": "St. Katharinenkirche, Teichstraße",
+   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103189&secraternr=1373386",
+   "recurring": false,
+   "description": "Zweites Candlelight Konzert des Abends in der Sankt Katharinen-Kirche mit Hits von ABBA und Queen bei Kerzenschein.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Familienquiz",
+   "date": "2026-12-28",
+   "dates_found": [
+    "2026-12-28"
+   ],
+   "time": "16:00",
+   "town": "Großenbrode",
+   "venue": "MeerHuus, Südstrand",
+   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103168&secraternr=1373138",
+   "recurring": false,
+   "description": "Quiz für Groß und Klein im MeerHuus am Südstrand.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Ferienkino: \"Mission: Mäusejagd\"",
+   "date": "2026-12-29",
+   "dates_found": [
+    "2026-12-29"
+   ],
+   "time": "17:00",
+   "town": "Großenbrode",
+   "venue": "MeerHuus, Südstrand 10",
+   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103207&secraternr=1373510",
+   "recurring": false,
+   "description": "Ferienkino im MeerHuus mit dem Weihnachtsfilm \"Mission: Mäusejagd\" (FSK 0, ca. 80 Minuten). Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grüner Montag: Holunderperlen",
+   "date": "2027-02-01",
+   "dates_found": [
+    "2027-02-01",
+    "2027-02-15"
+   ],
+   "time": "17:00–18:00",
+   "town": "Großenbrode",
+   "venue": "Café Mehlbeere, Alte Sundstraße 9",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=2653a915d&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Aus Holunderholz entstehen dekorative Perlen für selbstgemachten Holzschmuck. Bastelaktion im Bastelschuppen ohne Anmeldung, 2,50 Euro.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grüner Montag: Holunderperlen",
+   "date": "2027-02-15",
+   "dates_found": [
+    "2027-02-01",
+    "2027-02-15"
+   ],
+   "time": "17:00–18:00",
+   "town": "Großenbrode",
+   "venue": "Café Mehlbeere, Alte Sundstraße 9",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=2653a915d&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Aus Holunderholz entstehen dekorative Perlen für selbstgemachten Holzschmuck. Bastelaktion im Bastelschuppen ohne Anmeldung, 2,50 Euro.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Tanz-Tee",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-20",
+    "2027-01-17",
+    "2027-02-21"
+   ],
+   "time": "16:00–18:00",
+   "town": "Kellenhusen",
+   "venue": "Ev. Gemeindehaus, Kirchweg 20",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Tanz-Treff mit Standardtänzen für Einzelpersonen und Paare bei Tee und Kaffee, Leitung Beate Ruge. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Tanz-Tee",
+   "date": "2027-01-17",
+   "dates_found": [
+    "2026-12-20",
+    "2027-01-17",
+    "2027-02-21"
+   ],
+   "time": "16:00–18:00",
+   "town": "Kellenhusen",
+   "venue": "Ev. Gemeindehaus, Kirchweg 20",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Tanz-Treff mit Standardtänzen für Einzelpersonen und Paare bei Tee und Kaffee, Leitung Beate Ruge. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Tanz-Tee",
+   "date": "2027-02-21",
+   "dates_found": [
+    "2026-12-20",
+    "2027-01-17",
+    "2027-02-21"
+   ],
+   "time": "16:00–18:00",
+   "town": "Kellenhusen",
+   "venue": "Ev. Gemeindehaus, Kirchweg 20",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Tanz-Treff mit Standardtänzen für Einzelpersonen und Paare bei Tee und Kaffee, Leitung Beate Ruge. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fackelwanderung \"Meer und Mythen\"",
+   "date": "2026-12-29",
+   "dates_found": [
+    "2026-12-29",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Kellenhusen",
+   "venue": "Ostseestrand",
+   "url": "https://www.kellenhusen.de/veranstaltungen2026",
+   "recurring": false,
+   "description": "Eddie Behnke lädt zur Fackelwanderung rund um das Thema \"Meer und Mythen\" entlang des Ostseestrandes ein.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fackelwanderung \"Meer und Mythen\"",
+   "date": "2027-01-02",
+   "dates_found": [
+    "2026-12-29",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Kellenhusen",
+   "venue": "Ostseestrand",
+   "url": "https://www.kellenhusen.de/veranstaltungen2026",
+   "recurring": false,
+   "description": "Eddie Behnke lädt zur Fackelwanderung rund um das Thema \"Meer und Mythen\" entlang des Ostseestrandes ein.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Open-Air Silvesterparty",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31"
+   ],
+   "time": "21:00",
+   "town": "Kellenhusen",
+   "venue": "Seebrückenvorplatz, Strandpromenade",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Silvesterparty mit Höhenfeuerwerk von der Seebrücke um 0.15 Uhr und traditionellem \"Ostseewalzer\" um 0.45 Uhr. Private Pyrotechnik ist auf dem Gelände nicht erlaubt.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Neujahrs-Jazz im Diekhuus",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2027-01-01"
+   ],
+   "time": "14:00–17:00",
+   "town": "Kellenhusen",
+   "venue": "Kurpark, Strandpromenade",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Traditioneller Neujahrs-Jazz des Tourismus-Service mit der Gruppe \"Jazzbreeze\".",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Strandfeuer \"Winter Ade\"",
+   "date": "2027-02-06",
+   "dates_found": [
+    "2027-02-06"
+   ],
+   "time": null,
+   "town": "Kellenhusen",
+   "venue": "",
+   "url": "https://www.kellenhusen.de/veranstaltungen/veranstaltungen-2027",
+   "recurring": false,
+   "description": "Am 6. Februar heißt es \"Winter Ade\": Ein Fackelumzug mit Musik führt zum Strandfeuer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-25",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-28",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-29",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-30",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Grömitzer Wintermarkt",
+   "date": "2027-01-02",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "7. Grömitzer Anbaden",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2027-01-01"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Ostsee am Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/wintermarkt",
+   "recurring": false,
+   "description": "Anbaden in der eiskalten Ostsee mit DJ Ardo, Urkunden gibt es im Anschluss. Anmeldung erforderlich (Uhrzeit laut Wintermarkt-Seite 11 Uhr, laut Veranstaltungskalender 14:30 Uhr).",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Winterlichter-Fackelwanderung",
+   "date": "2027-01-08",
+   "dates_found": [
+    "2027-01-08"
+   ],
+   "time": null,
+   "town": "Grömitz",
+   "venue": "Start am Seebrückenvorplatz",
+   "url": "https://www.groemitz.de/winterlichter",
+   "recurring": false,
+   "description": "Fackelwanderung durch das beleuchtete Grömitz. Im Anschluss Livemusik von HitSkip bei Falkenthal Seafood von 19 bis 21.30 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Winterlichter-Fotowalk",
+   "date": "2027-01-23",
+   "dates_found": [
+    "2027-01-23"
+   ],
+   "time": "16:30",
+   "town": "Grömitz",
+   "venue": "Grömitz",
+   "url": "https://www.groemitz.de/winterlichter",
+   "recurring": false,
+   "description": "Kreative Fototour mit Finja Petersen durch die Lichtinstallationen mit Tipps zur Nachtfotografie. Anmeldung in der Tourist-Information oder über Lübeck-Tickets, eigene Kamera erforderlich.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "4. Adventsopen",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "10:00–20:00",
+   "town": "Cismar",
+   "venue": "Bäderstraße 28",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=73c03448b&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Adventsopen in Cismar mit Glühwein, Bratwurst, Kinderüberraschung, Tombola und Gewürzausstellung im Haus der Natur. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "4. Adventsopen",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "10:00–20:00",
+   "town": "Cismar",
+   "venue": "Bäderstraße 28",
+   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=73c03448b&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
+   "recurring": false,
+   "description": "Adventsopen in Cismar mit Glühwein, Bratwurst, Kinderüberraschung, Tombola und Gewürzausstellung im Haus der Natur. Eintritt kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Vox Mandala: Echo",
+   "date": "2027-01-16",
+   "dates_found": [
+    "2027-01-16"
+   ],
+   "time": "19:30",
+   "town": "Cismar",
+   "venue": "Klosterkrug Cismar, Bäderstraße 25",
+   "url": "https://www.kloster-cismar.de/",
+   "recurring": false,
+   "description": "Das Vokalensemble Vox Mandala präsentiert auf seiner Album-Releasetour sein neues Album \"Echo\" mit Pop, Jazz und Weltmusik.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kinderkonzert: Die Welt in unseren Stimmen",
+   "date": "2027-01-17",
+   "dates_found": [
+    "2027-01-17"
+   ],
+   "time": "11:00",
+   "town": "Cismar",
+   "venue": "Klosterkrug Cismar, Bäderstraße 25",
+   "url": "https://www.kloster-cismar.de/",
+   "recurring": false,
+   "description": "Vox Mandala nimmt Groß und Klein mit auf eine musikalische Reise durch verschiedene Länder, Sprachen und Klangwelten.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Bernd Ruf-Cléber Alves Quintett: Brazilian Tales",
+   "date": "2027-02-06",
+   "dates_found": [
+    "2027-02-06"
+   ],
+   "time": "19:30",
+   "town": "Cismar",
+   "venue": "Kloster Cismar",
+   "url": "https://www.kloster-cismar.de/",
+   "recurring": false,
+   "description": "Klarinettist Bernd Ruf und brasilianische Musiker spielen Choro mit Improvisation und stellen ihr erstes Album vor.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dahmer Wintermarkt",
+   "date": "2026-12-29",
+   "dates_found": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "time": "14:00",
+   "town": "Dahme",
+   "venue": "Strandstraße",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Traditioneller Wintermarkt mit regionalen Spezialitäten, Getränken und Live-Musik. Am 29.12. bis 20 Uhr, am 30.12. bis 18 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dahmer Wintermarkt",
+   "date": "2026-12-30",
+   "dates_found": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "time": "14:00",
+   "town": "Dahme",
+   "venue": "Strandstraße",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Traditioneller Wintermarkt mit regionalen Spezialitäten, Getränken und Live-Musik. Am 29.12. bis 20 Uhr, am 30.12. bis 18 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Das Grüffelokind: Puppentheater",
+   "date": "2026-12-29",
+   "dates_found": [
+    "2026-12-29"
+   ],
+   "time": "14:00–15:00",
+   "town": "Dahme",
+   "venue": "Strandhuus, Strandpromenade 32",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Puppentheater für Familien nach der Geschichte vom mutigen kleinen Grüffelo, mit Humor und bekannten Kinderliedern.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Orgelkonzert mit Prof. Ernst-Erich Stender",
+   "date": "2026-12-30",
+   "dates_found": [
+    "2026-12-30"
+   ],
+   "time": "17:00–18:00",
+   "town": "Dahme",
+   "venue": "St.-Stephanus-Kirche, An der Allee 21",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Werke von Buxtehude, Bach und anderen sowie populäre Bearbeitungen. Eintritt frei, Spenden erbeten.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Seavester: Silvesterparty",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31"
+   ],
+   "time": "21:00",
+   "town": "Dahme",
+   "venue": "Strandhuus, Strandpromenade 32",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Silvesterparty mit Live-Musik bis 3 Uhr, kurz nach Mitternacht Höhenfeuerwerk an der Seebrücke.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Anbaden",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2027-01-01"
+   ],
+   "time": "13:00",
+   "town": "Dahme",
+   "venue": "Strand südlich der Seebrücke",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Neujahrsbaden in der Ostsee mit Musik sowie warmen Speisen und Getränken. Anmeldung ab 12 Uhr, Start um 13 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dahmer Dorfdisco",
+   "date": "2027-01-09",
+   "dates_found": [
+    "2027-01-09",
+    "2027-02-13",
+    "2027-03-13"
+   ],
+   "time": "20:00",
+   "town": "Dahme",
+   "venue": "Strandhuus, Strandpromenade 32",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Tanzabend mit Musik bis in die frühen Morgenstunden.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dahmer Dorfdisco",
+   "date": "2027-02-13",
+   "dates_found": [
+    "2027-01-09",
+    "2027-02-13",
+    "2027-03-13"
+   ],
+   "time": "20:00",
+   "town": "Dahme",
+   "venue": "Strandhuus, Strandpromenade 32",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Tanzabend mit Musik bis in die frühen Morgenstunden.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Dahmer Dorfdisco",
+   "date": "2027-03-13",
+   "dates_found": [
+    "2027-01-09",
+    "2027-02-13",
+    "2027-03-13"
+   ],
+   "time": "20:00",
+   "town": "Dahme",
+   "venue": "Strandhuus, Strandpromenade 32",
+   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
+   "recurring": false,
+   "description": "Tanzabend mit Musik bis in die frühen Morgenstunden.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Hohwachter Strandleuchten mit Fackelwanderung",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2027-01-01"
+   ],
+   "time": "16:30",
+   "town": "Hohwacht",
+   "venue": "Start Strandstraße vor Hotel Seelust, Alt-Hohwacht; Ziel Seebrücke Flunder",
+   "url": "https://www.ostsee.de/hohwacht/veranstaltungen.php",
+   "recurring": false,
+   "description": "Traditionelle Fackelwanderung entlang der Steilküste bis zur Hohwachter Flunder. Fackeln gibt es in der Tourist-Information oder an den Ständen der Hohwachter Bucht Touristik.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Indoor-Flohmarkt",
+   "date": "2027-01-09",
+   "dates_found": [
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "time": "09:00–16:00",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferienpark Weissenhäuser Strand, Seestraße 1, Wangels",
+   "url": "https://www.weissenhaeuserstrand.de/veranstaltungen/events/indoor-flohmarkt/",
+   "recurring": false,
+   "description": "Überdachter Flohmarkt mit Kleidung, Spielzeug und Antiquitäten in Dünengalerie, Baltic Festsaal und weiteren Bereichen. Parken kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Indoor-Flohmarkt",
+   "date": "2027-01-10",
+   "dates_found": [
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "time": "09:00–16:00",
+   "town": "Weißenhäuser Strand",
+   "venue": "Ferienpark Weissenhäuser Strand, Seestraße 1, Wangels",
+   "url": "https://www.weissenhaeuserstrand.de/veranstaltungen/events/indoor-flohmarkt/",
+   "recurring": false,
+   "description": "Überdachter Flohmarkt mit Kleidung, Spielzeug und Antiquitäten in Dünengalerie, Baltic Festsaal und weiteren Bereichen. Parken kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "A Million Dreams: Zirkus- und Artistik-Show",
+   "date": "2027-03-06",
+   "dates_found": [
+    "2027-03-06"
+   ],
+   "time": "20:00",
+   "town": "Oldenburg in Holstein",
+   "venue": "Stadttheater, Am Kuhof 3",
+   "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/a-million-dreams-theater-hits-stadttheater-oldenburg-in-holstein-oldenburg-in-holstein/",
+   "recurring": false,
+   "description": "Show aus Zirkusartistik und Musiktheater rund um P.T. Barnum, mit Songs wie \"This Is Me\" und \"The Greatest Show\".",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2027-01-08",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2027-01-15",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2027-01-22",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2027-01-29",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2027-02-05",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Eisdisco",
+   "date": "2027-02-12",
+   "dates_found": [
+    "2026-12-18",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29",
+    "2027-02-05",
+    "2027-02-12"
+   ],
+   "time": "19:00–21:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
+   "recurring": false,
+   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-01-02",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-01-09",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-01-16",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-01-23",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-01-30",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-02-06",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Après-Skate-Party",
+   "date": "2027-02-13",
+   "dates_found": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13"
+   ],
+   "time": "17:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
+   "recurring": false,
+   "description": "Jeden Samstag Party mit DJ im EISWELT-Zelt neben der Schlittschuhbahn. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "EISWELT Saisonfinale",
+   "date": "2027-02-14",
+   "dates_found": [
+    "2027-02-14"
+   ],
+   "time": "10:00–19:00",
+   "town": "Scharbeutz",
+   "venue": "Kurpark Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217518/stammdaten/eiswelt-scharbeutz-saisonfinale",
+   "recurring": false,
+   "description": "Abschlusstag der EISWELT mit Show-Acts auf dem Eis am Nachmittag, verkaufsoffenem Sonntag und Valentinstags-Rallye.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2026-12-26",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2026-12-27",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2026-12-28",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2026-12-29",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2026-12-30",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2027-01-02",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Feuer & Flamme in Scharbeutz",
+   "date": "2027-01-03",
+   "dates_found": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "time": "11:00–22:00",
+   "town": "Scharbeutz",
+   "venue": "Seebrückenvorplatz Scharbeutz",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
+   "recurring": false,
+   "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Tag der offenen Töpferei",
+   "date": "2027-03-13",
+   "dates_found": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "time": "10:00–18:00",
+   "town": "Scharbeutz (Gleschendorf)",
+   "venue": "Töpferei Gleschendorf",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/226756/stammdaten/tag-der-offenen-t-pferei-2027",
+   "recurring": false,
+   "description": "Bundesweiter Aktionstag: Werkstattführung, Becher bemalen sowie Kaffee und Kuchen. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Tag der offenen Töpferei",
+   "date": "2027-03-14",
+   "dates_found": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "time": "10:00–18:00",
+   "town": "Scharbeutz (Gleschendorf)",
+   "venue": "Töpferei Gleschendorf",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/226756/stammdaten/tag-der-offenen-t-pferei-2027",
+   "recurring": false,
+   "description": "Bundesweiter Aktionstag: Werkstattführung, Becher bemalen sowie Kaffee und Kuchen. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-14",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-15",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-21",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-22",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtlicher Wintertreff",
+   "date": "2026-12-23",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "11:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz Neustadt",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-14",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-15",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-21",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-22",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Riesen-Adventskalender",
+   "date": "2026-12-23",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": "18:00–18:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Kremper Tor",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
+   "recurring": false,
+   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2027-01-03",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2027-01-22",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2027-01-23",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2027-01-24",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2027-01-30",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kleines Theater Neustadt: Extrawurst",
+   "date": "2027-01-31",
+   "dates_found": [
+    "2026-12-31",
+    "2027-01-03",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-24",
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "time": null,
+   "town": "Neustadt in Holstein",
+   "venue": "Kulturwerkstatt Forum",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
+   "recurring": false,
+   "description": "Komödie der Stromberg-Autoren über einen Tennisverein, der über einen eigenen Grill für sein muslimisches Mitglied streitet. Beginn je nach Termin um 16, 19:30 oder 20 Uhr.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Neustadt singt! Mit Sören Schröder und Band",
+   "date": "2027-02-06",
+   "dates_found": [
+    "2027-02-06"
+   ],
+   "time": "19:00–22:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Schule",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/227275/stammdaten/neustadt-singt-mit-s-ren-schr-der-und-band",
+   "recurring": false,
+   "description": "Mitsingkonzert mit Liedtexten auf der Leinwand, ohne Vorkenntnisse. Karten 25 Euro, Erlös für soziale Projekte.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Norddeutsche Oldie-Disco Ü50",
+   "date": "2027-02-12",
+   "dates_found": [
+    "2027-02-12"
+   ],
+   "time": "20:00–00:00",
+   "town": "Neustadt in Holstein",
+   "venue": "GORDANS, Am Gogenkrog 20",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/232396/stammdaten/neue-oldie-disco-f-r-50plus-in-neustadt-in-holstein",
+   "recurring": false,
+   "description": "Tanzabend für alle ab 50 mit Radiomann Frank Politz und Hits der 70er, 80er und 90er.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Neustädter Kulturmatinee: Dat du mien Leefsten büst",
+   "date": "2027-02-14",
+   "dates_found": [
+    "2027-02-14"
+   ],
+   "time": "11:00–12:15",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Schule, Theatersaal",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/208965/stammdaten/neust-dter-kulturmatinee-dat-du-mien-leefsten-b-st",
+   "recurring": false,
+   "description": "Plattdeutscher Vormittag zum Valentinstag mit Karl-Heinz Langer. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Hospitalgeschichten und Musik",
+   "date": "2027-02-16",
+   "dates_found": [
+    "2027-02-16"
+   ],
+   "time": "18:30–20:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Hospitalkirche am Hafen",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/232039/stammdaten/hospitalgeschichten-und-musik",
+   "recurring": false,
+   "description": "Veranstaltungsreihe der Bürgerstiftung in der sonst selten geöffneten Hospitalkirche. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Theater in der Stadt: Ganze Kerle",
+   "date": "2027-02-19",
+   "dates_found": [
+    "2027-02-19"
+   ],
+   "time": "20:00–22:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Schule, Theatersaal",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/208944/stammdaten/theater-in-der-stadt-ganze-kerle",
+   "recurring": false,
+   "description": "Komödie von Kerry Renard mit Tanja Schumann über vier Paketboten, die eine Travestieshow auf die Beine stellen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Theater in der Stadt: Pater Brown",
+   "date": "2027-02-26",
+   "dates_found": [
+    "2027-02-26"
+   ],
+   "time": "20:00–22:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Schule, Theatersaal",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/208948/stammdaten/theater-in-der-stadt-pater-brown",
+   "recurring": false,
+   "description": "Live-Hörspiel mit den Ein Fall für zwei Stars Wanja Mues und Antoine Monot sowie Beatboxer.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Mini-Kinderuni: Warum hat ein Huhn viel zu tun?",
+   "date": "2027-02-27",
+   "dates_found": [
+    "2027-02-27"
+   ],
+   "time": "10:30–11:30",
+   "town": "Neustadt in Holstein",
+   "venue": "Aula der Jacob-Lienau-Schule",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/227875/stammdaten/mini-kinderuni-warum-hat-ein-huhn-viel-zu-tun",
+   "recurring": false,
+   "description": "Für Kinder ab 3 Jahren mit Begleitung: Vortrag, Spielstationen und lebende Hühner. Kostenfrei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "United Dance Cup 2027",
+   "date": "2027-02-27",
+   "dates_found": [
+    "2027-02-27",
+    "2027-02-28"
+   ],
+   "time": "09:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Gogenkroghalle",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/227305/stammdaten/tanzmeisterschaft-united-dance-cup-2027",
+   "recurring": false,
+   "description": "Zweitägiger Tanzwettbewerb mit Teilnehmenden aus ganz Deutschland: Samstag Streetdance, Sonntag Artdance.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "United Dance Cup 2027",
+   "date": "2027-02-28",
+   "dates_found": [
+    "2027-02-27",
+    "2027-02-28"
+   ],
+   "time": "09:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Gogenkroghalle",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/227305/stammdaten/tanzmeisterschaft-united-dance-cup-2027",
+   "recurring": false,
+   "description": "Zweitägiger Tanzwettbewerb mit Teilnehmenden aus ganz Deutschland: Samstag Streetdance, Sonntag Artdance.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Theater in der Stadt: Spiel gewinnt",
+   "date": "2027-03-12",
+   "dates_found": [
+    "2027-03-12"
+   ],
+   "time": "20:00–22:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Schule, Theatersaal",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/206867/stammdaten/spiel-gewinnt",
+   "recurring": false,
+   "description": "Komödie von Karsten Laske mit Désirée Nick über Einsamkeit und Mut.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Duo Reinfeld und Nuss",
+   "date": "2027-03-13",
+   "dates_found": [
+    "2027-03-13"
+   ],
+   "time": "19:00–21:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Kultur Gut Hasselburg",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/228305/stammdaten/duo-reinfeld-und-nuss",
+   "recurring": false,
+   "description": "Mundharmonika und Klavier mit OPUS KLASSIK Preisträger Konstantin Reinfeld und Pianist Benyamin Nuss.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Neustädter Kulturmatinee: Jetzt mal Tacheles",
+   "date": "2027-03-14",
+   "dates_found": [
+    "2027-03-14"
+   ],
+   "time": "11:00–12:15",
+   "town": "Neustadt in Holstein",
+   "venue": "Jacob-Lienau-Schule, Theatersaal",
+   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/208967/stammdaten/neust-dter-kulturmatinee-jetzt-mal-tacheles",
+   "recurring": false,
+   "description": "Musikalisches Kabarett mit Sonja Gründemann zum Weltfrauentag. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Eröffnung der Eisrutsche im Winterstrandpark",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-18"
+   ],
+   "time": "15:00",
+   "town": "Timmendorfer Strand",
+   "venue": "Strandpark, Seebrückenvorplatz Maritim Seebrücke",
+   "url": "https://timmendorfer-strand.de/entdecken-erleben/herbst-und-winter/eisrutsche",
+   "recurring": false,
+   "description": "Offizielle Eröffnung der neuen 70 Meter langen Echteis-Rutsche. Danach bis Ende Februar dienstags bis sonntags geöffnet.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Tanzen am Meer",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-18"
+   ],
+   "time": "21:00",
+   "town": "Timmendorfer Strand",
+   "venue": "Trinkkurhalle",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/tanzen-am-meer-6/",
+   "recurring": false,
+   "description": "Tanzabend mit Musikmix aus Charts, Schlager, Oldies und Dance-Classics.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Max And Friends are coming to Town",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-19"
+   ],
+   "time": "19:30",
+   "town": "Timmendorfer Strand",
+   "venue": "Maritim Seehotel",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/max-and-friends-are-coming-to-town-3/",
+   "recurring": false,
+   "description": "Swinging und soulful Christmas Show mit großem Ensemble, Streichern und Bläsern, geleitet von Pianist Maximilian Kraft.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Hansa Ballett Debüt",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-20"
+   ],
+   "time": "19:00",
+   "town": "Timmendorfer Strand",
+   "venue": "Maritim Seehotel",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/hansa-ballett-debuet-3/",
+   "recurring": false,
+   "description": "Das neue Lübecker Hansa Ballett zeigt zwei Stücke von Anna Wrobel, darunter ein Weihnachtsfest im frühen 19. Jahrhundert.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Autorenlesung: Simon Urban liest German Glück",
+   "date": "2026-12-30",
+   "dates_found": [
+    "2026-12-30"
+   ],
+   "time": "18:00",
+   "town": "Niendorf/Ostsee",
+   "venue": "Haus des Kurgastes Niendorf",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/autorenlesung-simon-urban-liest-german-glueck/",
+   "recurring": false,
+   "description": "Spiegel-Bestsellerautor Simon Urban stellt seinen neuen Gesellschaftsroman vor.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "One Night Of MJ: The Tribute To The King Of Pop",
+   "date": "2027-03-13",
+   "dates_found": [
+    "2027-03-13"
+   ],
+   "time": "20:00",
+   "town": "Timmendorfer Strand",
+   "venue": "Maritim Seehotel",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/one-night-of-mj-the-tribute-to-the-king-of-pop-10/",
+   "recurring": false,
+   "description": "Tribute-Show mit Wendel Gama als Michael Jackson und Original-Gitarristin Jennifer Batten.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Strandderby 2027",
+   "date": "2027-03-13",
+   "dates_found": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "time": "11:00",
+   "town": "Timmendorfer Strand",
+   "venue": "Strand an der Seebrücke Timmendorfer Strand",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/strandderby-1/",
+   "recurring": false,
+   "description": "Pferderennen am Strand mit vier Einzelrennen und Mannschaftsrennen. Samstag starten die Jugendlichen, Sonntag ab etwa 10 Uhr die Erwachsenen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Strandderby 2027",
+   "date": "2027-03-14",
+   "dates_found": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "time": "11:00",
+   "town": "Timmendorfer Strand",
+   "venue": "Strand an der Seebrücke Timmendorfer Strand",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/strandderby-1/",
+   "recurring": false,
+   "description": "Pferderennen am Strand mit vier Einzelrennen und Mannschaftsrennen. Samstag starten die Jugendlichen, Sonntag ab etwa 10 Uhr die Erwachsenen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-14",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-15",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-20",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-21",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-22",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtsmarkt Eutin",
+   "date": "2026-12-23",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Schlossterrassen Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
+   "recurring": false,
+   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fino und die große Überraschung: Figurentheater für Kinder",
+   "date": "2026-12-14",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "time": "10:00",
+   "town": "Eutin",
+   "venue": "Kulturbahnhof Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/fino-und-die-grosse-ueberraschung-figurentheater-fuer-kinder/",
+   "recurring": false,
+   "description": "Tischfigurentheater über die kleine Maus Fino, die vor dem großen Fest nicht einschlafen kann. Kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Fino und die große Überraschung: Figurentheater für Kinder",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "time": "10:00",
+   "town": "Eutin",
+   "venue": "Kulturbahnhof Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/fino-und-die-grosse-ueberraschung-figurentheater-fuer-kinder/",
+   "recurring": false,
+   "description": "Tischfigurentheater über die kleine Maus Fino, die vor dem großen Fest nicht einschlafen kann. Kostenlos.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kulturprogramm im Winterdorf Eutin",
+   "date": "2026-12-16",
+   "dates_found": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Marktplatz Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
+   "recurring": false,
+   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kulturprogramm im Winterdorf Eutin",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Marktplatz Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
+   "recurring": false,
+   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kulturprogramm im Winterdorf Eutin",
+   "date": "2026-12-18",
+   "dates_found": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Marktplatz Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
+   "recurring": false,
+   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Kulturprogramm im Winterdorf Eutin",
+   "date": "2026-12-19",
+   "dates_found": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "time": null,
+   "town": "Eutin",
+   "venue": "Marktplatz Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
+   "recurring": false,
+   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Weihnachtssingen in Schloss Eutin",
+   "date": "2026-12-17",
+   "dates_found": [
+    "2026-12-17"
+   ],
+   "time": "17:00",
+   "town": "Eutin",
+   "venue": "Schloss Eutin, Innenhof",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtssingen-in-schloss-eutin/",
+   "recurring": false,
+   "description": "Erstmals gemeinsames Singen weihnachtlicher Lieder im Schlossinnenhof mit Kantorin Antje Wissemann. Eintritt frei.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "TONIKA-QUARTETT: Klassik und viel mehr",
+   "date": "2027-01-07",
+   "dates_found": [
+    "2027-01-07"
+   ],
+   "time": "19:30",
+   "town": "Eutin",
+   "venue": "Kulturbahnhof Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/tonika-quartett-klassik-und-viel-mehr/",
+   "recurring": false,
+   "description": "Konzert mit Wilfried Kamolz und seinem Tonika-Quartett.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Liebes-Laster-Lebenslieder: Wolf-Dieter Köster singt Heinrich Heine",
+   "date": "2027-01-23",
+   "dates_found": [
+    "2027-01-23"
+   ],
+   "time": "19:00",
+   "town": "Eutin",
+   "venue": "Kulturbahnhof Eutin",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/liebes-laster-lebenslieder-wolf-dieter-koester-singt-heinrich-heine/",
+   "recurring": false,
+   "description": "Musikalisch-lyrisches Programm mit vertonten Heine-Gedichten zwischen Bossa, Blues und Balladen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Hier lacht der Norden: Die Mix-Show Malente",
+   "date": "2027-02-05",
+   "dates_found": [
+    "2027-02-05"
+   ],
+   "time": "19:00",
+   "town": "Malente",
+   "venue": "Haus des Kurgastes Malente",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/hier-lacht-der-norden-5/",
+   "recurring": false,
+   "description": "Comedy-Abend mit fünf Comedians.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Georgsmusik",
+   "date": "2027-01-01",
+   "dates_found": [
+    "2027-01-01"
+   ],
+   "time": "18:00",
+   "town": "Bad Schwartau",
+   "venue": "Georgskapelle Bad Schwartau",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/georgsmusik-2/",
+   "recurring": false,
+   "description": "Das Geske-Familienensemble singt zum Jahresbeginn weihnachtliche und abendliche Gesänge, teils zum Mitsingen.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
   }
  ]
 }
