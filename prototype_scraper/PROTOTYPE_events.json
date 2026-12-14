@@ -7967,6 +7967,70 @@
    "description": "Das Geske-Familienensemble singt zum Jahresbeginn weihnachtliche und abendliche Gesänge, teils zum Mitsingen.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christvesper mit Krippenspiel",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "15:00",
+   "town": "Fehmarn OT Bannesdorf",
+   "venue": "St.-Johannis-Kirche Bannesdorf",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Christvesper an Heiligabend mit Krippenspiel und Pastorin Dr. Susanne Platzhoff.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christvesper mit Krippenspiel",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "15:30",
+   "town": "Fehmarn OT Landkirchen",
+   "venue": "St.-Petri-Kirche Landkirchen",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Christvesper an Heiligabend mit Krippenspiel und Pastorin Anne Hillmann.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Christvesper mit Krippenspiel",
+   "date": "2026-12-24",
+   "dates_found": [
+    "2026-12-24"
+   ],
+   "time": "16:30",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": "St.-Johannis-Kirche Petersdorf",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Christvesper an Heiligabend mit Krippenspiel und den FehmarnBläsern.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "title": "Gottesdienst am Altjahresabend",
+   "date": "2026-12-31",
+   "dates_found": [
+    "2026-12-31"
+   ],
+   "time": "17:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": "St.-Johannis-Kirche Petersdorf",
+   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
+   "recurring": false,
+   "description": "Gottesdienst zum Jahresende mit den FehmarnBläsern.",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
   }
  ]
 }
