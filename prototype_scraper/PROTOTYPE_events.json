@@ -1,47 +1,23 @@
 {
- "generated": "2026-12-15T16:53:34",
+ "generated": "2026-12-15T23:44:18",
  "dupes_removed": 0,
  "errors": {},
  "new": 3,
  "stats": {
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "fehmarn.de": {
-   "events": 104,
+   "events": 102,
    "date": 100,
    "time": 99,
    "town": 94,
    "venue": 0,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 9,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "der reporter": {
-   "events": 51,
+   "events": 48,
    "date": 96,
-   "time": 98,
+   "time": 96,
    "town": 98,
-   "venue": 80,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 8,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
+   "venue": 81,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -52,12 +28,36 @@
    "venue": 100,
    "url": 100
   },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 9,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "Wochensuche": {
-   "events": 218,
+   "events": 216,
    "date": 100,
    "time": 76,
    "town": 100,
    "venue": 94,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 8,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
@@ -92,20 +92,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Stockelsdorfer Weihnachtszauber rund um die Kirche",
-   "date": "2026-11-28",
-   "dates_found": 2,
-   "time": "12:00",
-   "town": "Stockelsdorf",
-   "venue": null,
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/stockelsdorfer-weihnachtszauber-rund-um-die-kirche",
-   "recurring": null,
-   "description": "Stockelsdorf. Die Vorfreude auf die Adventszeit steigt: Am Samstag, dem 28. November, und Sonntag, dem 29. November, öffnet das Stockelsdorfer Weihnachtsdorf wieder seine Tore und kehrt damit an seinen Platz rund um die Kirche zurück. An zwei Tagen dürfen sich Familien, Kinder und alle Weihnachtsbeg",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
    "title": "Lebendiger Adventskalender",
    "date": "2026-11-28",
    "dates_found": 3,
@@ -117,20 +103,6 @@
    "description": "Neustadt in Holstein. Auch in diesem Jahr lädt die Evangelisch-Lutherische Kirchengemeinde Neustadt wieder zum „Lebendigen Adventskalender“ ein. An den aufgeführten Adventssamstagen wird sich ab 18 Uhr bei den Einladenden vor der Haustür getroffen, um weihnachtliche Lieder zu singen, eine Geschichte",
    "lnglat": null,
    "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "Feuerwehr Pansdorf lädt zum Adventsfest ein",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "14:30–19:00",
-   "town": "Pansdorf",
-   "venue": "Glücksrad",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/feuerwehr-pansdorf-laedt-zum-adventsfest-ein-1",
-   "recurring": null,
-   "description": "Pansdorf. Am Sonntag, dem 29. November, veranstaltet die Feuerwehr von 14.30 bis 19 Uhr ein gemütlichen Adventsfest in ihrem Feuerwehrhaus Pansdorf, Eutiner Straße 40. In einer stimmungsvollen Atmos­phäre ist für das leibliche Wohl der Gäste gesorgt: Es gibt Kaffee, selbstgemachte Torten und Kuchen,",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
   },
   {
    "source": "der reporter",
@@ -358,20 +330,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Benefizkonzert mit Swinging Gospel",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "16:30",
-   "town": "Heiligenhafen",
-   "venue": "Stadtkirche Heiligenhafen",
-   "url": "https://www.der-reporter.de/fehmarn/artikel/benefizkonzert-mit-swinging-gospel",
-   "recurring": null,
-   "description": "Heiligenhafen. Am dritten Advent, dem 13. Dezember lädt der Holy Harbour Gospel Choir um 16.30 Uhr mit „Swinging Gospel“ zu einem stimmungsvollen Weihnachtskonzert in die Stadtkirche ein. Das lebendige Programm wird die Zuhörerinnen und Zuhörer mit klassischen Weihnachtsliedern sowie traditionellen ",
-   "lnglat": null,
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "der reporter",
    "title": "Am 3. Advent am und im Bürgerhaus: 22. Adventsmarkt",
    "date": "2026-12-13",
    "dates_found": 1,
@@ -381,20 +339,6 @@
    "url": "https://www.der-reporter.de/tdf-strand/artikel/am-3-advent-am-und-im-buergerhaus-22-adventsmarkt",
    "recurring": null,
    "description": "Scharbeutz. Alle Jahre wieder verwandelt sich am dritten Adventssonntag der Bürgerhausvorplatz in ein weihnachtliches Wintermärchen. Bereits zum 22. Mal öffnet am 13. Dezember der Scharbeutzer Adventsmarkt seine Türen und lässt die Vorfreude auf das schönste Fest des Jahres wachsen. Zwischen 13 und ",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weltgedenktag für verstorbene Kinder",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Heiligenhafen",
-   "venue": "Heiligenhafen",
-   "url": "https://www.der-reporter.de/fehmarn/artikel/weltgedenktag-fuer-verstorbene-kinder-1",
-   "recurring": null,
-   "description": "Heiligenhafen. Am Sonntag, dem 13. Dezember findet um 15 Uhr erstmals in Heiligenhafen eine Gedenkfeier im Rahmen des weltweiten „Worldwide Candle Lighting“ statt. Veranstaltungsort ist die Meereslounge auf der Seebrücke. Der zweite Sonntag im Dezember ist weltweit ein Tag des Erinnerns. Unter dem G",
    "lnglat": null,
    "first_seen": "2026-12-09"
   },
@@ -487,20 +431,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Lebendiger Adventskalender",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.der-reporter.de/fehmarn/artikel/lebendiger-adventskalender-40",
-   "recurring": null,
-   "description": "Fehmarn. Der Ernst Ludwig Kirchner Verein lädt am Dienstag, 15. Dezember, ab 18.30 Uhr, im Rahmen des Lebendigen Adventskalenders vor den Kirchner-Wandtafeln \"Die Badenden\" im Gang am Burg Filmtheater zu einem Moment in der Adventszeit ein. Bei duftendem Punsch möchte der Verein einen Ort schaffen, ",
-   "lnglat": null,
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "der reporter",
    "title": "Weihnachtliches Vorlesen und Basteln",
    "date": "2026-12-15",
    "dates_found": 1,
@@ -514,74 +444,18 @@
    "first_seen": "2026-12-09"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "source": "der reporter",
+   "title": "Lebendiger Adventskalender",
    "date": "2026-12-15",
    "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
+   "time": "18:30",
+   "town": "Fehmarn",
    "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": "2 weitere Termine",
-   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
-   "lnglat": "11.1944988,54.4362296",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/lebendiger-adventskalender-40",
+   "recurring": null,
+   "description": "Fehmarn. Der Ernst Ludwig Kirchner Verein lädt am Dienstag, 15. Dezember, ab 18.30 Uhr, im Rahmen des Lebendigen Adventskalenders vor den Kirchner-Wandtafeln \"Die Badenden\" im Gang am Burg Filmtheater zu einem Moment in der Adventszeit ein. Bei duftendem Punsch möchte der Verein einen Ort schaffen, ",
+   "lnglat": null,
    "first_seen": "2026-12-11"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
-   "recurring": "2 weitere Termine",
-   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "14:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "23 weitere Termine",
-   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Damensauna",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/damensauna",
-   "recurring": "1 weiterer Termin",
-   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
-   "lnglat": "",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "13 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "heiligenhafen-touristik.de",
@@ -596,20 +470,6 @@
    "description": "Weihnachtslieder mit Gitarre am Strandkorb in der Aktiv-Hus Galerie.",
    "lnglat": null,
    "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -825,6 +685,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-16",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "12 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Workshop Drahtschmuck",
    "date": "2026-12-16",
    "dates_found": 1,
@@ -936,24 +810,6 @@
    "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
    "recurring": false,
    "description": "Krippenspiel mit den Kinderchören an St. Nikolai unter der Leitung von Henning Rasch. Teil des Strandkorb-Adventskalenders auf dem Weihnachtsmarkt.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-15",
-    "2026-12-17",
-    "2026-12-22"
-   ],
-   "time": "11:00–11:30",
-   "town": "Burg auf Fehmarn",
-   "venue": "Infocenter Femern A/S, Ohrtstraße 40",
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": false,
-   "description": "Kostenlose Führung durch das Infocenter zum 18 Kilometer langen Fehmarnbelt-Tunnel. Eine Anmeldung ist nicht erforderlich.",
    "lnglat": null,
    "first_seen": "2026-12-14"
   },
@@ -1148,6 +1004,34 @@
    "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-12-11"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-17",
+   "dates_found": 1,
+   "time": "11:00–11:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": "1 weiterer Termin",
+   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
+   "lnglat": "11.1944988,54.4362296",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-17",
+   "dates_found": 1,
+   "time": "14:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "22 weitere Termine",
+   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "fehmarn.de",
@@ -1713,6 +1597,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Zauberabend mit Tjark Schlößer in den Dünenwelten",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": null,
+   "town": "Grömitz ",
+   "venue": "Dünenwelten",
+   "url": "https://www.der-reporter.de/neustadt/artikel/zauberabend-mit-tjark-schloesser-in-den-duenenwelten",
+   "recurring": null,
+   "description": "Grömitz . Am Samstag, 19. Dezember, präsentiert die Dünebühne einen besonderen Abend mit dem mehrfach ausgezeichneten Zauberkünstler Tjark Schlößer - eine Mischung aus verblüffender Magie, norddeutschem Humor und Comedy. Wenn Magie auf Humor trifft, ist beste Unterhaltung garantiert: Mit Tjark Schlö",
+   "lnglat": null,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "source": "der reporter",
    "title": "Mit der Kutsche durch die Weihnachtsstadt",
    "date": "2026-12-19",
    "dates_found": 1,
@@ -1766,20 +1664,6 @@
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: Hitfluencer – Wiesn Playboys",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-hitfluencer-wiesn-playboys",
-   "recurring": null,
-   "description": "Die Wiesn Playboys bringen mit Oktoberfest-Klassikern, Après-Ski-Sounds und jeder Menge Partyhits ordentlich Schwung auf den Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "heiligenhafen-touristik.de",
@@ -2307,6 +2191,20 @@
    "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Damensauna",
+   "date": "2026-12-22",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": null,
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/damensauna",
+   "recurring": null,
+   "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
+   "lnglat": "",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
