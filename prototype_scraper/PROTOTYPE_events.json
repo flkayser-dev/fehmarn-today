@@ -1,15 +1,39 @@
 {
- "generated": "2026-12-14T19:57:14",
+ "generated": "2026-12-15T16:53:34",
  "dupes_removed": 0,
  "errors": {},
- "new": 0,
+ "new": 3,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 104,
+   "date": 100,
+   "time": 99,
+   "town": 94,
+   "venue": 0,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 51,
+   "date": 96,
+   "time": 98,
+   "town": 98,
+   "venue": 80,
    "url": 100
   },
   "heiligenhafen-touristik.de": {
@@ -20,44 +44,20 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 105,
-   "date": 100,
-   "time": 99,
-   "town": 94,
-   "venue": 0,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 53,
-   "date": 96,
-   "time": 98,
-   "town": 98,
-   "venue": 77,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 224,
-   "date": 100,
-   "time": 75,
-   "town": 100,
-   "venue": 93,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 9,
+  "luebecker-bucht-ostsee.de": {
+   "events": 25,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 218,
+   "date": 100,
+   "time": 76,
+   "town": 100,
+   "venue": 94,
    "url": 100
   }
  },
@@ -101,20 +101,6 @@
    "url": "https://www.der-reporter.de/tdf-strand/artikel/stockelsdorfer-weihnachtszauber-rund-um-die-kirche",
    "recurring": null,
    "description": "Stockelsdorf. Die Vorfreude auf die Adventszeit steigt: Am Samstag, dem 28. November, und Sonntag, dem 29. November, öffnet das Stockelsdorfer Weihnachtsdorf wieder seine Tore und kehrt damit an seinen Platz rund um die Kirche zurück. An zwei Tagen dürfen sich Familien, Kinder und alle Weihnachtsbeg",
-   "lnglat": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
-   "title": "Adventszauber im Dorfmuseum Ratekau",
-   "date": "2026-11-28",
-   "dates_found": 1,
-   "time": "15:00–20:00",
-   "town": "Ratekau",
-   "venue": null,
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/adventszauber-im-dorfmuseum-ratekau-1",
-   "recurring": null,
-   "description": "Ratekau. Die romantische Atmosphäre zwischen festlich geschmückten alten Reetdachhäusern lädt förmlich zu einem Adventsmarktbummel ein. Mit Unterstützung ortsansässiger Vereine und Organisationen veranstaltet das Dorfmuseum Ratekau am Samstag, dem 28. November, auf dem zauberhaften Museumsgelände am",
    "lnglat": null,
    "first_seen": "2026-11-26"
   },
@@ -330,20 +316,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Weihnachtlicher Dorfabend",
-   "date": "2026-12-11",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Kellenhusen",
-   "venue": "Kellenhusen",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtlicher-dorfabend",
-   "recurring": null,
-   "description": "Kellenhusen. Nach mehr als drei Jahren Pause lädt der Tourismusverein Kellenhusen am Freitag, 11. Dezember, um 18 Uhr ins Diekhuus ein, diesmal ganz im Zeichen der Vorweihnachtszeit. Es ist der erste Dorfabend seit dem Jubiläumsabend im März 2023 und gehört zur Veranstaltungsreihe „Kellenhusener Win",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
    "title": "Zwei Adventskonzerte in Gleschendorf",
    "date": "2026-12-12",
    "dates_found": 2,
@@ -438,183 +410,6 @@
    "recurring": null,
    "description": "Lensahn. Der Förderverein Pfadfindergelände Lensahn veranstaltet zusammen mit den Lensahner Pfadfindern auch in diesem Jahr zum Tannenbaumverkauf bei der Försterei Lensahn, Eutiner Straße 40, am Samstag und Sonntag, 12. und 13. Dezember, sowie am 19. und 20. Dezember jeweils von 10 bis 16 Uhr eine g",
    "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Lagerfeuer mit Stockbrot",
-   "date": "2026-12-14",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-21"
-   ],
-   "time": "18:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536989",
-   "recurring": false,
-   "description": "Familienabend am offenen Feuer mit Stockbrot, Kinderpunsch oder Glühwein. Fällt bei starkem Regen oder Wind aus.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-14",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-14",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-14",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Fino und die große Überraschung: Figurentheater für Kinder",
-   "date": "2026-12-14",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-16"
-   ],
-   "time": "10:00",
-   "town": "Eutin",
-   "venue": "Kulturbahnhof Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/fino-und-die-grosse-ueberraschung-figurentheater-fuer-kinder/",
-   "recurring": false,
-   "description": "Tischfigurentheater über die kleine Maus Fino, die vor dem großen Fest nicht einschlafen kann. Kostenlos.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "der reporter",
-   "title": "Montagskreis feiert Weihnachten",
-   "date": "2026-12-14",
-   "dates_found": 2,
-   "time": "15:00",
-   "town": "Grube",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/montagskreis-feiert-weihnachten",
-   "recurring": null,
-   "description": "Grube. Die Seniorinnen und Senioren des Montagskreises der Kirchengemeinde Grube sind am Montag, 14. Dezember, um 15 Uhr zur Weihnachtsfeier im ev. Gemeindehaus eingeladen. Wer lange nicht oder nur sporadisch dabei war, ist ebenfalls willkommen. Kuchen und Kaffee, aber auch Lieder und weihnachtliche",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-14",
-   "dates_found": 1,
-   "time": "14:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "24 weitere Termine",
-   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-14",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "14 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Achtsamkeitsmeditation",
-   "date": "2026-12-14",
-   "dates_found": 1,
-   "time": "17:00–17:45",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
-   "recurring": "2 weitere Termine",
-   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
   {
@@ -748,6 +543,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-15",
+   "dates_found": 1,
+   "time": "14:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "23 weitere Termine",
+   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Damensauna",
    "date": "2026-12-15",
    "dates_found": 1,
@@ -759,6 +568,20 @@
    "description": "Doppelt entspannt: Sauna genießen, Massage geschenkt!",
    "lnglat": "",
    "first_seen": "2026-12-09"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-15",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "13 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "heiligenhafen-touristik.de",
@@ -2349,6 +2172,20 @@
    "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2026-12-21",
+   "dates_found": 1,
+   "time": "17:00–17:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
+   "recurring": "1 weiterer Termin",
+   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in  liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "Wochensuche",
@@ -4709,20 +4546,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Neujahrsspecial",
-   "date": "2027-01-02",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/neujahrsspecial",
-   "recurring": null,
-   "description": "Detox · Düfte · Wohlfühlen",
-   "lnglat": "11.0181219,54.4872752",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "Ralf Haun Ausstellungseröffnung:  Gegenüber ist Lolland  På den anden side ligger Lolland",
    "date": "2027-01-02",
    "dates_found": 1,
@@ -5365,6 +5188,20 @@
    "description": "Vox Mandala nimmt Groß und Klein mit auf eine musikalische Reise durch verschiedene Länder, Sprachen und Klangwelten.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Naturschutz zum Mitmachen",
+   "date": "2027-01-20",
+   "dates_found": 4,
+   "time": "10:00–16:00",
+   "town": "Grömitz/Kellenhusen",
+   "venue": "Winter",
+   "url": "https://www.der-reporter.de/neustadt/artikel/naturschutz-zum-mitmachen",
+   "recurring": null,
+   "description": "Grömitz/Kellenhusen. Urlaub, nach dem man etwas Bleibendes zurücklässt: Am Lenster Strand können Gäste im Winter dabei helfen, Dünen, Heide und Brutgebiete zu pflegen. An drei Aktionstagen, am 20. Januar, 17. Februar und 17. März jeweils von 10 bis 16 Uhr, packen sie gemeinsam mit Fachleuten an. Hin",
+   "lnglat": null,
+   "first_seen": "2026-12-15"
   },
   {
    "source": "Wochensuche",
