@@ -1,27 +1,43 @@
 {
- "generated": "2026-12-15T23:44:18",
+ "generated": "2026-12-16T10:14:56",
  "dupes_removed": 0,
  "errors": {},
- "new": 3,
+ "new": 6,
  "stats": {
-  "fehmarn.de": {
-   "events": 102,
+  "luebecker-bucht-ostsee.de": {
+   "events": 25,
    "date": 100,
-   "time": 99,
-   "town": 94,
-   "venue": 0,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 213,
+   "date": 100,
+   "time": 76,
+   "town": 100,
+   "venue": 94,
    "url": 100
   },
   "der reporter": {
-   "events": 48,
+   "events": 50,
    "date": 96,
    "time": 96,
    "town": 98,
-   "venue": 81,
+   "venue": 82,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
+  "grossenbrode.de": {
+   "events": 9,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 7,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -36,28 +52,12 @@
    "venue": 100,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 9,
+  "fehmarn.de": {
+   "events": 104,
    "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 216,
-   "date": 100,
-   "time": 76,
-   "town": 100,
-   "venue": 94,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 8,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
+   "time": 99,
+   "town": 94,
+   "venue": 0,
    "url": 100
   }
  },
@@ -117,20 +117,6 @@
    "description": "Oldenburg in Holstein. Am Sonntag, dem 29. November um 15 Uhr lädt die Kreismusikschule Ostholstein zum Vorweihnachtlichen Musizieren in die St.-Johannis-Kirche Oldenburg ein. Alle Musikfreundinnen und Musikfreunde sind zu einem stimmungsvollen Nachmittag eingeladen. In der Kirche erwartet die Besuc",
    "lnglat": null,
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "der reporter",
-   "title": "AWO Spielenachmittag",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Kellenhusen",
-   "venue": "Arbeiterwohlfahrt Kellenhusen",
-   "url": "https://www.der-reporter.de/neustadt/artikel/awo-spielenachmittag-3",
-   "recurring": null,
-   "description": "Kellenhusen. Der Ortsverein der Arbeiterwohlfahrt Kellenhusen veranstaltet am Dienstag, dem 1. Dezember um 15 Uhr einen Spielenachmittag im ev. Gemeindehaus, Kirchweg 20. Für das leibliche Wohl sorgen Kaffee und Kuchen. Jeder ist willkommen, eine Anmeldung ist nicht erforderlich. (red)",
-   "lnglat": null,
-   "first_seen": "2026-11-28"
   },
   {
    "source": "der reporter",
@@ -357,79 +343,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-15",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-15",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-15",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Weihnachtliches Vorlesen und Basteln",
    "date": "2026-12-15",
@@ -442,34 +355,6 @@
    "description": "Neustadt in Holstein. Am Dienstag, 15. Dezember, findet in der Stadtbücherei Neustadt die letzte monatliche Vorlese- und Bastelveranstaltung für Kinder in diesem Jahr statt. Von 15.30 bis 16 Uhr wird in der Kinderbücherei für Kinder von vier bis acht Jahren vorgelesen. Anschließend wird zu einem wei",
    "lnglat": null,
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Lebendiger Adventskalender",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.der-reporter.de/fehmarn/artikel/lebendiger-adventskalender-40",
-   "recurring": null,
-   "description": "Fehmarn. Der Ernst Ludwig Kirchner Verein lädt am Dienstag, 15. Dezember, ab 18.30 Uhr, im Rahmen des Lebendigen Adventskalenders vor den Kirchner-Wandtafeln \"Die Badenden\" im Gang am Burg Filmtheater zu einem Moment in der Adventszeit ein. Bei duftendem Punsch möchte der Verein einen Ort schaffen, ",
-   "lnglat": null,
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Weihnachtslieder mit Gitarre am Strandkorb",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "18:00–19:00",
-   "town": "Heiligenhafen",
-   "venue": "Eichholzweg 100, Aktiv-Hus Galerie",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=103156&secraternr=1373111",
-   "recurring": null,
-   "description": "Weihnachtslieder mit Gitarre am Strandkorb in der Aktiv-Hus Galerie.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "Wochensuche",
@@ -1309,6 +1194,34 @@
   },
   {
    "source": "der reporter",
+   "title": "„Silent Reading“ in der Stadtbücherei",
+   "date": "2026-12-18",
+   "dates_found": 1,
+   "time": "18:00–19:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Stadtbücherei",
+   "url": "https://www.der-reporter.de/neustadt/artikel/silent-reading-in-der-stadtbuecherei-15",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Am Freitag, 18. Dezember, treffen sich von 18 bis 19 Uhr Interessierte zur Veranstaltung „Silent Reading“ in der Stadtbücherei, Waschgrabenallee 7. „Silent Reading“ ist ein Trend aus Amerika, hier trifft man sich mit anderen Leseratten, um gemeinsam, aber doch für sich, ohne Ab",
+   "lnglat": null,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "der reporter",
+   "title": "Heilig Abend in Gemeinschaft",
+   "date": "2026-12-18",
+   "dates_found": 2,
+   "time": "17:00–18:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Stadtkirche",
+   "url": "https://www.der-reporter.de/neustadt/artikel/heilig-abend-in-gemeinschaft",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Im Gemeindehaus der Ev.- Luth. Kirchengemeinde Neustadt gibt es wieder die Gelegenheit, den Heiligen Abend in netter Gemeinschaft zu verbringen, bei gutem Essen und einem „Schrottjulklapp“. Wer mag, kann den Gottesdienst in der Stadtkirche von 17 bis 18 Uhr besuchen und anschli",
+   "lnglat": null,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "der reporter",
    "title": "Neue Partyreihe bringt die Dünenwelten zum Tanzen",
    "date": "2026-12-18",
    "dates_found": 4,
@@ -1597,6 +1510,34 @@
   },
   {
    "source": "der reporter",
+   "title": "DRK-Kleiderstube",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Cismar",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/drk-kleiderstube-4",
+   "recurring": null,
+   "description": "Cismar. Die DRK-Kleiderstube Cismar öffnet ihre Türen am Samstag, 19. Dezember, von 14 bis 16 Uhr und bietet Punsch und Kekse an. (red)",
+   "lnglat": null,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "der reporter",
+   "title": "Eiskunstlauf-Show und Metro-Lounge live bei der Grömitzer Eiszeit",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Grömitz",
+   "venue": "Eis",
+   "url": "https://www.der-reporter.de/neustadt/artikel/eiskunstlauf-show-und-metro-lounge-live-bei-der-groemitzer-eiszeit",
+   "recurring": null,
+   "description": "Grömitz. Am Samstag, 19. Dezember, um 16 Uhr werden auf dem Eis der Grömitzer Eiszeit zauberhafte Momente bei der atemberaubenden Eiskunstlaufshow präsentiert. Ab 19 Uhr geht es dann auf dem Eis mit Livemusik von der Premium-Event-Musik „Metro-Lounge“ auf der Eisbahn weiter. Den Auftakt des Abends b",
+   "lnglat": null,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "der reporter",
    "title": "Zauberabend mit Tjark Schlößer in den Dünenwelten",
    "date": "2026-12-19",
    "dates_found": 1,
@@ -1653,6 +1594,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
+   "recurring": "1 weiterer Termin",
+   "description": "Lust auf ein echtes Detektiv-Abenteuer? Beim Krimi-Trail Fehmarn übernehmen Sie selbst die Ermittlungen in einem spannenden Kunstdiebstahl rund um ein Kirchner-Gemälde. Mit dem Smartphone in der Hand folgen Sie Hinweisen, befragen virtuelle Verdächtige und kombinieren Beweise, bis der Täter überführ",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Ausdrucksmalen in der Villa FarbenFroh ",
    "date": "2026-12-19",
    "dates_found": 1,
@@ -1664,6 +1619,20 @@
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-12-13"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Konzert: Hitfluencer – Wiesn Playboys",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "20:00–22:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/konzert-hitfluencer-wiesn-playboys",
+   "recurring": null,
+   "description": "Die Wiesn Playboys bringen mit Oktoberfest-Klassikern, Après-Ski-Sounds und jeder Menge Partyhits ordentlich Schwung auf den Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-16"
   },
   {
    "source": "heiligenhafen-touristik.de",
