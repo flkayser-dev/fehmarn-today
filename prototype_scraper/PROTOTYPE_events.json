@@ -1,39 +1,17 @@
 {
- "generated": "2026-12-16T10:14:56",
+ "generated": "2026-12-16T14:47:44",
  "dupes_removed": 0,
- "errors": {},
- "new": 6,
+ "errors": {
+  "Hochberg Flohmarkt": "TimeoutError('The read operation timed out')"
+ },
+ "new": 2,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "Wochensuche": {
    "events": 213,
    "date": 100,
    "time": 76,
    "town": 100,
    "venue": 94,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 50,
-   "date": 96,
-   "time": 96,
-   "town": 98,
-   "venue": 82,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 9,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
    "url": 100
   },
   "heiligenhafen-touristik.de": {
@@ -44,12 +22,28 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "luebecker-bucht-ostsee.de": {
+   "events": 25,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 9,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 51,
+   "date": 94,
+   "time": 96,
+   "town": 98,
+   "venue": 82,
    "url": 100
   },
   "fehmarn.de": {
@@ -58,6 +52,14 @@
    "time": 99,
    "town": 94,
    "venue": 0,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
@@ -341,20 +343,6 @@
    "description": "Lensahn. Der Förderverein Pfadfindergelände Lensahn veranstaltet zusammen mit den Lensahner Pfadfindern auch in diesem Jahr zum Tannenbaumverkauf bei der Försterei Lensahn, Eutiner Straße 40, am Samstag und Sonntag, 12. und 13. Dezember, sowie am 19. und 20. Dezember jeweils von 10 bis 16 Uhr eine g",
    "lnglat": null,
    "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtliches Vorlesen und Basteln",
-   "date": "2026-12-15",
-   "dates_found": 1,
-   "time": "15:30–16:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Stadtbücherei Neustadt",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliches-vorlesen-und-basteln",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Dienstag, 15. Dezember, findet in der Stadtbücherei Neustadt die letzte monatliche Vorlese- und Bastelveranstaltung für Kinder in diesem Jahr statt. Von 15.30 bis 16 Uhr wird in der Kinderbücherei für Kinder von vier bis acht Jahren vorgelesen. Anschließend wird zu einem wei",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
   },
   {
    "source": "Wochensuche",
@@ -1507,6 +1495,20 @@
    "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Der Weihnachtsmann kommt auf den Wintertreff",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "15:00–17:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Marktplatz",
+   "url": "https://www.der-reporter.de/neustadt/artikel/der-weihnachtsmann-kommt-auf-den-wintertreff",
+   "recurring": null,
+   "description": "Neustadt in Holstein. Wenige Tage vor Heiligabend stattet der Weihnachtsmann dem Neustädter Wintertreff noch einmal einen Besuch ab. Am Samstag, dem 19. Dezember, wird er von 15 bis 17 Uhr im historischen Zirkuswagen des Vereins Fortuna hilft auf dem Marktplatz erwartet. In dem gemütlichen Weihnacht",
+   "lnglat": null,
+   "first_seen": "2026-12-16"
   },
   {
    "source": "der reporter",
@@ -7659,6 +7661,20 @@
    "lnglat": null,
    "region": "Nachbar (HL)",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
+   "title": "Neues Begegnungsangebot: „MehrWir – Gemeinsam statt einsam“",
+   "date": null,
+   "dates_found": 0,
+   "time": "14:00–16:00",
+   "town": "Neustadt",
+   "venue": "Zeit",
+   "url": "https://www.der-reporter.de/neustadt/artikel/neues-begegnungsangebot-mehrwir-gemeinsam-statt-einsam",
+   "recurring": null,
+   "description": "Neustadt. Neue Menschen kennenlernen, Kontakte knüpfen und gemeinsam Zeit verbringen: Mit dem Projekt „MehrWir – Gemeinsam statt einsam“ startet im Januar ein neues offenes Begegnungsangebot für Erwachsene im Haus am Rosengarten 19 in Neustadt. Die Treffen finden jeden Mittwoch von 14 bis 16 Uhr sta",
+   "lnglat": null,
+   "first_seen": "2026-12-16"
   },
   {
    "source": "der reporter",
