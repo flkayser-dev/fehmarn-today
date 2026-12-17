@@ -1,25 +1,23 @@
 {
- "generated": "2026-12-16T14:47:44",
+ "generated": "2026-12-17T03:20:21",
  "dupes_removed": 0,
- "errors": {
-  "Hochberg Flohmarkt": "TimeoutError('The read operation timed out')"
- },
- "new": 2,
+ "errors": {},
+ "new": 3,
  "stats": {
-  "Wochensuche": {
-   "events": 213,
+  "Hochberg Flohmarkt": {
+   "events": 56,
    "date": 100,
-   "time": 76,
-   "town": 100,
-   "venue": 94,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 7,
-   "date": 100,
-   "time": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 99,
+   "date": 100,
+   "time": 99,
+   "town": 94,
+   "venue": 0,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -30,8 +28,8 @@
    "venue": 100,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 9,
+  "heiligenhafen-touristik.de": {
+   "events": 6,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -46,18 +44,18 @@
    "venue": 82,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 104,
+  "Wochensuche": {
+   "events": 205,
    "date": 100,
-   "time": 99,
-   "town": 94,
-   "venue": 0,
+   "time": 77,
+   "town": 100,
+   "venue": 94,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -345,148 +343,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "source": "Wochensuche",
-   "title": "Dünebühne: Duo-Konzert am Abend mit Nikolai Juretzka",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-16"
-   ],
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/duenebuehne-duo-pianokonzert-am-abend-9514205",
-   "recurring": false,
-   "description": "Konzert mit dem Pianisten Nikolai Juretzka von virtuoser Klassik über Csárdás und Tango bis Swing. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "LED-/Fackelwanderung",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-23"
-   ],
-   "time": "18:00–19:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319582",
-   "recurring": false,
-   "description": "Familienwanderung mit LED-Licht oder Fackelschein bei Nacht. Fackel oder LED-Licht 4 Euro, Kinder nur in Begleitung eines Erwachsenen.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Fino und die große Überraschung: Figurentheater für Kinder",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-16"
-   ],
-   "time": "10:00",
-   "town": "Eutin",
-   "venue": "Kulturbahnhof Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/fino-und-die-grosse-ueberraschung-figurentheater-fuer-kinder/",
-   "recurring": false,
-   "description": "Tischfigurentheater über die kleine Maus Fino, die vor dem großen Fest nicht einschlafen kann. Kostenlos.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Kulturprogramm im Winterdorf Eutin",
-   "date": "2026-12-16",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Marktplatz Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
-   "recurring": false,
-   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Duo Konzert",
    "date": "2026-12-16",
@@ -527,132 +383,6 @@
    "description": "Neustadt in Holstein. Am Mittwoch, 16. Dezember, von 15 bis 19.30 Uhr findet in der Jacob-Lienau-Gemeinschaftsschule, Schulstraße 2, ein Blutspendetermin des DRK Ortsvereins Neustadt statt. Terminreservierung online unter www.blutspendenordost.de/blutspendetermine oder telefonisch unter der kostenlo",
    "lnglat": null,
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Plottern LemkenHafenKreativWerk",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "14:30–16:30",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/plottern-lemkenhafenkreativwerk",
-   "recurring": null,
-   "description": "Plotter-Workshop – gestalte dein persönliches Lieblingsstück Aus einem schlichten Kleidungsstück wird ein echtes Unikat! \nMit Voranmeldung.",
-   "lnglat": "11.08905,54.44644",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Strandsauna Wallnau",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
-   "recurring": "3 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
-   "lnglat": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "12 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Workshop Drahtschmuck",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
-   "recurring": "54 weitere Termine",
-   "description": "In meinen Workshops könnt ihr unter fachlicher Anleitung euere eigenen Drahtschmuck-Unikate herstellen.",
-   "lnglat": "",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk - Freies Töpfern – kreative Auszeit für Klein & Groß",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "18:00–21:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-freies-toepfern-kreative-auszeit-fuer-klein-gross",
-   "recurring": "7 weitere Termine",
-   "description": "Freies Töpfern – kreative Auszeit für Klein & Groß Für alle die Lust haben, mit ihren eigenen Händen etwas Besonderes zu erschaffen.",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "54 weitere Termine",
-   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Dynamisches Yoga mit Annemarie",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "18:30–21:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/dynamisches-yoga-mit-annemarie",
-   "recurring": "1 weiterer Termin",
-   "description": "DYNAMISCHES YOGA – KRAFT, BEWEGLICHKEIT & ENTSPANNUNG\nmit Annemarie\n\nDiese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Weihnachtliches Konzert mit Tanja und Rainer",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "15:00–16:30",
-   "town": "Heiligenhafen",
-   "venue": "Eichholzweg 100, Pavillon im Ostsee-Ferienpark",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=103134&secraternr=1372976",
-   "recurring": null,
-   "description": "Weihnachtliches Konzert im Pavillon im Ostsee-Ferienpark.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -908,6 +638,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-17",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "11 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Strandkorb-Adventskalender",
    "date": "2026-12-17",
    "dates_found": 1,
@@ -929,7 +673,7 @@
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/qigong",
-   "recurring": null,
+   "recurring": "52 weitere Termine",
    "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
    "lnglat": "11.0913506,54.4962621",
    "first_seen": "2026-12-11"
@@ -1238,6 +982,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Strandsauna Wallnau",
+   "date": "2026-12-18",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": null,
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
+   "recurring": "2 weitere Termine",
+   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
+   "lnglat": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Freies Basteln in der Murmelkiste auf Fehmarn",
    "date": "2026-12-18",
    "dates_found": 1,
@@ -1245,7 +1003,7 @@
    "town": null,
    "venue": null,
    "url": "https://www.fehmarn.de/event/freies-basteln-in-der-murmelkiste-auf-fehmarn-1",
-   "recurring": "2 weitere Termine",
+   "recurring": "1 weiterer Termin",
    "description": "Eine kreative Auszeit für Kinder und Erwachsene: Gestalte in der Murmelkiste deine eigenen Lieblingsstücke. Ob Holzperlen, Makramee, Acrylpostkarten oder bemalte Steine, hier ist Platz für deine Ideen. Jeden Freitag von 16-20h. Im Dezember sogar samstags von 11-16h.",
    "lnglat": "",
    "first_seen": "2026-12-13"
@@ -2342,6 +2100,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Workshop Drahtschmuck",
+   "date": "2026-12-23",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
+   "recurring": "53 weitere Termine",
+   "description": "In meinen Workshops könnt ihr unter fachlicher Anleitung euere eigenen Drahtschmuck-Unikate herstellen.",
+   "lnglat": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Konzert: Strandfunk",
    "date": "2026-12-23",
    "dates_found": 1,
@@ -3432,34 +3204,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-6",
-   "recurring": null,
-   "description": "Bringt Weihnachtsstimmung ans Fenster! Wir basteln weihnachtliche Fensterbilder aus buntem Papier und Transparentpapier. Ob Engel, Weihnachtsmann, Stern oder Tannenbaum – gestaltet euer Lieblingsmotiv.",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Jahresvorrausschau 2027",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jahresvorrausschau-2027",
-   "recurring": null,
-   "description": "Nimm dir zeit für dich und richte dich auf das neue Jahr aus. Mit einer geführten Meditation, mit Karten und einer liebevoll gestalteten Atmosphäre schaffen wir Raum für Visionen, Klarheit und neue Ausrichtung.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "Konzert zum Jahresausklang ",
    "date": "2026-12-29",
    "dates_found": 1,
@@ -3702,6 +3446,20 @@
    "description": "Tauche ein in die winterliche Bastelwelt! Gemeinsam gestalten wir eine liebevolle Winter-Schneekugel aus Papier mit Schneemann, bunten Häusern und flauschigem Watte-Schnee. Ein kreatives Winterhighlight für Kinder und Familien – einfach, gemütlich und voller Fantasie.",
    "lnglat": "11.2092,54.41187",
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk - Freies Töpfern – kreative Auszeit für Klein & Groß",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "10:00–13:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-freies-toepfern-kreative-auszeit-fuer-klein-gross",
+   "recurring": "6 weitere Termine",
+   "description": "Freies Töpfern – kreative Auszeit für Klein & Groß Für alle die Lust haben, mit ihren eigenen Händen etwas Besonderes zu erschaffen.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "fehmarn.de",
