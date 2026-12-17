@@ -1,31 +1,23 @@
 {
- "generated": "2026-12-17T03:20:21",
+ "generated": "2026-12-17T10:24:59",
  "dupes_removed": 0,
  "errors": {},
- "new": 3,
+ "new": 8,
  "stats": {
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
+  "der reporter": {
+   "events": 50,
+   "date": 94,
+   "time": 96,
+   "town": 98,
+   "venue": 80,
    "url": 100
   },
   "fehmarn.de": {
-   "events": 99,
+   "events": 103,
    "date": 100,
    "time": 99,
    "town": 94,
    "venue": 0,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
    "url": 100
   },
   "heiligenhafen-touristik.de": {
@@ -36,12 +28,12 @@
    "venue": 100,
    "url": 100
   },
-  "der reporter": {
-   "events": 51,
-   "date": 94,
-   "time": 96,
-   "town": 98,
-   "venue": 82,
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "Wochensuche": {
@@ -50,6 +42,14 @@
    "time": 77,
    "town": 100,
    "venue": 94,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 25,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "grossenbrode.de": {
@@ -103,20 +103,6 @@
    "description": "Neustadt in Holstein. Auch in diesem Jahr lädt die Evangelisch-Lutherische Kirchengemeinde Neustadt wieder zum „Lebendigen Adventskalender“ ein. An den aufgeführten Adventssamstagen wird sich ab 18 Uhr bei den Einladenden vor der Haustür getroffen, um weihnachtliche Lieder zu singen, eine Geschichte",
    "lnglat": null,
    "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "Vorweihnachtliches Musizieren",
-   "date": "2026-11-29",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "Orchester",
-   "url": "https://www.der-reporter.de/oldenburg/artikel/vorweihnachtliches-musizieren",
-   "recurring": null,
-   "description": "Oldenburg in Holstein. Am Sonntag, dem 29. November um 15 Uhr lädt die Kreismusikschule Ostholstein zum Vorweihnachtlichen Musizieren in die St.-Johannis-Kirche Oldenburg ein. Alle Musikfreundinnen und Musikfreunde sind zu einem stimmungsvollen Nachmittag eingeladen. In der Kirche erwartet die Besuc",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -341,20 +327,6 @@
    "description": "Lensahn. Der Förderverein Pfadfindergelände Lensahn veranstaltet zusammen mit den Lensahner Pfadfindern auch in diesem Jahr zum Tannenbaumverkauf bei der Försterei Lensahn, Eutiner Straße 40, am Samstag und Sonntag, 12. und 13. Dezember, sowie am 19. und 20. Dezember jeweils von 10 bis 16 Uhr eine g",
    "lnglat": null,
    "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
-   "title": "Duo Konzert",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Dünebühne",
-   "url": "https://www.der-reporter.de/neustadt/artikel/duo-konzert",
-   "recurring": null,
-   "description": "Grömitz. Am Mittwoch, 16. Dezember, um 19 Uhr präsentiert das Duo Jan Baruschke (Violine) und Nikolai Juretzka (Piano) auf der Dünebühne in den Dünenwelten Highlights von Klassik bis Swing unter dem Motto „Czardas, Klassik, Geigenfeuer“. In winterlich-entspannter Umgebung mit Blick auf den Strand un",
-   "lnglat": null,
-   "first_seen": "2026-12-12"
   },
   {
    "source": "der reporter",
@@ -1655,6 +1627,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "der reporter",
+   "title": "Friedenslicht",
+   "date": "2026-12-20",
+   "dates_found": 1,
+   "time": "10:00",
+   "town": "Bosau",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/friedenslicht-1",
+   "recurring": null,
+   "description": "Bosau. Am Sonntag, dem 20. Dezember, bringen die Pfadfinderinnen und Pfadfinder vom Stamm Vicelin das Friedenslicht aus Bethlehem nach Bosau. Das Licht wird im Rahmen des Gottesdienstes um 10 Uhr in der St.-Petri-Kirche an die Gemeinde weitergegeben. Zur festlichen musikalischen Gestaltung trägt der",
+   "lnglat": null,
+   "first_seen": "2026-12-17"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Open-Air-Gottesdienst zum 4. Advent",
    "date": "2026-12-20",
@@ -2110,6 +2096,34 @@
    "recurring": "53 weitere Termine",
    "description": "In meinen Workshops könnt ihr unter fachlicher Anleitung euere eigenen Drahtschmuck-Unikate herstellen.",
    "lnglat": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-23",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
+   "recurring": "53 weitere Termine",
+   "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Dynamisches Yoga mit Annemarie",
+   "date": "2026-12-23",
+   "dates_found": 1,
+   "time": "18:30–21:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/dynamisches-yoga-mit-annemarie",
+   "recurring": null,
+   "description": "DYNAMISCHES YOGA – KRAFT, BEWEGLICHKEIT & ENTSPANNUNG\nmit Annemarie\n\nDiese kraftvolle und zugleich ausgleichende Yogastunde ist eine ganzheitliche Einladung an deinen Körper und Geist.",
+   "lnglat": "11.0913506,54.4962621",
    "first_seen": "2026-12-17"
   },
   {
@@ -3204,6 +3218,48 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "10:00–12:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/kreativ-studio-6",
+   "recurring": null,
+   "description": "Bringt Weihnachtsstimmung ans Fenster! Wir basteln weihnachtliche Fensterbilder aus buntem Papier und Transparentpapier. Ob Engel, Weihnachtsmann, Stern oder Tannenbaum – gestaltet euer Lieblingsmotiv.",
+   "lnglat": "11.2092,54.41187",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Yoga und Gong zum Jahresausklang",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "14:00–17:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
+   "recurring": null,
+   "description": "Lass Altes bewusst los, schaffe Raum für das Neue! \nDich erwartet eine intensive Klangreise mit Kundalini Yoga und White-Sound-Gong-Meditation. Am Ende: Orakelrunde als Impuls für 2027.\nAnmeldung: info@catharama.de",
+   "lnglat": "11.0990273,54.413288",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Jahresvorrausschau 2027",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/jahresvorrausschau-2027",
+   "recurring": null,
+   "description": "Nimm dir zeit für dich und richte dich auf das neue Jahr aus. Mit einer geführten Meditation, mit Karten und einer liebevoll gestalteten Atmosphäre schaffen wir Raum für Visionen, Klarheit und neue Ausrichtung.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Konzert zum Jahresausklang ",
    "date": "2026-12-29",
    "dates_found": 1,
@@ -4173,6 +4229,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2027-01-02",
+   "dates_found": 1,
+   "time": "09:00–09:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
+   "recurring": null,
+   "description": "Durchatmen und bei sich Ankommen. Kraft schöpfen in liebevoller Atmosphäre und der Verbindung mit sich selber. Meditation ist viel mehr als still sitzen, erfahre die Magie der Innenschau.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Ralf Haun Ausstellungseröffnung:  Gegenüber ist Lolland  På den anden side ligger Lolland",
    "date": "2027-01-02",
    "dates_found": 1,
@@ -4305,6 +4375,20 @@
    "description": "Das traditionelle Anbaden auf Fehmarn markiert jedes Jahr den offiziellen Start in die neue Badesaison.",
    "lnglat": "11.2096319,54.4116814",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Vision Board Workshop 2027 – Die Kunst, groß zu träumen",
+   "date": "2027-01-03",
+   "dates_found": 1,
+   "time": "16:30–19:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
+   "recurring": "1 weiterer Termin",
+   "description": "Was, wenn du dir für einen Augenblick erlaubst, über das hinauszuträumen, was du heute für möglich hältst? Gestalte dein persönliches Vision Board für 2027 bei einem kreativen Nachmittag auf Fehmarn zwischen Intuition, Inspiration und der Wissenschaft unserer Vorstellungskraft.",
+   "lnglat": "11.1887002,54.4418303",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "Wochensuche",
@@ -5183,20 +5267,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Jan Logemann Zaubershow",
-   "date": "2027-01-31",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jan-logemann-zaubershow",
-   "recurring": "1 weiterer Termin",
-   "description": "Ganz bewusst stellt Herr Logemann die gängigen Zauberer-Klischees charmant auf den Kopf und zeigt in seinen magischen Shows immer wieder Wunder, die man so noch nie gesehen hat.",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "Wochensuche",
    "title": "Grüner Montag: Holunderperlen",
    "date": "2027-02-01",
@@ -5338,34 +5408,6 @@
    "description": "Mitsingkonzert mit Liedtexten auf der Leinwand, ohne Vorkenntnisse. Karten 25 Euro, Erlös für soziale Projekte.",
    "lnglat": null,
    "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kinderkarneval FF Burg ",
-   "date": "2027-02-06",
-   "dates_found": 1,
-   "time": "14:00–18:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kinderkarneval-ff-burg",
-   "recurring": null,
-   "description": "Karneval für Kinder mit Musik, Tanz und Ballonkunst im Festzelt.",
-   "lnglat": "11.19695,54.4392",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Fake Plastic, Konzert Vorband \"Hazey Shades\"",
-   "date": "2027-02-06",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fake-plastic-konzert-vorband-hazey-shades",
-   "recurring": null,
-   "description": "FAKE PLASTIC stehen für frische, alternative und experimentelle Rockmusik, wie sie sein sollte – wütend, geheimnisvoll, eingängig und poetisch.",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "fehmarn.de",
