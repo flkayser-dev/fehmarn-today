@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-17T10:24:59",
+ "generated": "2026-12-18T02:30:50",
  "dupes_removed": 0,
  "errors": {},
- "new": 8,
+ "new": 7,
  "stats": {
-  "der reporter": {
-   "events": 50,
-   "date": 94,
-   "time": 96,
-   "town": 98,
-   "venue": 80,
+  "Wochensuche": {
+   "events": 196,
+   "date": 100,
+   "time": 77,
+   "town": 100,
+   "venue": 94,
    "url": 100
   },
   "fehmarn.de": {
-   "events": 103,
+   "events": 104,
    "date": 100,
    "time": 99,
-   "town": 94,
+   "town": 95,
    "venue": 0,
    "url": 100
   },
@@ -28,20 +28,20 @@
    "venue": 100,
    "url": 100
   },
+  "der reporter": {
+   "events": 48,
+   "date": 94,
+   "time": 96,
+   "town": 98,
+   "venue": 79,
+   "url": 100
+  },
   "Hochberg Flohmarkt": {
    "events": 56,
    "date": 100,
    "time": 0,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 205,
-   "date": 100,
-   "time": 77,
-   "town": 100,
-   "venue": 94,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -330,174 +330,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Senioren-Weihnachtsfeier",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Kellenhusen",
-   "venue": "Diekhuus",
-   "url": "https://www.der-reporter.de/neustadt/artikel/senioren-weihnachtsfeier-1",
-   "recurring": null,
-   "description": "Kellenhusen. Die Dorfkümmerei Kellenhusen lädt alle Seniorinnen und Senioren zur diesjährigen Weihnachtsfeier der Gemeinde ein. Am Mittwoch, 16. Dezember, um 15 Uhr möchte man gemeinsam im Diekhuus eine gemütliche und besinnliche Zeit verbringen. Die Seniorinnen und Senioren dürfen sich auf ein schö",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "DRK Blutspendetermin",
-   "date": "2026-12-16",
-   "dates_found": 1,
-   "time": "15:00–19:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Jacob-Lienau-Gemeinschaftsschule",
-   "url": "https://www.der-reporter.de/neustadt/artikel/drk-blutspendetermin-75",
-   "recurring": null,
-   "description": "Neustadt in Holstein. Am Mittwoch, 16. Dezember, von 15 bis 19.30 Uhr findet in der Jacob-Lienau-Gemeinschaftsschule, Schulstraße 2, ein Blutspendetermin des DRK Ortsvereins Neustadt statt. Terminreservierung online unter www.blutspendenordost.de/blutspendetermine oder telefonisch unter der kostenlo",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsbasar der Gemeinschaftsschule Grömitz",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-17"
-   ],
-   "time": "16:00–19:00",
-   "town": "Grömitz",
-   "venue": "Gemeinschaftsschule Grömitz, Gildestraße 12",
-   "url": "https://oazis.app/en/event/weihnachtsbasar-der-gemeinschaftsschule-gromitz-gromitz",
-   "recurring": false,
-   "description": "Weihnachtsbasar unter dem Motto „Ihr Kinderlein kommet“ mit Aktionen der Klassen, Tombola und Essen. Der Erlös kommt den Schülerinnen und Schülern zugute.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Krippenspiel auf dem Marktplatz",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-17"
-   ],
-   "time": "16:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Marktplatz Burg auf Fehmarn",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "Krippenspiel mit den Kinderchören an St. Nikolai unter der Leitung von Henning Rasch. Teil des Strandkorb-Adventskalenders auf dem Weihnachtsmarkt.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Kulturprogramm im Winterdorf Eutin",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Marktplatz Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
-   "recurring": false,
-   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtssingen in Schloss Eutin",
-   "date": "2026-12-17",
-   "dates_found": [
-    "2026-12-17"
-   ],
-   "time": "17:00",
-   "town": "Eutin",
-   "venue": "Schloss Eutin, Innenhof",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtssingen-in-schloss-eutin/",
-   "recurring": false,
-   "description": "Erstmals gemeinsames Singen weihnachtlicher Lieder im Schlossinnenhof mit Kantorin Antje Wissemann. Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "der reporter",
    "title": "DRK-Blutspendetermin",
    "date": "2026-12-17",
    "dates_found": 1,
@@ -551,132 +383,6 @@
    "description": "Kellenhusen. Der Ortsverein der AWO-Kellenhusen lädt am Donnerstag, 17. Dezember, um 18.30 Uhr zu einem Strickabend in das Gemeindehaus Kellenhusen, Kirchweg 20, ein. Jeder ist willkommen. In gemütlicher Runde kann man seiner Kreativität freien Lauf lassen und Tipps und Anregungen bekommen. Die Teil",
    "lnglat": null,
    "first_seen": "2026-12-10"
-  },
-  {
-   "source": "der reporter",
-   "title": "Freie Plätze im Demenzkurs",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Eutin",
-   "venue": "Dezember",
-   "url": "https://www.der-reporter.de/eutin/artikel/freie-plaetze-im-demenzkurs",
-   "recurring": null,
-   "description": "Eutin. Im Demenzkurs, den das Sankt Elisabeth Krankenhaus Eutin (SEK Eutin) im Dezember für pflegende Angehörige und auch alle weiteren Interessierten anbietet, sind noch einige freie Plätze verfügbar. Pflegetrainer Markus Klein vermittelt den Kurs-Teilnehmern an drei Abenden praktische, alltagsbezo",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Morgenmeditation Suprabatham",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "08:30–09:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
-   "recurring": "2 weitere Termine",
-   "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": "1 weiterer Termin",
-   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
-   "lnglat": "11.1944988,54.4362296",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "14:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "22 weitere Termine",
-   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "11 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Strandkorb-Adventskalender",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "16:00–16:45",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandkorb",
-   "recurring": null,
-   "description": "Am 17.12. um 16:00 Uhr könnt Ihr auf dem Burger Weihnachtsmarkt das 17. Türchen des Strandkorb-Adventskalender erleben.",
-   "lnglat": "11.19694,54.43929",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Qigong",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "18:00–19:15",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/qigong",
-   "recurring": "52 weitere Termine",
-   "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weintasting mit 5-Gänge-Menü & Livemusik",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "18:00–22:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weintasting-mit-5-gaenge-menue-livemusik",
-   "recurring": null,
-   "description": "Weintasting im Golf’n Wave: Genießen Sie fünf Gänge und fünf Weine, vorgestellt von unserem Weinlieferanten. \nDazu gibt es Livegesang mit Klavierbegleitung. 89 € pro Person\ninklusive Menü, Weinverkostung, Wasser und Musik\nAnmeldung telefonisch: (0) 471 - 86 28 90 oder per Mail: info@golfwave.de",
-   "lnglat": "",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -954,6 +660,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-18",
+   "dates_found": 1,
+   "time": "11:00–14:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "21 weitere Termine",
+   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Strandsauna Wallnau",
    "date": "2026-12-18",
    "dates_found": 1,
@@ -965,6 +685,20 @@
    "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
    "lnglat": "",
    "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-18",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "10 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -1818,24 +1552,6 @@
   },
   {
    "source": "Wochensuche",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-22",
-   "dates_found": [
-    "2026-12-15",
-    "2026-12-17",
-    "2026-12-22"
-   ],
-   "time": "11:00–11:30",
-   "town": "Burg auf Fehmarn",
-   "venue": "Infocenter Femern A/S, Ohrtstraße 40",
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": false,
-   "description": "Kostenlose Führung durch das Infocenter zum 18 Kilometer langen Fehmarnbelt-Tunnel. Eine Anmeldung ist nicht erforderlich.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
    "title": "Weihnachtlicher Wintertreff",
    "date": "2026-12-22",
    "dates_found": [
@@ -1905,6 +1621,20 @@
    "recurring": false,
    "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
    "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
+   "date": "2026-12-22",
+   "dates_found": 1,
+   "time": "11:00–11:30",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
+   "recurring": null,
+   "description": "Erfahren Sie bei einer Führung durch das Infocenter Wissenswertes über den Fehmarnbelt-Tunnel, dem längsten Absenktunnel der Welt.",
+   "lnglat": "11.1944988,54.4362296",
    "first_seen": "2026-12-14"
   },
   {
@@ -2297,6 +2027,20 @@
    "description": "Christvesper an Heiligabend mit Krippenspiel und Pastorin Dr. Susanne Platzhoff.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Morgenmeditation Suprabatham",
+   "date": "2026-12-24",
+   "dates_found": 1,
+   "time": "08:30–09:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
+   "recurring": "1 weiterer Termin",
+   "description": "Diese Morgenmeditation ist eine wunderbare Möglichkeit , den Tag bewusst, achtsam und voller positiver Energie zu beginnen. Sie schenkt einen klaren Geist, ein offenes Herz und tiefen inneren Frieden.",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "grossenbrode.de",
@@ -2815,6 +2559,20 @@
    "description": "Zehn Tage Feuer, Lichtinstallationen, Livemusik und Festzelt am Seebrückenvorplatz. Täglich um 17 und 19:30 Uhr Feuershow der Feuerfeen, an Silvester große Party ab 20 Uhr.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Candlelight Konzerte",
+   "date": "2026-12-27",
+   "dates_found": 1,
+   "time": "17:00",
+   "town": "Großenbrode",
+   "venue": "Großenbrode",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/candlelight-konzerte",
+   "recurring": null,
+   "description": "Großenbrode. Eine musikalische Premiere erwartet Einheimische und Gäste zwischen den Feiertagen in Großenbrode: Am Sonntag, den 27. Dezember 2026, lädt der Großenbrode Tourismus Service erstmals zu zwei Candlelight-Konzerten in die St. Katharinenkirche ein. In stimmungsvollem Kerzenlicht präsentiert",
+   "lnglat": null,
+   "first_seen": "2026-12-18"
   },
   {
    "source": "fehmarn.de",
@@ -4449,6 +4207,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Qigong",
+   "date": "2027-01-07",
+   "dates_found": 1,
+   "time": "18:00–19:15",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/qigong",
+   "recurring": "51 weitere Termine",
+   "description": "Du möchtest eine Auszeit vom Alltag, Zeit nur für dich, zum Fühlen, Spüren, ganz bei dir selbst sein.\n\nEs ist eine Einladung, ein Geschenk, dir selbst zu begegnen.",
+   "lnglat": "11.0913506,54.4962621",
+   "first_seen": "2026-12-18"
+  },
+  {
    "source": "Wochensuche",
    "title": "Irrlichter – Hommage an Rio Reiser",
    "date": "2027-01-08",
@@ -5267,6 +5039,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Jan Logemann Zaubershow",
+   "date": "2027-01-31",
+   "dates_found": 1,
+   "time": "15:00–17:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/jan-logemann-zaubershow",
+   "recurring": "1 weiterer Termin",
+   "description": "Ganz bewusst stellt Herr Logemann die gängigen Zauberer-Klischees charmant auf den Kopf und zeigt in seinen magischen Shows immer wieder Wunder, die man so noch nie gesehen hat.",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-18"
+  },
+  {
    "source": "Wochensuche",
    "title": "Grüner Montag: Holunderperlen",
    "date": "2027-02-01",
@@ -5408,6 +5194,34 @@
    "description": "Mitsingkonzert mit Liedtexten auf der Leinwand, ohne Vorkenntnisse. Karten 25 Euro, Erlös für soziale Projekte.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Kinderkarneval FF Burg ",
+   "date": "2027-02-06",
+   "dates_found": 1,
+   "time": "14:00–18:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/kinderkarneval-ff-burg",
+   "recurring": null,
+   "description": "Karneval für Kinder mit Musik, Tanz und Ballonkunst im Festzelt.",
+   "lnglat": "11.19695,54.4392",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Fake Plastic, Konzert Vorband \"Hazey Shades\"",
+   "date": "2027-02-06",
+   "dates_found": 1,
+   "time": "20:00–22:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/fake-plastic-konzert-vorband-hazey-shades",
+   "recurring": null,
+   "description": "FAKE PLASTIC stehen für frische, alternative und experimentelle Rockmusik, wie sie sein sollte – wütend, geheimnisvoll, eingängig und poetisch.",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "fehmarn.de",
