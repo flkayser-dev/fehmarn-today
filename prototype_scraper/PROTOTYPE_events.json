@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-18T02:30:50",
+ "generated": "2026-12-18T09:59:36",
  "dupes_removed": 0,
  "errors": {},
- "new": 7,
+ "new": 1,
  "stats": {
+  "der reporter": {
+   "events": 47,
+   "date": 94,
+   "time": 96,
+   "town": 98,
+   "venue": 79,
+   "url": 100
+  },
   "Wochensuche": {
    "events": 196,
    "date": 100,
@@ -12,28 +20,12 @@
    "venue": 94,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 104,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 6,
+  "luebecker-bucht-ostsee.de": {
+   "events": 25,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 48,
-   "date": 94,
-   "time": 96,
-   "town": 98,
-   "venue": 79,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -44,8 +36,8 @@
    "venue": 100,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
+  "heiligenhafen-touristik.de": {
+   "events": 6,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -58,6 +50,14 @@
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 104,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
    "url": 100
   }
  },
@@ -355,34 +355,6 @@
    "description": "Sierksdorf. Am Donnerstag, 17. Dezember, um 19.30 Uhr findet der dritte und letzte Vortrag mit anschließendem Gespräch des „Offenen Bürgerrates: „Krieg und Frieden“ im Haus des Gastes statt. An diesem Abend werden Flüchtlinge aus Kriegs- und Krisengebieten von ihren Erfahrungen berichten. Begleitet ",
    "lnglat": null,
    "first_seen": "2026-12-12"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtsbasar an der Gemeinschaftsschule",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "16:00–19:00",
-   "town": "Grömitz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsbasar-an-der-gemeinschaftsschule-1",
-   "recurring": null,
-   "description": "Grömitz. Unter dem Motto „Ihr Kinderlein kommet …“ lädt die Gemeinschaftsschule Grömitz am Donnerstag, 17. Dezember, von 16 bis 19 Uhr zum Weihnachtsbasar ein. Die Besucherinnen und Besucher erwartet ein bunter Nachmittag mit kreativen Aktionen und Präsentationen der einzelnen Klassen. Für das leibl",
-   "lnglat": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "source": "der reporter",
-   "title": "Strickabend der AWO",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Kellenhusen",
-   "venue": "AWO-Kellenhusen",
-   "url": "https://www.der-reporter.de/neustadt/artikel/strickabend-der-awo",
-   "recurring": null,
-   "description": "Kellenhusen. Der Ortsverein der AWO-Kellenhusen lädt am Donnerstag, 17. Dezember, um 18.30 Uhr zu einem Strickabend in das Gemeindehaus Kellenhusen, Kirchweg 20, ein. Jeder ist willkommen. In gemütlicher Runde kann man seiner Kreativität freien Lauf lassen und Tipps und Anregungen bekommen. Die Teil",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
   },
   {
    "source": "Wochensuche",
@@ -1505,6 +1477,20 @@
    "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Kellenhusen begrüßt die längste Nacht",
+   "date": "2026-12-21",
+   "dates_found": 1,
+   "time": "17:30",
+   "town": "Ostseebad Kellenhusen",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/kellenhusen-begruesst-die-laengste-nacht",
+   "recurring": null,
+   "description": "Ostseebad Kellenhusen. Wenn die Tage am kürzesten sind, setzt das Ostseebad Kellenhusen ein leuchtendes Zeichen: Zur Wintersonnenwende laden die Veranstalter alle Einheimischen und Interessierten zu einem Abend unter freiem Himmel ein. Bei der Feier der Wintersonnenwende erwartet die Besucher eine M",
+   "lnglat": null,
+   "first_seen": "2026-12-18"
   },
   {
    "source": "fehmarn.de",
