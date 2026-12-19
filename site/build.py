@@ -4,9 +4,12 @@ Starten:  python3 site/build.py   (vorher: python3 prototype_scraper/scrape.py)
 """
 import json, re, html, pathlib, datetime as dt
 from collections import Counter
+import sys
 
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "prototype_scraper"))
+from stichworte import CATS, FREE_RX
 DATA = json.loads((ROOT / "prototype_scraper" / "PROTOTYPE_events.json").read_text())
 YEAR_FILE = ROOT / "data" / "events-2027.json"
 from zoneinfo import ZoneInfo
@@ -15,20 +18,12 @@ TODAY = dt.datetime.now(ZoneInfo("Europe/Berlin")).date()
 WD = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MO = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 
-CATS = [
-    ("Märkte", r"markt|flohmarkt|basar|bazar|trödel"),
-    ("Kinder & Familie", r"kinder|familie|bücherzwerge|basteln|bastel|laterne|märchen|eltern"),
-    ("Musik & Bühne", r"konzert|party|\bdj\b|disco|musik|jazz|\bchor|\bband\b|theater|comedy|lesung|\bkino|\bfilm|\bshow\b|kabarett|orgel"),
-    ("Draußen & Führungen", r"führung|\btour\b|wanderung|radtour|natur|vogel|\bwatt|strand|deich|infocenter|kite|surf|segel"),
-    ("Kurse & Workshops", r"workshop|kurs|yoga|malen|meditation|keramik|töpfer|schmuck|perlen|leinw|stricken|nähen"),
-]
 FEHMARN = {"Fehmarn", "Burg", "Burgtiefe", "Burgstaaken", "Lemkenhafen", "Petersdorf", "Landkirchen", "Orth", "Puttgarden",
            "Avendorf", "Gammendorf", "Bannesdorf", "Gold", "Wulfen", "Westermarkelsdorf", "Katharinenhof", "Meeschendorf",
            "Strukkamp", "Klausdorf", "Sulsdorf", "Dänschendorf", "Vadersdorf", "Albertsdorf", "Presen", "Staberdorf", "Todendorf",
            "Neue Tiefe", "Fehmarnsund", "Gahlendorf", "Lemkendorf", "Bisdorf", "Mummendorf", "Niendorf", "Altenteil",
            "Vitzdorf", "Wenkendorf", "Sahrensdorf", "Hinrichsdorf", "Teschendorf", "Ostermarkelsdorf", "Marienleuchte", "Johannisberg",
            "Blieschendorf", "Flügge", "Wallnau", "Kopendorf", "Schlagsdorf", "Bojendorf", "Gollendorf", "Püttsee"}
-FREE_RX = r"eintritt (ist )?(frei|kostenfrei|kostenlos)|freier eintritt|kostenlos|kostenfrei|ohne eintritt"
 
 def cat(e):
     for t in (e["title"].lower(), (e.get("description") or "")[:300].lower()):

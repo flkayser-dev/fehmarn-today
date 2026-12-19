@@ -11,6 +11,7 @@ import json, re, time, html, datetime as dt, pathlib, xml.etree.ElementTree as E
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
 from bs4 import BeautifulSoup
+from stichworte import stichworte
 
 UA = "FehmarnToday-Prototype/0.1 (Event-Recherche; respektiert robots.txt)"
 HERE = pathlib.Path(__file__).parent
@@ -205,6 +206,8 @@ def main():
         if seen_before.get(k): e["first_seen"] = seen_before[k]
         elif k in seen_before or not prev: e["first_seen"] = e.get("first_seen") or TODAY.isoformat()
         else: e["first_seen"] = TODAY.isoformat(); new_n += 1
+    for e in uniq.values():  # keine fremden Texte speichern, nur Stichwörter
+        e["description"] = stichworte(e.get("description"))
     events = sorted(uniq.values(), key=lambda e: (e["date"] or "9999", e["source"]))
     stats = {}
     for src in {e["source"] for e in events}:
