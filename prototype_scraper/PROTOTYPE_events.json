@@ -1,27 +1,11 @@
 {
- "generated": "2026-12-18T09:59:36",
+ "generated": "2026-12-19T02:19:52",
  "dupes_removed": 0,
  "errors": {},
- "new": 1,
+ "new": 3,
  "stats": {
-  "der reporter": {
-   "events": 47,
-   "date": 94,
-   "time": 96,
-   "town": 98,
-   "venue": 79,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 196,
-   "date": 100,
-   "time": 77,
-   "town": 100,
-   "venue": 94,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 25,
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -36,6 +20,14 @@
    "venue": 100,
    "url": 100
   },
+  "fehmarn.de": {
+   "events": 102,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
   "heiligenhafen-touristik.de": {
    "events": 6,
    "date": 100,
@@ -44,20 +36,28 @@
    "venue": 100,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 9,
+  "der reporter": {
+   "events": 44,
+   "date": 93,
+   "time": 95,
+   "town": 98,
+   "venue": 77,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 23,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 104,
+  "Wochensuche": {
+   "events": 184,
    "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
+   "time": 78,
+   "town": 100,
+   "venue": 95,
    "url": 100
   }
  },
@@ -173,20 +173,6 @@
    "description": "Niendorf/Ostsee. Vom 4. bis 6. Dezember lädt Fischers Wiehnacht wieder zu einem stimmungsvollen Adventswochenende in den Hafen ein. Beleuchtete Schiffe, weihnachtliche Musik, liebevoll gestaltete Ausstellerstände und zahlreiche kulinarische Leckereien sorgen für eine vorweihnachtliche Atmos­phäre. O",
    "lnglat": null,
    "first_seen": "2026-12-03"
-  },
-  {
-   "source": "der reporter",
-   "title": "Lichterglanz, Weihnachtsduft und Adventsfreude: Schönberg lädt zum Weihnachtsmarkt ein",
-   "date": "2026-12-05",
-   "dates_found": 2,
-   "time": "14:30",
-   "town": "Schönberg",
-   "venue": "Schönberg",
-   "url": "https://www.der-reporter.de/ploenpreetz/artikel/lichterglanz-weihnachtsduft-und-adventsfreude-schoenberg-laedt-zum-weihnachtsmarkt-ein",
-   "recurring": null,
-   "description": "Schönberg. Wenn der Duft von frisch gebackenen Waffeln und Crêpes durch die winterliche Luft zieht, Glühwein für wohlige Wärme sorgt und festlich geschmückte Stände zum Stöbern einladen, hält in Schönberg die Weihnachtszeit Einzug. Am Samstag, 5. Dezember, und Sonntag, 6. Dezember, verwandelt sich d",
-   "lnglat": null,
-   "first_seen": "2026-11-28"
   },
   {
    "source": "der reporter",
@@ -330,252 +316,6 @@
   },
   {
    "source": "der reporter",
-   "title": "DRK-Blutspendetermin",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Cismar",
-   "venue": "Weihnachtszeit",
-   "url": "https://www.der-reporter.de/neustadt/artikel/drk-blutspendetermin-77",
-   "recurring": null,
-   "description": "Cismar. Gerade in der Weihnachtszeit möchte der DRK-Ortsverein Cismar daran erinnern, wie wichtig Blutspenden sind. Mit einer Blutspende kann jeder helfen, Leben zu retten. Deshalb sind alle Blutspenderinnen und Blutspender sowie diejenigen, die es werden möchten, zum nächsten Blutspendetermin am Do",
-   "lnglat": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "source": "der reporter",
-   "title": "Offener Bürgerrat",
-   "date": "2026-12-17",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Sierksdorf",
-   "venue": "Haus",
-   "url": "https://www.der-reporter.de/neustadt/artikel/offener-buergerrat-6",
-   "recurring": null,
-   "description": "Sierksdorf. Am Donnerstag, 17. Dezember, um 19.30 Uhr findet der dritte und letzte Vortrag mit anschließendem Gespräch des „Offenen Bürgerrates: „Krieg und Frieden“ im Haus des Gastes statt. An diesem Abend werden Flüchtlinge aus Kriegs- und Krisengebieten von ihren Erfahrungen berichten. Begleitet ",
-   "lnglat": null,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "Weihnachtsmarkt am Ostseestrand mit rund 25 Buden, die freitags bis sonntags geöffnet sind. Dazu Eisbahn, Curling und am Wochenende eine Weihnachtsbäckerei für Kinder, Eintritt frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Fackelwanderung mit anschließendem Punschtrinken",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "19:00–20:00",
-   "town": "Grömitz",
-   "venue": "Strandhaus Grömitz, Kurpromenade 20",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/fackelwanderung-mit-anschliessendem-punschtrinken-9514161",
-   "recurring": false,
-   "description": "Fackelwanderung mit Naturführer an der Ostsee mit Geschichten zur Küste und Punsch-Gutschein. Keine Anmeldung nötig.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dünebühne: Grömitz feiert!",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "19:00–00:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://oazis.app/en/event/dunebuhne-gromitz-feiert-2026-12-18-2",
-   "recurring": false,
-   "description": "Partyreihe in den Dünenwelten mit DJ Gordan. Eintritt 5 Euro, ab 16 Jahren.",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "\"Kreativkids\": Medien kreativ erleben",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "16:00–17:30",
-   "town": "Heiligenhafen",
-   "venue": "Stadtbücherei Heiligenhafen",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=101131&secraternr=1372268",
-   "recurring": false,
-   "description": "Kinder entdecken spielerisch die Welt der Medien mit Basteln, Gestalten und kleinen Projekten. Eintritt kostenlos.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "EISWELT Eisdisco",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18",
-    "2027-01-08",
-    "2027-01-15",
-    "2027-01-22",
-    "2027-01-29",
-    "2027-02-05",
-    "2027-02-12"
-   ],
-   "time": "19:00–21:00",
-   "town": "Scharbeutz",
-   "venue": "EISWELT, Kurpark Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217521/stammdaten/eiswelt-scharbeutz-eisdisco",
-   "recurring": false,
-   "description": "Jeden Freitag sorgen DJ-Sounds auf der Haupteisfläche für Partystimmung. Eintritt zur Eisdisco frei.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "Überdachter Wintertreff mit Punsch, Mutzen und Crêpes. Donnerstags After-Work mit DJ, samstags Live-Musik und Kinderdisco.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "Im größten Adventskalender Ostholsteins wird werktags um 18 Uhr ein von Kindern gestaltetes Türchen geöffnet. Kostenloser Kinderpunsch.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Eröffnung der Eisrutsche im Winterstrandpark",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "15:00",
-   "town": "Timmendorfer Strand",
-   "venue": "Strandpark, Seebrückenvorplatz Maritim Seebrücke",
-   "url": "https://timmendorfer-strand.de/entdecken-erleben/herbst-und-winter/eisrutsche",
-   "recurring": false,
-   "description": "Offizielle Eröffnung der neuen 70 Meter langen Echteis-Rutsche. Danach bis Ende Februar dienstags bis sonntags geöffnet.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Tanzen am Meer",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-18"
-   ],
-   "time": "21:00",
-   "town": "Timmendorfer Strand",
-   "venue": "Trinkkurhalle",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/tanzen-am-meer-6/",
-   "recurring": false,
-   "description": "Tanzabend mit Musikmix aus Charts, Schlager, Oldies und Dance-Classics.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "Weihnachtsmarkt vor der Kulisse des Eutiner Schlosses mit Pagodenzelten, Glas-Iglus und Lichter-Torbogen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Kulturprogramm im Winterdorf Eutin",
-   "date": "2026-12-18",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Marktplatz Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
-   "recurring": false,
-   "description": "Bühnenprogramm im Winterdorf: Kinderchor der Kreismusikschule, Voss on Stage, Diana Wenck und Kaju sowie der Frauenkneipenchor Blaukehlchen.",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "der reporter",
    "title": "„Silent Reading“ in der Stadtbücherei",
    "date": "2026-12-18",
    "dates_found": 1,
@@ -629,118 +369,6 @@
    "description": "Lensahn. Am Freitag, 18. Dezember, um 16 Uhr findet wieder das Treffen im Trauercafé im Gemeindehaus Lensahn, hinter der Kirche, im Obergeschoss statt. Das Trauercafé ist ein Angebot für alle, die einen erwachsenen Angehörigen oder eine Freundin, einen Freund verloren haben. In der Trauer nicht alle",
    "lnglat": null,
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "11:00–14:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "21 weitere Termine",
-   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Strandsauna Wallnau",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
-   "recurring": "2 weitere Termine",
-   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
-   "lnglat": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "10 weitere Termine",
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Freies Basteln in der Murmelkiste auf Fehmarn",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "16:00–20:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/freies-basteln-in-der-murmelkiste-auf-fehmarn-1",
-   "recurring": "1 weiterer Termin",
-   "description": "Eine kreative Auszeit für Kinder und Erwachsene: Gestalte in der Murmelkiste deine eigenen Lieblingsstücke. Ob Holzperlen, Makramee, Acrylpostkarten oder bemalte Steine, hier ist Platz für deine Ideen. Jeden Freitag von 16-20h. Im Dezember sogar samstags von 11-16h.",
-   "lnglat": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: The Chilkats",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-the-chilkats",
-   "recurring": null,
-   "description": "Swing, Blues und Rock’n’Roll: The Chilkats bringen echtes Retro-Feeling auf den Weihnachtsmarkt Fehmarn.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Hat es den Weihnachtsstern wirklich gegeben?",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Sternwarte Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/218607/stammdaten/hat-es-den-weihnachtsstern-wirklich-gegeben",
-   "recurring": null,
-   "description": "Vortrag in der Sternwarte Neustadt über den Stern von Bethlehem.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Fackelwanderung in Haffkrug",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Haffkrug",
-   "venue": "Seebrückenvorplatz Haffkrug",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/210497/stammdaten/fackelwanderung-in-haffkrug",
-   "recurring": null,
-   "description": "Fackelwanderung am Strand, Treffpunkt Seebrückenvorplatz.",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn. Geöffnet 26.11. bis 30.12.2026, Ruhetage 24. und 25.12.",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -1004,6 +632,34 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Freies Basteln in der Murmelkiste auf Fehmarn",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "11:00–16:00",
+   "town": null,
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/freies-basteln-in-der-murmelkiste-auf-fehmarn-1",
+   "recurring": null,
+   "description": "Eine kreative Auszeit für Kinder und Erwachsene: Gestalte in der Murmelkiste deine eigenen Lieblingsstücke. Ob Holzperlen, Makramee, Acrylpostkarten oder bemalte Steine, hier ist Platz für deine Ideen. Jeden Freitag von 16-20h. Im Dezember sogar samstags von 11-16h.",
+   "lnglat": "",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "9 weitere Termine",
+   "description": "Moin vom muggeligsten Weihnachtsmarkt am Meer! Willkommen auf dem Weihnachtsmarkt Fehmarn.",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
    "date": "2026-12-19",
    "dates_found": 1,
@@ -1046,6 +702,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "14:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "20 weitere Termine",
+   "description": "Gönn dir eine kreative Auszeit vom Alltag und entdecke die vielfältigen Möglichkeiten in unserem LemkenHafen KreativWerk.",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Ausdrucksmalen in der Villa FarbenFroh ",
    "date": "2026-12-19",
    "dates_found": 1,
@@ -1057,6 +727,20 @@
    "description": "Ausdrucksmalen hilft dabei sich neu zu erleben, es bringt bestärkende Erfahrungen!",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-12-13"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Strandsauna Wallnau",
+   "date": "2026-12-19",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": null,
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
+   "recurring": "1 weiterer Termin",
+   "description": "Doppelt entspannt: Sauna genießen - Massage geschenkt!",
+   "lnglat": "",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "fehmarn.de",
@@ -2128,20 +1812,6 @@
    "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
    "lnglat": null,
    "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Bosche erzählt - Eine Weihnachtsgeschichte",
-   "date": "2026-12-25",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Burg a.F.",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/bosche-erzaehlt-eine-weihnachtsgeschichte-2",
-   "recurring": null,
-   "description": "Burg a.F.: Am Freitag den 25.12. um 17:00 Uhr kommt Gerhard P. Bosche wieder nach Burg a.F.. Dieses Mal in das „Haus im Stadtpark“ in die Schleswig-Holstein-Stube. Er hat seine Bearbeitung von Charles Dickens „Eine Weihnachtsgeschichte“ im Gepäck.  VVK: 7-14J. 10,00€ / Erw. 15,00€, Sonnenseiten Inse",
-   "lnglat": "",
-   "first_seen": "2026-12-01"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
