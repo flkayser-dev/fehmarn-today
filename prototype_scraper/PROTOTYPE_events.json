@@ -1,11 +1,43 @@
 {
- "generated": "2026-12-19T02:19:52",
+ "generated": "2026-12-19T09:36:42",
  "dupes_removed": 0,
  "errors": {},
- "new": 3,
+ "new": 1,
  "stats": {
-  "grossenbrode.de": {
-   "events": 9,
+  "luebecker-bucht-ostsee.de": {
+   "events": 23,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 103,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 44,
+   "date": 93,
+   "time": 95,
+   "town": 98,
+   "venue": 77,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 184,
+   "date": 100,
+   "time": 78,
+   "town": 100,
+   "venue": 95,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 6,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -20,44 +52,12 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 102,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 6,
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 44,
-   "date": 93,
-   "time": 95,
-   "town": 98,
-   "venue": 77,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 23,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 184,
-   "date": 100,
-   "time": 78,
-   "town": 100,
-   "venue": 95,
    "url": 100
   }
  },
@@ -1812,6 +1812,20 @@
    "description": "Wintermarkt mit Ständen, Punsch und Live-Musik direkt an der Ostsee, unter anderem mit Joe Green, STILLaLIVE und HitSkip. Meist 12 bis 22 Uhr, an Feiertagen kürzer.",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Bosche erzählt - Eine Weihnachtsgeschichte",
+   "date": "2026-12-25",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Burg a.F.",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/bosche-erzaehlt-eine-weihnachtsgeschichte-2",
+   "recurring": null,
+   "description": "Burg a.F.: Am Freitag den 25.12. um 17:00 Uhr kommt Gerhard P. Bosche wieder nach Burg a.F.. Dieses Mal in das „Haus im Stadtpark“ in die Schleswig-Holstein-Stube. Er hat seine Bearbeitung von Charles Dickens „Eine Weihnachtsgeschichte“ im Gepäck.  VVK: 7-14J. 10,00€ / Erw. 15,00€, Sonnenseiten Inse",
+   "lnglat": "",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
