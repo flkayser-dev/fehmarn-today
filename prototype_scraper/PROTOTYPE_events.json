@@ -1,27 +1,19 @@
 {
- "generated": "2026-12-20T02:01:06",
+ "generated": "2026-12-20T06:09:52",
  "dupes_removed": 0,
  "errors": {},
- "new": 3,
+ "new": 4,
  "stats": {
-  "Wochensuche": {
-   "events": 172,
+  "Hochberg Flohmarkt": {
+   "events": 56,
    "date": 100,
-   "time": 78,
-   "town": 100,
-   "venue": 95,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 20,
-   "date": 100,
-   "time": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 9,
+  "luebecker-bucht-ostsee.de": {
+   "events": 20,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -36,6 +28,22 @@
    "venue": 100,
    "url": 100
   },
+  "Wochensuche": {
+   "events": 172,
+   "date": 100,
+   "time": 78,
+   "town": 100,
+   "venue": 95,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 101,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
   "der reporter": {
    "events": 44,
    "date": 93,
@@ -44,20 +52,12 @@
    "venue": 77,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 97,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
    "url": 100
   }
  },
@@ -1689,6 +1689,34 @@
    "first_seen": "2026-12-07"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
+   "date": "2026-12-26",
+   "dates_found": 1,
+   "time": "13:00–14:15",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
+   "recurring": "52 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-26",
+   "dates_found": 1,
+   "time": "15:00–16:30",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
+   "recurring": "52 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-20"
+  },
+  {
    "source": "heiligenhafen-touristik.de",
    "title": "Weihnachtstreff \"Lichterglanz\"",
    "date": "2026-12-26",
@@ -1912,6 +1940,20 @@
    "first_seen": "2026-12-18"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Jahresend-Führung durch die Ernst Ludwig Kirchner-Dokumentation  | kostenfrei",
+   "date": "2026-12-27",
+   "dates_found": 1,
+   "time": "11:15–12:15",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/jahresend-fuehrung-durch-die-ernst-ludwig-kirchner-dokumentation-kostenfrei",
+   "recurring": null,
+   "description": "führung kostenlos",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-12-20"
+  },
+  {
    "source": "heiligenhafen-touristik.de",
    "title": "Fackelwanderung",
    "date": "2026-12-27",
@@ -2074,6 +2116,20 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Kreativ Studio - Winter-Schneeflocke basteln",
+   "date": "2026-12-28",
+   "dates_found": 1,
+   "time": "10:00–12:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/kreativ-studio-winter-schneeflocke-basteln",
+   "recurring": null,
+   "description": "",
+   "lnglat": "11.2092,54.41187",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "fehmarn.de",
