@@ -1,53 +1,21 @@
 {
- "generated": "2026-12-19T09:36:42",
+ "generated": "2026-12-20T02:01:06",
  "dupes_removed": 0,
  "errors": {},
- "new": 1,
+ "new": 3,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 23,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 103,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 44,
-   "date": 93,
-   "time": 95,
-   "town": 98,
-   "venue": 77,
-   "url": 100
-  },
   "Wochensuche": {
-   "events": 184,
+   "events": 172,
    "date": 100,
    "time": 78,
    "town": 100,
    "venue": 95,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 6,
+  "luebecker-bucht-ostsee.de": {
+   "events": 20,
    "date": 100,
    "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -58,6 +26,38 @@
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 5,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 44,
+   "date": 93,
+   "time": 95,
+   "town": 98,
+   "venue": 77,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 97,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
    "url": 100
   }
  },
@@ -371,196 +371,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "markt kinder strand eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Eiszeit: Eiskunstlauf-Show",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "16:00–17:00",
-   "town": "Grömitz",
-   "venue": "Eisbahn Wiese Uferstraße",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/groemitzer-eiszeit-eiskunstlauf-show-timmendorfer-eissportverein-9513082",
-   "recurring": false,
-   "description": "show chor eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Eiszeit: Metro-Lounge Live",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "19:00–23:00",
-   "town": "Grömitz",
-   "venue": "Eisbahn Wiese Uferstraße",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/groemitzer-eiszeit-metro-lounge-live-9487717",
-   "recurring": false,
-   "description": "eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dünebühne: Zauberabend mit Tjark Schlößer",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6a",
-   "url": "https://oazis.app/en/event/dunebuhne-zauberabend-mit-tjark-schlosser",
-   "recurring": false,
-   "description": "kinder comedy",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Klosterführung im Kloster Cismar",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-23"
-   ],
-   "time": "15:00–16:00",
-   "town": "Cismar",
-   "venue": "Kloster Cismar, Bäderstraße 42",
-   "url": "https://oazis.app/en/event/klosterfuhrung-gromitz-2026-12-19",
-   "recurring": false,
-   "description": "führung",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "4. Adventsopen",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "10:00–20:00",
-   "town": "Cismar",
-   "venue": "Bäderstraße 28",
-   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=73c03448b&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
-   "recurring": false,
-   "description": "kinder natur eintritt kostenlos",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "EISWELT Après-Skate-Party",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-26",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "time": "17:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
-   "recurring": false,
-   "description": "party dj eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Max And Friends are coming to Town",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-19"
-   ],
-   "time": "19:30",
-   "town": "Timmendorfer Strand",
-   "venue": "Maritim Seehotel",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/max-and-friends-are-coming-to-town-3/",
-   "recurring": false,
-   "description": "show",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Kulturprogramm im Winterdorf Eutin",
-   "date": "2026-12-19",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Marktplatz Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kulturprogramm-im-winterdorf-eutin/",
-   "recurring": false,
-   "description": "kinder musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Der Weihnachtsmann kommt auf den Wintertreff",
    "date": "2026-12-19",
@@ -631,202 +441,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Freies Basteln in der Murmelkiste auf Fehmarn",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "11:00–16:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/freies-basteln-in-der-murmelkiste-auf-fehmarn-1",
-   "recurring": null,
-   "description": "kinder perlen",
-   "lnglat": "",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "9 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "13:00–14:15",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
-   "recurring": "53 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Carrerabahnrennen (inoffiz. Holstein-Meisterschaft)",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "13:00–17:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/carrerabahnrennen-inoffiz-holstein-meisterschaft",
-   "recurring": "1 weiterer Termin",
-   "description": "",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
-   "recurring": "1 weiterer Termin",
-   "description": "",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "14:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "20 weitere Termine",
-   "description": "",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "15:00–16:30",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
-   "recurring": "53 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Strandsauna Wallnau",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
-   "recurring": "1 weiterer Termin",
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: Hitfluencer – Wiesn Playboys",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-hitfluencer-wiesn-playboys",
-   "recurring": null,
-   "description": "markt party",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Weihnachtstreff \"Lichterglanz\"",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "12:00–22:00",
-   "town": "Heiligenhafen",
-   "venue": "Markt, Marktplatz Heiligenhafen",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=100642&secraternr=1372917",
-   "recurring": null,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Messerscharfe Tannenspitzen - Lesung im Haffhuus",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Haffkrug",
-   "venue": "Haffhuus",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/216390/stammdaten/messerscharfe-tannenspitzen-lesung-im-haffhuus",
-   "recurring": null,
-   "description": "lesung",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Weihnachtlicher Wintertreff in Neustadt in Holstein",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": null,
-   "description": "markt eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Kutschfahrten durch Neustadts Innenstadt",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "12:30",
-   "town": "Neustadt in Holstein",
-   "venue": "eska Kaufhaus",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219675/stammdaten/kutschfahrten-durch-neustadts-innenstadt",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-20",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
    "source": "Wochensuche",
    "title": "Wintermarkt am Weissenhäuser Strand",
    "date": "2026-12-20",
@@ -893,23 +507,6 @@
    "town": "Fehmarn OT Landkirchen",
    "venue": "St.-Petri-Kirche Landkirchen",
    "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Carrerabahnrennen (inoffiz. Holstein-Meisterschaft)",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "13:00–17:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Café liebevoll & KULTurlabor",
-   "url": "https://www.fehmarn.de/event/carrerabahnrennen-inoffiz-holstein-meisterschaft",
    "recurring": false,
    "description": "",
    "lnglat": null,
@@ -1029,6 +626,34 @@
    "description": "musik",
    "lnglat": null,
    "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-20",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "8 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Carrerabahnrennen (inoffiz. Holstein-Meisterschaft)",
+   "date": "2026-12-20",
+   "dates_found": 1,
+   "time": "13:00–17:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/carrerabahnrennen-inoffiz-holstein-meisterschaft",
+   "recurring": null,
+   "description": "",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "fehmarn.de",
@@ -1178,6 +803,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-21",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "19 weitere Termine",
+   "description": "",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Achtsamkeitsmeditation",
    "date": "2026-12-21",
    "dates_found": 1,
@@ -1306,6 +945,20 @@
    "description": "führung infocenter",
    "lnglat": "11.1944988,54.4362296",
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
+   "date": "2026-12-22",
+   "dates_found": 1,
+   "time": "14:00–16:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
+   "recurring": null,
+   "description": "",
+   "lnglat": "11.19187653,54.441412836",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "fehmarn.de",
@@ -1483,6 +1136,20 @@
    "description": "markt",
    "lnglat": null,
    "first_seen": "2026-11-30"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Strandsauna Wallnau",
+   "date": "2026-12-23",
+   "dates_found": 1,
+   "time": "15:00–21:00",
+   "town": null,
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
+   "recurring": null,
+   "description": "",
+   "lnglat": "",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "fehmarn.de",
@@ -2245,20 +1912,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Jahresend-Führung durch die Ernst Ludwig Kirchner-Dokumentation  | kostenfrei",
-   "date": "2026-12-27",
-   "dates_found": 1,
-   "time": "11:15–12:15",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jahresend-fuehrung-durch-die-ernst-ludwig-kirchner-dokumentation-kostenfrei",
-   "recurring": null,
-   "description": "führung kostenlos",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "heiligenhafen-touristik.de",
    "title": "Fackelwanderung",
    "date": "2026-12-27",
@@ -2421,20 +2074,6 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Winter-Schneeflocke basteln",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-winter-schneeflocke-basteln",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "fehmarn.de",
@@ -5923,12 +5562,12 @@
    "date": "2027-05-16",
    "dates_found": 1,
    "time": "11:00–15:00",
-   "town": "Fehmarn",
+   "town": null,
    "venue": null,
    "url": "https://www.fehmarn.de/event/aktionstag-mit-den-seenotrettern",
    "recurring": "2 weitere Termine",
    "description": "",
-   "lnglat": "11.1923499,54.4196538",
+   "lnglat": "",
    "first_seen": "2026-11-24"
   },
   {
