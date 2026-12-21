@@ -1,9 +1,49 @@
 {
- "generated": "2026-12-20T09:42:27",
+ "generated": "2026-12-21T02:20:11",
  "dupes_removed": 0,
  "errors": {},
  "new": 0,
  "stats": {
+  "grossenbrode.de": {
+   "events": 9,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 33,
+   "date": 91,
+   "time": 97,
+   "town": 97,
+   "venue": 76,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 164,
+   "date": 100,
+   "time": 79,
+   "town": 100,
+   "venue": 95,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 95,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "heiligenhafen-touristik.de": {
    "events": 5,
    "date": 100,
@@ -19,63 +59,9 @@
    "town": 100,
    "venue": 100,
    "url": 100
-  },
-  "der reporter": {
-   "events": 44,
-   "date": 93,
-   "time": 95,
-   "town": 98,
-   "venue": 77,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 101,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 174,
-   "date": 100,
-   "time": 79,
-   "town": 100,
-   "venue": 95,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 9,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
   }
  },
  "events": [
-  {
-   "source": "der reporter",
-   "title": "Eröffnung der Weihnachtsmärkte",
-   "date": "2026-11-23",
-   "dates_found": 7,
-   "time": "15:00",
-   "town": "Heiligenhafen",
-   "venue": "Eisstockbahn",
-   "url": "https://www.der-reporter.de/fehmarn/artikel/eroeffnung-der-weihnachtsmaerkte-1",
-   "recurring": null,
-   "description": "markt kinder musik",
-   "lnglat": null,
-   "first_seen": "2026-11-20"
-  },
   {
    "source": "der reporter",
    "title": "Adventszauber im winterschönen Neustadt in Holstein",
@@ -89,34 +75,6 @@
    "description": "markt",
    "lnglat": null,
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
-   "title": "Lebendiger Adventskalender",
-   "date": "2026-11-28",
-   "dates_found": 3,
-   "time": "18:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/lebendiger-adventskalender-39",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "Anzeige: Abendführung durch die Ausstellung „Eutin zieht blank“",
-   "date": "2026-12-01",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Eutin",
-   "venue": "Dachgeschoss",
-   "url": "https://www.der-reporter.de/eutin/artikel/anzeige-abendfuehrung-durch-die-ausstellung-eutin-zieht-blank",
-   "recurring": null,
-   "description": "führung",
-   "lnglat": null,
-   "first_seen": "2026-11-19"
   },
   {
    "source": "der reporter",
@@ -218,20 +176,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Anzeige: Nachmittagsführung „Damals war alles ... anders.“",
-   "date": "2026-12-10",
-   "dates_found": 2,
-   "time": "15:00",
-   "town": "Eutin",
-   "venue": "Erdgeschoss",
-   "url": "https://www.der-reporter.de/eutin/artikel/anzeige-nachmittagsfuehrung-damals-war-alles-anders",
-   "recurring": null,
-   "description": "führung",
-   "lnglat": null,
-   "first_seen": "2026-11-19"
-  },
-  {
-   "source": "der reporter",
    "title": "Adventssingen",
    "date": "2026-12-11",
    "dates_found": 4,
@@ -316,20 +260,6 @@
   },
   {
    "source": "der reporter",
-   "title": "„Silent Reading“ in der Stadtbücherei",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "18:00–19:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Stadtbücherei",
-   "url": "https://www.der-reporter.de/neustadt/artikel/silent-reading-in-der-stadtbuecherei-15",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "der reporter",
    "title": "Heilig Abend in Gemeinschaft",
    "date": "2026-12-18",
    "dates_found": 2,
@@ -358,263 +288,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Trauercafé",
-   "date": "2026-12-18",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Lensahn",
-   "venue": "Trauercafé",
-   "url": "https://www.der-reporter.de/neustadt/artikel/trauercafe-54",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Der Weihnachtsmann kommt auf den Wintertreff",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz",
-   "url": "https://www.der-reporter.de/neustadt/artikel/der-weihnachtsmann-kommt-auf-den-wintertreff",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "der reporter",
-   "title": "DRK-Kleiderstube",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Cismar",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/drk-kleiderstube-4",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "der reporter",
-   "title": "Eiskunstlauf-Show und Metro-Lounge live bei der Grömitzer Eiszeit",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Grömitz",
-   "venue": "Eis",
-   "url": "https://www.der-reporter.de/neustadt/artikel/eiskunstlauf-show-und-metro-lounge-live-bei-der-groemitzer-eiszeit",
-   "recurring": null,
-   "description": "musik",
-   "lnglat": null,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "der reporter",
-   "title": "Zauberabend mit Tjark Schlößer in den Dünenwelten",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": null,
-   "town": "Grömitz ",
-   "venue": "Dünenwelten",
-   "url": "https://www.der-reporter.de/neustadt/artikel/zauberabend-mit-tjark-schloesser-in-den-duenenwelten",
-   "recurring": null,
-   "description": "comedy",
-   "lnglat": null,
-   "first_seen": "2026-12-15"
-  },
-  {
-   "source": "der reporter",
-   "title": "Mit der Kutsche durch die Weihnachtsstadt",
-   "date": "2026-12-19",
-   "dates_found": 1,
-   "time": "14:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Einkauf",
-   "url": "https://www.der-reporter.de/neustadt/artikel/mit-der-kutsche-durch-die-weihnachtsstadt",
-   "recurring": null,
-   "description": "kinder",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "markt kinder strand eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Familiensonntag mit Theater von Pettersson und Findus",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-20"
-   ],
-   "time": "10:00–18:00",
-   "town": "Grömitz",
-   "venue": "Dünenwelten, Kurpromenade 6",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/familiensonntag-in-der-tobeduene-mit-theater-von-pettersson-und-findus-9514188",
-   "recurring": false,
-   "description": "familie kinder theater",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Friedenslicht-Gottesdienst auf dem Marktplatz",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-20"
-   ],
-   "time": "14:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Marktplatz Burg auf Fehmarn",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Gottesdienst mit Krippenspiel",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-20"
-   ],
-   "time": "15:30",
-   "town": "Fehmarn OT Landkirchen",
-   "venue": "St.-Petri-Kirche Landkirchen",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Tanz-Tee",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-20",
-    "2027-01-17",
-    "2027-02-21"
-   ],
-   "time": "16:00–18:00",
-   "town": "Kellenhusen",
-   "venue": "Ev. Gemeindehaus, Kirchweg 20",
-   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
-   "recurring": false,
-   "description": "eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "4. Adventsopen",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "10:00–20:00",
-   "town": "Cismar",
-   "venue": "Bäderstraße 28",
-   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=73c03448b&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
-   "recurring": false,
-   "description": "kinder natur eintritt kostenlos",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "kinder dj musik disco",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Hansa Ballett Debüt",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-20"
-   ],
-   "time": "19:00",
-   "town": "Timmendorfer Strand",
-   "venue": "Maritim Seehotel",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/hansa-ballett-debuet-3/",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-20",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "der reporter",
    "title": "Friedenslicht",
    "date": "2026-12-20",
    "dates_found": 1,
@@ -626,76 +299,6 @@
    "description": "musik",
    "lnglat": null,
    "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-20",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "8 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Carrerabahnrennen (inoffiz. Holstein-Meisterschaft)",
-   "date": "2026-12-20",
-   "dates_found": 1,
-   "time": "13:00–17:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/carrerabahnrennen-inoffiz-holstein-meisterschaft",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Open-Air-Gottesdienst zum 4. Advent",
-   "date": "2026-12-20",
-   "dates_found": 1,
-   "time": "14:00–15:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/open-air-gottesdienst-zum-4-advent-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "FEHMARN SINGT",
-   "date": "2026-12-20",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fehmarn-singt",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.19694,54.43929",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-21",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -814,6 +417,20 @@
    "description": "",
    "lnglat": "11.0890163,54.4464411",
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-21",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "7 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -2132,34 +1749,6 @@
    "first_seen": "2026-12-20"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Soundbath & Cacao",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/soundbath-cacao",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.1697547,54.4566602",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: Georgie Carbutler Trio",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "19:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-georgie-carbutler-trio",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "grossenbrode.de",
    "title": "Shanty-Chor Großenbrode",
    "date": "2026-12-28",
@@ -2338,20 +1927,6 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-6",
-   "recurring": null,
-   "description": "basteln",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-12-17"
   },
   {
    "source": "fehmarn.de",
