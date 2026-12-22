@@ -1,23 +1,15 @@
 {
- "generated": "2026-12-22T04:00:03",
+ "generated": "2026-12-22T10:41:31",
  "dupes_removed": 0,
  "errors": {},
- "new": 2,
+ "new": 5,
  "stats": {
-  "Wochensuche": {
-   "events": 159,
+  "luebecker-bucht-ostsee.de": {
+   "events": 20,
    "date": 100,
-   "time": 80,
+   "time": 100,
    "town": 100,
-   "venue": 96,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 97,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
+   "venue": 100,
    "url": 100
   },
   "grossenbrode.de": {
@@ -28,6 +20,22 @@
    "venue": 100,
    "url": 100
   },
+  "der reporter": {
+   "events": 34,
+   "date": 94,
+   "time": 97,
+   "town": 97,
+   "venue": 74,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 159,
+   "date": 100,
+   "time": 80,
+   "town": 100,
+   "venue": 96,
+   "url": 100
+  },
   "heiligenhafen-touristik.de": {
    "events": 5,
    "date": 100,
@@ -36,28 +44,20 @@
    "venue": 100,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 20,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 31,
-   "date": 90,
-   "time": 97,
-   "town": 97,
-   "venue": 74,
-   "url": 100
-  },
   "Hochberg Flohmarkt": {
    "events": 56,
    "date": 100,
    "time": 0,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 98,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
    "url": 100
   }
  },
@@ -938,6 +938,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "der reporter",
+   "title": "Grömitzer Wintermarkt auf dem Seebrückenvorplatz",
+   "date": "2026-12-25",
+   "dates_found": 9,
+   "time": "12:00–22:00",
+   "town": "Grömitz",
+   "venue": "Seebrückenvorplatz",
+   "url": "https://www.der-reporter.de/neustadt/artikel/groemitzer-wintermarkt-verzaubert-mit-besinnlicher-atmosphaere-3",
+   "recurring": null,
+   "description": "markt musik",
+   "lnglat": null,
+   "first_seen": "2026-12-22"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Bosche erzählt - Eine Weihnachtsgeschichte",
    "date": "2026-12-25",
@@ -1384,6 +1398,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Fackelwanderung durch Heiligenhafen",
+   "date": "2026-12-27",
+   "dates_found": 1,
+   "time": "17:30",
+   "town": "Heiligenhafen",
+   "venue": "Tourismus-Service",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/fackelwanderung-durch-heiligenhafen",
+   "recurring": null,
+   "description": "musik wanderung vogel",
+   "lnglat": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "source": "der reporter",
    "title": "Candlelight Konzerte",
    "date": "2026-12-27",
    "dates_found": 1,
@@ -1587,6 +1615,20 @@
    "description": "",
    "lnglat": "11.2092,54.41187",
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2026-12-28",
+   "dates_found": 1,
+   "time": "17:00–17:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
+   "recurring": null,
+   "description": "meditation",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "fehmarn.de",
@@ -2352,6 +2394,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Open-Air Silvesterparty im Ostsee-Ferienpark",
+   "date": "2026-12-31",
+   "dates_found": 1,
+   "time": "17:00",
+   "town": "Heiligenhafen",
+   "venue": "Ostsee-Ferienpark",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/open-air-silvesterparty-im-ostsee-ferienpark",
+   "recurring": null,
+   "description": "party",
+   "lnglat": null,
+   "first_seen": "2026-12-22"
   },
   {
    "source": "der reporter",
@@ -3357,6 +3413,20 @@
    "description": "eintritt frei",
    "lnglat": null,
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "der reporter",
+   "title": "Vortrag „Entdeckungsreisen - Literatur und Philosophie“",
+   "date": "2027-01-13",
+   "dates_found": 1,
+   "time": "19:00",
+   "town": "Eutin",
+   "venue": null,
+   "url": "https://www.der-reporter.de/eutin/artikel/vortrag-entdeckungsreisen-literatur-und-philosophie",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-22"
   },
   {
    "source": "der reporter",
@@ -6171,20 +6241,6 @@
    "description": "natur keramik",
    "lnglat": null,
    "first_seen": "2026-12-07"
-  },
-  {
-   "source": "der reporter",
-   "title": "Alzheimer Gesellschaft lädt zum Gedankenaustausch",
-   "date": null,
-   "dates_found": 0,
-   "time": "18:00",
-   "town": "Lensahn",
-   "venue": "Monat",
-   "url": "https://www.der-reporter.de/neustadt/artikel/alzheimer-gesellschaft-laedt-zum-gedankenaustausch",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-21"
   }
  ]
 }
