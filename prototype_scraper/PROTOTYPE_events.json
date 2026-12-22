@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-21T11:06:36",
+ "generated": "2026-12-22T04:00:03",
  "dupes_removed": 0,
  "errors": {},
- "new": 3,
+ "new": 2,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 20,
+  "Wochensuche": {
+   "events": 159,
    "date": 100,
-   "time": 100,
+   "time": 80,
    "town": 100,
-   "venue": 100,
+   "venue": 96,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "fehmarn.de": {
+   "events": 97,
    "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
    "url": 100
   },
   "grossenbrode.de": {
@@ -36,28 +36,28 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 164,
+  "luebecker-bucht-ostsee.de": {
+   "events": 20,
    "date": 100,
-   "time": 79,
+   "time": 100,
    "town": 100,
-   "venue": 95,
+   "venue": 100,
    "url": 100
   },
   "der reporter": {
-   "events": 32,
-   "date": 91,
+   "events": 31,
+   "date": 90,
    "time": 97,
    "town": 97,
-   "venue": 75,
+   "venue": 74,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 98,
+  "Hochberg Flohmarkt": {
+   "events": 56,
    "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
@@ -162,20 +162,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Adventssingen",
-   "date": "2026-12-11",
-   "dates_found": 4,
-   "time": "18:00",
-   "town": "Grube",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/adventssingen-14",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "der reporter",
    "title": "Zwei Adventskonzerte in Gleschendorf",
    "date": "2026-12-12",
    "dates_found": 2,
@@ -232,20 +218,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Anzeige: Weihnachtstombola und Basar der Pfadfinder beim Tannenbaumverkauf",
-   "date": "2026-12-13",
-   "dates_found": 2,
-   "time": "10:00–16:00",
-   "town": "Lensahn",
-   "venue": "Pfadfindergelände Lensahn",
-   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-weihnachtstombola-und-basar-der-pfadfinder-beim-tannenbaumverkauf",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "der reporter",
    "title": "Heilig Abend in Gemeinschaft",
    "date": "2026-12-18",
    "dates_found": 2,
@@ -287,96 +259,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "source": "Wochensuche",
-   "title": "Lagerfeuer mit Stockbrot",
-   "date": "2026-12-21",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-21"
-   ],
-   "time": "18:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536989",
-   "recurring": false,
-   "description": "familie kinder",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-21",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "kinder dj musik disco",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-21",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "kinder kostenlos",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-21",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Kellenhusen begrüßt die längste Nacht",
    "date": "2026-12-21",
@@ -389,62 +271,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-18"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-21",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "19 weitere Termine",
-   "description": "",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-21",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "7 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Achtsamkeitsmeditation",
-   "date": "2026-12-21",
-   "dates_found": 1,
-   "time": "17:00–17:45",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
-   "recurring": "1 weiterer Termin",
-   "description": "meditation",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -551,6 +377,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-22",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "18 weitere Termine",
+   "description": "",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
    "date": "2026-12-22",
    "dates_found": 1,
@@ -576,6 +416,20 @@
    "description": "",
    "lnglat": "",
    "first_seen": "2026-12-15"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-22",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "6 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
@@ -3655,6 +3509,20 @@
    "description": "musik",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Vortrag zur Flächenkonkurrenz im Kreis Plön",
+   "date": "2027-01-18",
+   "dates_found": 1,
+   "time": "19:00",
+   "town": "Plön",
+   "venue": null,
+   "url": "https://www.der-reporter.de/ploenpreetz/artikel/vortrag-zur-flaechenkonkurrenz-im-kreis-ploen",
+   "recurring": null,
+   "description": "natur",
+   "lnglat": null,
+   "first_seen": "2026-12-22"
   },
   {
    "source": "der reporter",
