@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T10:41:31",
- "dupes_removed": 0,
+ "generated": "2026-12-23T03:24:48",
+ "dupes_removed": 1,
  "errors": {},
- "new": 5,
+ "new": 6,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 20,
+  "heiligenhafen-touristik.de": {
+   "events": 5,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -20,28 +20,28 @@
    "venue": 100,
    "url": 100
   },
-  "der reporter": {
-   "events": 34,
-   "date": 94,
-   "time": 97,
-   "town": 97,
-   "venue": 74,
-   "url": 100
-  },
   "Wochensuche": {
-   "events": 159,
+   "events": 154,
    "date": 100,
-   "time": 80,
+   "time": 81,
    "town": 100,
    "venue": 96,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 5,
+  "fehmarn.de": {
+   "events": 94,
    "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
+   "time": 99,
+   "town": 96,
+   "venue": 0,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 40,
+   "date": 95,
+   "time": 95,
+   "town": 95,
+   "venue": 78,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -52,12 +52,12 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 98,
+  "luebecker-bucht-ostsee.de": {
+   "events": 19,
    "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
@@ -274,193 +274,6 @@
   },
   {
    "source": "Wochensuche",
-   "title": "Astrid Lindgrens Weihnachtswelt: Lesung",
-   "date": "2026-12-22",
-   "dates_found": [
-    "2026-12-22"
-   ],
-   "time": "15:00–16:00",
-   "town": "Dahme",
-   "venue": "Haus des Gastes, An der Strandpromenade 15",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/astrid-lindgrens-weihnachtswelt-lesung-9511248",
-   "recurring": false,
-   "description": "kinder eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-22",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "kinder dj musik disco",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-22",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "kinder kostenlos",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-22",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Führung durch das Infocenter zum Fehmarnbelt-Tunnel",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": "11:00–11:30",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/fuehrung-durch-das-infocenter-zum-fehmarnbelt-tunnel-5",
-   "recurring": null,
-   "description": "führung infocenter",
-   "lnglat": "11.1944988,54.4362296",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "18 weitere Termine",
-   "description": "",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Digitale Krimi-Tour auf Fehmarn – Werden Sie zum Detektiv!",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": "14:00–16:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/digitale-krimi-tour-auf-fehmarn-werden-sie-zum-detektiv",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Damensauna",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/damensauna",
-   "recurring": null,
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "6 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Der Strand leuchtet - eine Schwarzlichtexkursion am Strand (Scharbeutz)",
-   "date": "2026-12-22",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Scharbeutz",
-   "venue": "Am Strandzugang beim DAS LEO",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/228932/stammdaten/der-strand-leuchtet-eine-schwarzlichtexkursion-am-strand-scharbeutz",
-   "recurring": null,
-   "description": "strand",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Wochensuche",
    "title": "LED-/Fackelwanderung",
    "date": "2026-12-23",
    "dates_found": [
@@ -568,6 +381,20 @@
   },
   {
    "source": "der reporter",
+   "title": "„Glühstrand“: Winterzauber direkt an der Ostsee",
+   "date": "2026-12-23",
+   "dates_found": 2,
+   "time": "14:00–21:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Meer",
+   "url": "https://www.der-reporter.de/neustadt/artikel/gluehstrand-winterzauber-direkt-an-der-ostsee",
+   "recurring": null,
+   "description": "familie strand",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "der reporter",
    "title": "Vom 1. bis 23. Dezember: Lebendiger Adventskalender",
    "date": "2026-12-23",
    "dates_found": 23,
@@ -607,6 +434,20 @@
    "description": "",
    "lnglat": "",
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-23",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "5 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -821,6 +662,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachtsgottesdienste",
+   "date": "2026-12-24",
+   "dates_found": 4,
+   "time": "14:00",
+   "town": null,
+   "venue": "St",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/weihnachtsgottesdienste-4",
+   "recurring": null,
+   "description": "kinder",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
   },
   {
    "source": "fehmarn.de",
@@ -1398,6 +1253,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Julia Zart & The Wagon Wheel",
+   "date": "2026-12-27",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Heiligenhafen",
+   "venue": "Kirchhofstraße",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/julia-zart-the-wagon-wheel",
+   "recurring": null,
+   "description": "konzert",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "der reporter",
    "title": "Fackelwanderung durch Heiligenhafen",
    "date": "2026-12-27",
    "dates_found": 1,
@@ -1615,6 +1484,20 @@
    "description": "",
    "lnglat": "11.2092,54.41187",
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-28",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "17 weitere Termine",
+   "description": "",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "fehmarn.de",
@@ -1839,6 +1722,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "der reporter",
+   "title": "Konzert zum Jahresausklang",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "18:00",
+   "town": "Petersdorf",
+   "venue": "Westfehmarn",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/konzert-zum-jahresausklang-3",
+   "recurring": null,
+   "description": "konzert chor",
+   "lnglat": null,
+   "first_seen": "2026-12-07"
+  },
+  {
    "source": "fehmarn.de",
    "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
    "date": "2026-12-29",
@@ -1879,20 +1776,6 @@
    "description": "meditation",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert zum Jahresausklang ",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "18:00–19:30",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/j",
-   "recurring": null,
-   "description": "musik",
-   "lnglat": "11.0681906,54.4800876",
-   "first_seen": "2026-12-07"
   },
   {
    "source": "fehmarn.de",
@@ -2082,6 +1965,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Dahme lädt zum Feiern ein",
+   "date": "2026-12-30",
+   "dates_found": 4,
+   "time": "14:00",
+   "town": "Dahme",
+   "venue": "Dahme",
+   "url": "https://www.der-reporter.de/neustadt/artikel/dahme-laedt-zum-feiern-ein",
+   "recurring": null,
+   "description": "markt",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
   },
   {
    "source": "der reporter",
@@ -5890,6 +5787,20 @@
    "lnglat": null,
    "region": "Nachbar (HL)",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "der reporter",
+   "title": "Sarah Connor kommt zum 25-jährigen Bühnenjubiläum wieder an die Ostsee",
+   "date": "2027-09-10",
+   "dates_found": 1,
+   "time": null,
+   "town": "Timmendorfer Strand",
+   "venue": "Beispiel",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/sarah-connor-kommt-zum-25-jaehrigen-buehnenjubilaeum-wieder-an-die-ostsee",
+   "recurring": null,
+   "description": "konzert strand",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
   },
   {
    "source": "Hochberg Flohmarkt",
