@@ -1,25 +1,9 @@
 {
- "generated": "2026-12-23T03:24:48",
+ "generated": "2026-12-23T10:45:14",
  "dupes_removed": 1,
  "errors": {},
- "new": 6,
+ "new": 4,
  "stats": {
-  "heiligenhafen-touristik.de": {
-   "events": 5,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 9,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "Wochensuche": {
    "events": 154,
    "date": 100,
@@ -28,20 +12,28 @@
    "venue": 96,
    "url": 100
   },
+  "der reporter": {
+   "events": 43,
+   "date": 95,
+   "time": 95,
+   "town": 95,
+   "venue": 81,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 5,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "fehmarn.de": {
    "events": 94,
    "date": 100,
    "time": 99,
    "town": 96,
    "venue": 0,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 40,
-   "date": 95,
-   "time": 95,
-   "town": 95,
-   "venue": 78,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -54,6 +46,14 @@
   },
   "luebecker-bucht-ostsee.de": {
    "events": 19,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 9,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -117,20 +117,6 @@
    "description": "musik",
    "lnglat": null,
    "first_seen": "2026-12-03"
-  },
-  {
-   "source": "der reporter",
-   "title": "Grömitzer Tourismusabend",
-   "date": "2026-12-08",
-   "dates_found": 2,
-   "time": "17:00",
-   "town": "Grömitz",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/groemitzer-tourismusabend-2",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-17"
   },
   {
    "source": "der reporter",
@@ -1002,6 +988,34 @@
   },
   {
    "source": "der reporter",
+   "title": "Skat- und Knobeln beim Harmsdorfer SV",
+   "date": "2026-12-26",
+   "dates_found": 1,
+   "time": "18:00",
+   "town": "Harmsdorf",
+   "venue": "Skat-",
+   "url": "https://www.der-reporter.de/neustadt/artikel/skat-und-knobeln-beim-harmsdorfer-sv",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "der reporter",
+   "title": "Weihnachtskonzert in der Klosterkirche",
+   "date": "2026-12-26",
+   "dates_found": 1,
+   "time": "17:00",
+   "town": "Cismar",
+   "venue": "Klosterkirche Cismar",
+   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtskonzert-in-der-klosterkirche-1",
+   "recurring": null,
+   "description": "konzert",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "der reporter",
    "title": "Jahresrückblick beim Pilgern im Schlossgarten",
    "date": "2026-12-26",
    "dates_found": 1,
@@ -1720,6 +1734,34 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Bildertausch im Haus des Gastes",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "10:00–18:00",
+   "town": "Dahme",
+   "venue": "Dahme",
+   "url": "https://www.der-reporter.de/neustadt/artikel/bildertausch-im-haus-des-gastes",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "der reporter",
+   "title": "Laternenscheinführung durch Neustadt",
+   "date": "2026-12-29",
+   "dates_found": 2,
+   "time": "18:00",
+   "town": "Neustadt in Holstein",
+   "venue": "Zeittor Museum. Geschichte",
+   "url": "https://www.der-reporter.de/neustadt/artikel/laternenscheinfuehrung-durch-neustadt-1",
+   "recurring": null,
+   "description": "laterne",
+   "lnglat": null,
+   "first_seen": "2026-12-23"
   },
   {
    "source": "der reporter",
