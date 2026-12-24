@@ -1,45 +1,13 @@
 {
- "generated": "2026-12-23T10:45:14",
+ "generated": "2026-12-24T03:27:36",
  "dupes_removed": 1,
  "errors": {},
- "new": 4,
+ "new": 2,
  "stats": {
-  "Wochensuche": {
-   "events": 154,
-   "date": 100,
-   "time": 81,
-   "town": 100,
-   "venue": 96,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 43,
-   "date": 95,
-   "time": 95,
-   "town": 95,
-   "venue": 81,
-   "url": 100
-  },
   "heiligenhafen-touristik.de": {
    "events": 5,
    "date": 100,
    "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 94,
-   "date": 100,
-   "time": 99,
-   "town": 96,
-   "venue": 0,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -53,9 +21,41 @@
    "url": 100
   },
   "grossenbrode.de": {
-   "events": 9,
+   "events": 8,
    "date": 100,
    "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 91,
+   "date": 100,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 148,
+   "date": 100,
+   "time": 81,
+   "town": 100,
+   "venue": 97,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 41,
+   "date": 95,
+   "time": 95,
+   "town": 95,
+   "venue": 80,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -259,113 +259,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "source": "Wochensuche",
-   "title": "LED-/Fackelwanderung",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-16",
-    "2026-12-23"
-   ],
-   "time": "18:00–19:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Abenteuerinsel Fehmarn, Südstrandpromenade",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319582",
-   "recurring": false,
-   "description": "familie kinder wanderung",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Klosterführung im Kloster Cismar",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-23"
-   ],
-   "time": "15:00–16:00",
-   "town": "Cismar",
-   "venue": "Kloster Cismar, Bäderstraße 42",
-   "url": "https://oazis.app/en/event/klosterfuhrung-gromitz-2026-12-19",
-   "recurring": false,
-   "description": "führung",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtlicher Wintertreff",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "11:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Marktplatz Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219681/stammdaten/weihnachtlicher-wintertreff-in-neustadt-in-holstein",
-   "recurring": false,
-   "description": "kinder dj musik disco",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Riesen-Adventskalender",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": "18:00–18:30",
-   "town": "Neustadt in Holstein",
-   "venue": "Kremper Tor",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/219678/stammdaten/riesen-adventskalender-2026",
-   "recurring": false,
-   "description": "kinder kostenlos",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Eutin",
-   "date": "2026-12-23",
-   "dates_found": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "time": null,
-   "town": "Eutin",
-   "venue": "Schlossterrassen Eutin",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-eutin-1/",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "„Glühstrand“: Winterzauber direkt an der Ostsee",
    "date": "2026-12-23",
@@ -378,132 +271,6 @@
    "description": "familie strand",
    "lnglat": null,
    "first_seen": "2026-12-23"
-  },
-  {
-   "source": "der reporter",
-   "title": "Vom 1. bis 23. Dezember: Lebendiger Adventskalender",
-   "date": "2026-12-23",
-   "dates_found": 23,
-   "time": "17:30",
-   "town": "Niendorf/Ostsee",
-   "venue": "Niendorf",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/vom-1-bis-23-dezember-lebendiger-adventskalender",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "der reporter",
-   "title": "Kalte Tage, warme Begegnungen: Neustädter Wintertreff bringt Leben auf den Marktplatz",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "15:00–20:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Neustädter Marktplatz",
-   "url": "https://www.der-reporter.de/neustadt/artikel/kalte-tage-warme-begegnungen-neustaedter-wintertreff-bringt-leben-auf-den-marktplatz",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Strandsauna Wallnau",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "15:00–21:00",
-   "town": null,
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/strandsauna-wallnau",
-   "recurring": null,
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "5 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Workshop Drahtschmuck",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
-   "recurring": "53 weitere Termine",
-   "description": "workshop schmuck",
-   "lnglat": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "53 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Dynamisches Yoga mit Annemarie",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "18:30–21:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/dynamisches-yoga-mit-annemarie",
-   "recurring": null,
-   "description": "yoga",
-   "lnglat": "11.0913506,54.4962621",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: Strandfunk",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-strandfunk",
-   "recurring": null,
-   "description": "markt musik strand",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "grossenbrode.de",
-   "title": "Alle-Wieder-Da Party",
-   "date": "2026-12-23",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Großenbrode",
-   "venue": "Südstrand 10, MeerHuus",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=100563&secraternr=1371030",
-   "recurring": null,
-   "description": "party",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "Wochensuche",
@@ -822,20 +589,6 @@
   },
   {
    "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-26",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Wochensuche",
    "title": "Wintermarkt am Weissenhäuser Strand",
    "date": "2026-12-26",
    "dates_found": [
@@ -1027,6 +780,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-07"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-26",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "4 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -2119,6 +1886,34 @@
    "description": "theater",
    "lnglat": "11.2092,54.41187",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Workshop Drahtschmuck",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
+   "recurring": "52 weitere Termine",
+   "description": "workshop schmuck",
+   "lnglat": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
+   "recurring": "52 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-24"
   },
   {
    "source": "fehmarn.de",
