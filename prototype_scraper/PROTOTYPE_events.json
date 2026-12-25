@@ -1,13 +1,21 @@
 {
- "generated": "2026-12-25T03:14:03",
+ "generated": "2026-12-25T10:59:55",
  "dupes_removed": 1,
  "errors": {},
- "new": 1,
+ "new": 2,
  "stats": {
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "heiligenhafen-touristik.de": {
+   "events": 5,
    "date": 100,
-   "time": 0,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 19,
+   "date": 100,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -18,6 +26,22 @@
    "time": 95,
    "town": 93,
    "venue": 81,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 91,
+   "date": 100,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
    "url": 100
   },
   "grossenbrode.de": {
@@ -34,30 +58,6 @@
    "time": 80,
    "town": 100,
    "venue": 96,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 91,
-   "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 5,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 19,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
    "url": 100
   }
  },
@@ -89,20 +89,6 @@
    "description": "kinder führung",
    "lnglat": null,
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtsmarkt bei der Lensahner Feuerwehr",
-   "date": "2026-12-05",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Lensahn",
-   "venue": "Geschenk",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtsmarkt-bei-der-feuerwehr",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
   },
   {
    "source": "der reporter",
@@ -201,20 +187,6 @@
    "description": "markt märchen",
    "lnglat": null,
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Heilig Abend in Gemeinschaft",
-   "date": "2026-12-18",
-   "dates_found": 2,
-   "time": "17:00–18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Stadtkirche",
-   "url": "https://www.der-reporter.de/neustadt/artikel/heilig-abend-in-gemeinschaft",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-16"
   },
   {
    "source": "der reporter",
@@ -876,6 +848,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Grömitzer Winter-Highlights zum Jahresausklang",
+   "date": "2026-12-27",
+   "dates_found": 4,
+   "time": "12:00–16:00",
+   "town": "Grömitz",
+   "venue": "Blick",
+   "url": "https://www.der-reporter.de/neustadt/artikel/groemitzer-winter-highlights-zum-jahresausklang",
+   "recurring": null,
+   "description": "musik wanderung",
+   "lnglat": null,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "source": "der reporter",
    "title": "Julia Zart & The Wagon Wheel",
    "date": "2026-12-27",
    "dates_found": 1,
@@ -1343,6 +1329,20 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "„15. Fest zwischen den Jahren“ in Niendorf/Ostsee",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "12:00",
+   "town": "Niendorf/Ostsee",
+   "venue": "Ostseeheilbad Niendorf",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/15-fest-zwischen-den-jahren-in-niendorf-ostsee",
+   "recurring": null,
+   "description": "strand",
+   "lnglat": null,
+   "first_seen": "2026-12-25"
   },
   {
    "source": "der reporter",
