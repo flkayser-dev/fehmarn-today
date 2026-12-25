@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-24T10:51:45",
+ "generated": "2026-12-25T03:14:03",
  "dupes_removed": 1,
  "errors": {},
- "new": 2,
+ "new": 1,
  "stats": {
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "der reporter": {
    "events": 43,
    "date": 95,
@@ -12,12 +20,28 @@
    "venue": 81,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "grossenbrode.de": {
+   "events": 7,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 139,
+   "date": 100,
+   "time": 80,
+   "town": 100,
+   "venue": 96,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 91,
+   "date": 100,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
    "url": 100
   },
   "heiligenhafen-touristik.de": {
@@ -34,30 +58,6 @@
    "time": 100,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 8,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 91,
-   "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 148,
-   "date": 100,
-   "time": 81,
-   "town": 100,
-   "venue": 97,
    "url": 100
   }
  },
@@ -273,150 +273,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "source": "Wochensuche",
-   "title": "Christvesper mit Krippenspiel und Posaunenchor",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "15:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.nordkirche.de/event/?nkce=1476722",
-   "recurring": false,
-   "description": "musik",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christvesper mit der Kantorei",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "17:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.nordkirche.de/event/?nkce=1476726",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Ökumenischer Weihnachtsgottesdienst mit Heiligabend in Gemeinschaft",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "17:00",
-   "town": "Dahme",
-   "venue": "St. Stephanus-Kirche, An der Allee 21",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/oekum-weihnachts-gottesdienst-9488261",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christmette mit der youGO!-Band",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "23:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/heiligabend-christmette-mit-yougo-band-9508724",
-   "recurring": false,
-   "description": "band",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Heiligabend mit den Kleinsten",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "14:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "St.-Nikolai-Kirche Burg",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Krippenspielgottesdienst mit den Kinderchören",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "15:30",
-   "town": "Burg auf Fehmarn",
-   "venue": "St.-Nikolai-Kirche Burg",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "kinder",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christvesper",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "17:30",
-   "town": "Burg auf Fehmarn",
-   "venue": "St.-Nikolai-Kirche Burg",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christmette",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "23:00",
-   "town": "Fehmarn OT Landkirchen",
-   "venue": "St.-Petri-Kirche Landkirchen",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Christvesper mit Krippenspiel",
-   "date": "2026-12-24",
-   "dates_found": [
-    "2026-12-24"
-   ],
-   "time": "15:00",
-   "town": "Fehmarn OT Bannesdorf",
-   "venue": "St.-Johannis-Kirche Bannesdorf",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Weihnachtsgottesdienste",
    "date": "2026-12-24",
@@ -429,34 +285,6 @@
    "description": "kinder",
    "lnglat": null,
    "first_seen": "2026-12-23"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Morgenmeditation Suprabatham",
-   "date": "2026-12-24",
-   "dates_found": 1,
-   "time": "08:30–09:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
-   "recurring": "1 weiterer Termin",
-   "description": "meditation",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "source": "grossenbrode.de",
-   "title": "Kuscheltierandacht-für die Kleinsten in der St. Katharinen-Kirche",
-   "date": "2026-12-24",
-   "dates_found": 1,
-   "time": "14:00",
-   "town": "Großenbrode",
-   "venue": "Nordlandstraße 13, St. Katharinen-Kirche",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103149&secraternr=1373104",
-   "recurring": null,
-   "description": "kinder",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "Wochensuche",
@@ -2184,6 +2012,20 @@
    "description": "strand",
    "lnglat": null,
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Morgenmeditation Suprabatham",
+   "date": "2026-12-31",
+   "dates_found": 1,
+   "time": "08:30–09:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
+   "recurring": null,
+   "description": "meditation",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-25"
   },
   {
    "source": "fehmarn.de",
