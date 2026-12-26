@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T08:53:12",
+ "generated": "2026-12-26T10:31:45",
  "dupes_removed": 1,
  "errors": {},
- "new": 2,
+ "new": 0,
  "stats": {
-  "grossenbrode.de": {
-   "events": 7,
+  "heiligenhafen-touristik.de": {
+   "events": 5,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -20,8 +20,16 @@
    "venue": 0,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 5,
+  "luebecker-bucht-ostsee.de": {
+   "events": 18,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 7,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -45,19 +53,11 @@
    "url": 100
   },
   "Wochensuche": {
-   "events": 135,
+   "events": 138,
    "date": 100,
    "time": 81,
    "town": 100,
    "venue": 96,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 18,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
    "url": 100
   }
  },
