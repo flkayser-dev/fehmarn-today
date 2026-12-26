@@ -540,13 +540,15 @@
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-27",
-   "dates_found": 1,
+   "dates_found": [
+    "2026-12-27"
+   ],
    "time": null,
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
+   "recurring": false,
+   "description": "",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
@@ -853,13 +855,15 @@
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-28",
-   "dates_found": 1,
+   "dates_found": [
+    "2026-12-28"
+   ],
    "time": null,
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
+   "recurring": false,
+   "description": "",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
@@ -1069,13 +1073,15 @@
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-29",
-   "dates_found": 1,
+   "dates_found": [
+    "2026-12-29"
+   ],
    "time": null,
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
+   "recurring": false,
+   "description": "",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
@@ -1373,13 +1379,15 @@
    "source": "Wochensuche",
    "title": "Weihnachtsmarkt Fehmarn",
    "date": "2026-12-30",
-   "dates_found": 1,
+   "dates_found": [
+    "2026-12-30"
+   ],
    "time": null,
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
+   "recurring": false,
+   "description": "",
    "lnglat": "11.19716,54.43894",
    "first_seen": "2026-12-02"
   },
@@ -2517,8 +2525,10 @@
   },
   {
    "source": "Wochensuche",
-   "dates_found": 1,
-   "recurring": null,
+   "dates_found": [
+    "2027-01-04"
+   ],
+   "recurring": false,
    "lnglat": null,
    "first_seen": "2026-12-26",
    "title": "Lagerfeuer mit Stockbrot",
@@ -2527,7 +2537,7 @@
    "town": "Burg auf Fehmarn",
    "venue": "Abenteuerinsel Fehmarn, Südstrand",
    "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536992",
-   "description": "familie"
+   "description": ""
   },
   {
    "source": "Wochensuche",
@@ -2919,8 +2929,10 @@
   },
   {
    "source": "Wochensuche",
-   "dates_found": 1,
-   "recurring": null,
+   "dates_found": [
+    "2027-01-13"
+   ],
+   "recurring": false,
    "lnglat": null,
    "first_seen": "2026-12-26",
    "title": "LED- und Fackelwanderung",
@@ -2929,7 +2941,7 @@
    "town": "Burg auf Fehmarn",
    "venue": "Abenteuerinsel Fehmarn, Südstrand",
    "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319586",
-   "description": "wanderung"
+   "description": ""
   },
   {
    "source": "der reporter",
@@ -3187,8 +3199,10 @@
   },
   {
    "source": "Wochensuche",
-   "dates_found": 1,
-   "recurring": null,
+   "dates_found": [
+    "2027-01-22"
+   ],
+   "recurring": false,
    "lnglat": null,
    "first_seen": "2026-12-26",
    "title": "Ideenwerkstatt für Fehmarns Zukunft",
@@ -3197,7 +3211,7 @@
    "town": "Burg auf Fehmarn",
    "venue": "Inselschule Fehmarn",
    "url": "https://www.stadtfehmarn.de/",
-   "description": "workshop"
+   "description": ""
   },
   {
    "source": "luebecker-bucht-ostsee.de",
