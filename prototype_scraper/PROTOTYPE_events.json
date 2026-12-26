@@ -1,19 +1,11 @@
 {
- "generated": "2026-12-25T10:59:55",
+ "generated": "2026-12-26T03:08:45",
  "dupes_removed": 1,
  "errors": {},
- "new": 2,
+ "new": 0,
  "stats": {
-  "heiligenhafen-touristik.de": {
-   "events": 5,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "luebecker-bucht-ostsee.de": {
-   "events": 19,
+   "events": 18,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -26,14 +18,6 @@
    "time": 95,
    "town": 93,
    "venue": 81,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 91,
-   "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -52,12 +36,28 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 139,
+  "fehmarn.de": {
+   "events": 89,
    "date": 100,
-   "time": 80,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 135,
+   "date": 100,
+   "time": 81,
    "town": 100,
    "venue": 96,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 5,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
@@ -259,93 +259,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-25",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "markt kinder strand eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz",
-   "date": "2026-12-25",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "markt dj musik",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Gottesdienst am 1. Weihnachtstag",
-   "date": "2026-12-25",
-   "dates_found": [
-    "2026-12-25"
-   ],
-   "time": "11:00",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": "St.-Johannis-Kirche Petersdorf",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2026-12-25",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Grömitzer Wintermarkt auf dem Seebrückenvorplatz",
    "date": "2026-12-25",
@@ -372,20 +285,6 @@
    "description": "",
    "lnglat": "",
    "first_seen": "2026-12-19"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "\"Feuer & Flamme\" in Scharbeutz",
-   "date": "2026-12-25",
-   "dates_found": 1,
-   "time": "11:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": "9 weitere Termine",
-   "description": "eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "Wochensuche",
@@ -1385,20 +1284,6 @@
    "description": "konzert chor",
    "lnglat": null,
    "first_seen": "2026-12-07"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-6",
-   "recurring": null,
-   "description": "basteln",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-12-21"
   },
   {
    "source": "fehmarn.de",
@@ -2615,20 +2500,6 @@
    "description": "",
    "lnglat": "11.2096319,54.4116814",
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Vision Board Workshop 2027 – Die Kunst, groß zu träumen",
-   "date": "2027-01-03",
-   "dates_found": 1,
-   "time": "16:30–19:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
-   "recurring": "1 weiterer Termin",
-   "description": "",
-   "lnglat": "11.1887002,54.4418303",
-   "first_seen": "2026-12-17"
   },
   {
    "source": "Wochensuche",
