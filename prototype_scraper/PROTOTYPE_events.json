@@ -2517,6 +2517,20 @@
   },
   {
    "source": "Wochensuche",
+   "dates_found": 1,
+   "recurring": null,
+   "lnglat": null,
+   "first_seen": "2026-12-26",
+   "title": "Lagerfeuer mit Stockbrot",
+   "date": "2027-01-04",
+   "time": "18:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Abenteuerinsel Fehmarn, Südstrand",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536992",
+   "description": "familie"
+  },
+  {
+   "source": "Wochensuche",
    "title": "Fotoausstellung \"Schifferklavierspieler\"",
    "date": "2027-01-06",
    "dates_found": [
@@ -2904,6 +2918,20 @@
    "first_seen": "2026-12-20"
   },
   {
+   "source": "Wochensuche",
+   "dates_found": 1,
+   "recurring": null,
+   "lnglat": null,
+   "first_seen": "2026-12-26",
+   "title": "LED- und Fackelwanderung",
+   "date": "2027-01-13",
+   "time": "18:00–19:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Abenteuerinsel Fehmarn, Südstrand",
+   "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319586",
+   "description": "wanderung"
+  },
+  {
    "source": "der reporter",
    "title": "Vortrag „Entdeckungsreisen - Literatur und Philosophie“",
    "date": "2027-01-13",
@@ -3156,6 +3184,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Wochensuche",
+   "dates_found": 1,
+   "recurring": null,
+   "lnglat": null,
+   "first_seen": "2026-12-26",
+   "title": "Ideenwerkstatt für Fehmarns Zukunft",
+   "date": "2027-01-22",
+   "time": "14:00–17:00",
+   "town": "Burg auf Fehmarn",
+   "venue": "Inselschule Fehmarn",
+   "url": "https://www.stadtfehmarn.de/",
+   "description": "workshop"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
