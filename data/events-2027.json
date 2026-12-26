@@ -480,6 +480,36 @@
       "status": "bestätigt",
       "source_url": "https://www.fehmarn.de/event/halloween-laternenumzug-der-jugendfeuerwehr-burg",
       "note": "Ab 15:30 Uhr Feuerwehrhof, Umzug 17:30 Uhr."
+    },
+    {
+      "title": "Lagerfeuer mit Stockbrot",
+      "date_start": "2027-01-04",
+      "date_end": "2027-01-04",
+      "town": "Fehmarn (Burg)",
+      "category": "Kinder & Familie",
+      "status": "bestätigt",
+      "source_url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536992",
+      "note": "18 Uhr, Abenteuerinsel Fehmarn am Südstrand. Stockbrot, Kinderpunsch und Glühwein."
+    },
+    {
+      "title": "LED- und Fackelwanderung",
+      "date_start": "2027-01-13",
+      "date_end": "2027-01-13",
+      "town": "Fehmarn (Burg)",
+      "category": "Kinder & Familie",
+      "status": "bestätigt",
+      "source_url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/led-fackelwanderung-8319586",
+      "note": "18–19 Uhr, Start an der Abenteuerinsel Fehmarn am Südstrand."
+    },
+    {
+      "title": "Ideenwerkstatt für Fehmarns Zukunft",
+      "date_start": "2027-01-22",
+      "date_end": "2027-01-22",
+      "town": "Fehmarn (Burg)",
+      "category": "Sonstiges",
+      "status": "bestätigt",
+      "source_url": "https://www.stadtfehmarn.de/",
+      "note": "14–17 Uhr, Inselschule Fehmarn. Workshops zu Tourismus, Ostseeschutz und Bürgerenergie. Anmeldung bis 16.01. bei der Stadt Fehmarn."
     }
   ],
   "holidays": [

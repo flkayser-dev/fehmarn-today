@@ -1,11 +1,27 @@
 {
- "generated": "2026-12-26T03:08:45",
+ "generated": "2026-12-26T08:53:12",
  "dupes_removed": 1,
  "errors": {},
- "new": 0,
+ "new": 2,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 18,
+  "grossenbrode.de": {
+   "events": 7,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 90,
+   "date": 100,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 5,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -28,22 +44,6 @@
    "venue": 100,
    "url": 100
   },
-  "grossenbrode.de": {
-   "events": 7,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 89,
-   "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
-   "url": 100
-  },
   "Wochensuche": {
    "events": 135,
    "date": 100,
@@ -52,8 +52,8 @@
    "venue": 96,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 5,
+  "luebecker-bucht-ostsee.de": {
+   "events": 18,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -271,20 +271,6 @@
    "description": "markt musik",
    "lnglat": null,
    "first_seen": "2026-12-22"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Bosche erzählt - Eine Weihnachtsgeschichte",
-   "date": "2026-12-25",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Burg a.F.",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/bosche-erzaehlt-eine-weihnachtsgeschichte-2",
-   "recurring": null,
-   "description": "",
-   "lnglat": "",
-   "first_seen": "2026-12-19"
   },
   {
    "source": "Wochensuche",
@@ -1284,6 +1270,20 @@
    "description": "konzert chor",
    "lnglat": null,
    "first_seen": "2026-12-07"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "10:00–12:00",
+   "town": "Fehmarn OT Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/kreativ-studio-6",
+   "recurring": null,
+   "description": "basteln",
+   "lnglat": "11.2092,54.41187",
+   "first_seen": "2026-12-26"
   },
   {
    "source": "fehmarn.de",
@@ -2500,6 +2500,20 @@
    "description": "",
    "lnglat": "11.2096319,54.4116814",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Vision Board Workshop 2027 – Die Kunst, groß zu träumen",
+   "date": "2027-01-03",
+   "dates_found": 1,
+   "time": "16:30–19:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
+   "recurring": "1 weiterer Termin",
+   "description": "",
+   "lnglat": "11.1887002,54.4418303",
+   "first_seen": "2026-12-26"
   },
   {
    "source": "Wochensuche",
