@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T02:41:28",
+ "generated": "2026-12-27T06:09:42",
  "dupes_removed": 1,
  "errors": {},
- "new": 3,
+ "new": 2,
  "stats": {
   "luebecker-bucht-ostsee.de": {
    "events": 18,
@@ -12,10 +12,10 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "heiligenhafen-touristik.de": {
+   "events": 4,
    "date": 100,
-   "time": 0,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -36,28 +36,28 @@
    "venue": 82,
    "url": 100
   },
+  "fehmarn.de": {
+   "events": 90,
+   "date": 100,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "Wochensuche": {
    "events": 130,
    "date": 100,
    "time": 82,
    "town": 100,
    "venue": 97,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 4,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 88,
-   "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
    "url": 100
   }
  },
@@ -1425,6 +1425,34 @@
    "description": "theater",
    "lnglat": "11.2092,54.41187",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Workshop Drahtschmuck",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
+   "recurring": "52 weitere Termine",
+   "description": "workshop schmuck",
+   "lnglat": "",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
+   "recurring": "52 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-27"
   },
   {
    "source": "fehmarn.de",
