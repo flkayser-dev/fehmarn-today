@@ -1,29 +1,21 @@
 {
- "generated": "2026-12-26T10:31:45",
+ "generated": "2026-12-27T02:41:28",
  "dupes_removed": 1,
  "errors": {},
- "new": 0,
+ "new": 3,
  "stats": {
-  "heiligenhafen-touristik.de": {
-   "events": 5,
+  "luebecker-bucht-ostsee.de": {
+   "events": 18,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 90,
+  "Hochberg Flohmarkt": {
+   "events": 56,
    "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 18,
-   "date": 100,
-   "time": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -37,27 +29,35 @@
    "url": 100
   },
   "der reporter": {
-   "events": 43,
+   "events": 44,
    "date": 95,
    "time": 95,
    "town": 93,
-   "venue": 81,
+   "venue": 82,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
+  "Wochensuche": {
+   "events": 130,
    "date": 100,
-   "time": 0,
+   "time": 82,
+   "town": 100,
+   "venue": 97,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 4,
+   "date": 100,
+   "time": 100,
    "town": 100,
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 138,
+  "fehmarn.de": {
+   "events": 88,
    "date": 100,
-   "time": 81,
-   "town": 100,
-   "venue": 96,
+   "time": 99,
+   "town": 97,
+   "venue": 0,
    "url": 100
   }
  },
@@ -273,158 +273,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "markt kinder strand eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "markt dj musik",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "2. Weihnachtstag: Weihnachtskonzert",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-26"
-   ],
-   "time": "17:00",
-   "town": "Oldenburg in Holstein",
-   "venue": "St.-Johannis-Kirche, Wallstraße 3",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/2-weihnachtstag-weihnachtskonzert/",
-   "recurring": false,
-   "description": "konzert musik",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Gottesdienst mit Weihnachtsbrunch",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-26"
-   ],
-   "time": "11:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "St.-Nikolai-Kirche Burg",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "EISWELT Après-Skate-Party",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-19",
-    "2026-12-26",
-    "2027-01-02",
-    "2027-01-09",
-    "2027-01-16",
-    "2027-01-23",
-    "2027-01-30",
-    "2027-02-06",
-    "2027-02-13"
-   ],
-   "time": "17:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "EISWELT-Zelt, Kurpark Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217374/stammdaten/eiswelt-scharbeutz-apr-s-skate-party",
-   "recurring": false,
-   "description": "party dj eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuer & Flamme in Scharbeutz",
-   "date": "2026-12-26",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "time": "11:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": false,
-   "description": "musik party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Küstenliebe und Winterzauber im Travemünder Neujahrsgarten",
    "date": "2026-12-26",
@@ -479,78 +327,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-07"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-26",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "4 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
-   "date": "2026-12-26",
-   "dates_found": 1,
-   "time": "13:00–14:15",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
-   "recurring": "52 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-26",
-   "dates_found": 1,
-   "time": "15:00–16:30",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
-   "recurring": "52 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Weihnachtstreff \"Lichterglanz\"",
-   "date": "2026-12-26",
-   "dates_found": 1,
-   "time": "12:00–22:00",
-   "town": "Heiligenhafen",
-   "venue": "Markt, Marktplatz Heiligenhafen",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=100642&secraternr=1372923",
-   "recurring": null,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": false,
-   "description": "",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -735,6 +511,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Winterbummel „zwischen den Jahren“ - Livemusik, Fackelwanderungen und Silvesterfeuerwerk",
+   "date": "2026-12-27",
+   "dates_found": 7,
+   "time": "14:00–20:00",
+   "town": "Kellenhusen",
+   "venue": "Kellenhusen",
+   "url": "https://www.der-reporter.de/neustadt/artikel/winterbummel-zwischen-den-jahren-livemusik-fackelwanderungen-und-silvesterfeuerwerk",
+   "recurring": null,
+   "description": "musik wanderung strand",
+   "lnglat": null,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "der reporter",
    "title": "Grömitzer Winter-Highlights zum Jahresausklang",
    "date": "2026-12-27",
    "dates_found": 4,
@@ -802,6 +592,20 @@
    "description": "führung kostenlos",
    "lnglat": "11.19187653,54.441412836",
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-27",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "3 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "heiligenhafen-touristik.de",
@@ -1624,34 +1428,6 @@
   },
   {
    "source": "fehmarn.de",
-   "title": "Workshop Drahtschmuck",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
-   "recurring": "52 weitere Termine",
-   "description": "workshop schmuck",
-   "lnglat": "",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "52 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "source": "fehmarn.de",
    "title": "Party: Knuust-Selection Pardey mit Baltic Beats",
    "date": "2026-12-30",
    "dates_found": 1,
@@ -2373,6 +2149,34 @@
    "description": "meditation",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh für Kinder",
+   "date": "2027-01-02",
+   "dates_found": 1,
+   "time": "13:00–14:15",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-1",
+   "recurring": "51 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2027-01-02",
+   "dates_found": 1,
+   "time": "15:00–16:30",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh-2",
+   "recurring": "51 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-27"
   },
   {
    "source": "fehmarn.de",
