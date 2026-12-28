@@ -1,23 +1,15 @@
 {
- "generated": "2026-12-28T02:56:37",
- "dupes_removed": 1,
+ "generated": "2026-12-28T12:15:18",
+ "dupes_removed": 2,
  "errors": {},
- "new": 0,
+ "new": 7,
  "stats": {
-  "heiligenhafen-touristik.de": {
-   "events": 3,
+  "luebecker-bucht-ostsee.de": {
+   "events": 18,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 88,
-   "date": 100,
-   "time": 99,
-   "town": 97,
-   "venue": 0,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -28,36 +20,44 @@
    "venue": 100,
    "url": 100
   },
+  "fehmarn.de": {
+   "events": 89,
+   "date": 100,
+   "time": 99,
+   "town": 96,
+   "venue": 0,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 43,
+   "date": 95,
+   "time": 95,
+   "town": 93,
+   "venue": 79,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 3,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 119,
+   "date": 100,
+   "time": 83,
+   "town": 100,
+   "venue": 97,
+   "url": 100
+  },
   "grossenbrode.de": {
    "events": 7,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 18,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 39,
-   "date": 95,
-   "time": 95,
-   "town": 92,
-   "venue": 79,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 120,
-   "date": 100,
-   "time": 83,
-   "town": 100,
-   "venue": 98,
    "url": 100
   }
  },
@@ -89,20 +89,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Stadtverordnetenversammlung",
-   "date": "2026-12-10",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Neustadt in Holstein",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/stadtverordnetenversammlung-35",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-05"
   },
   {
    "source": "der reporter",
@@ -243,20 +229,6 @@
    "description": "strand",
    "lnglat": null,
    "first_seen": "2026-12-24"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtskonzert in der Klosterkirche",
-   "date": "2026-12-26",
-   "dates_found": 1,
-   "time": "17:00",
-   "town": "Cismar",
-   "venue": "Klosterkirche Cismar",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtskonzert-in-der-klosterkirche-1",
-   "recurring": null,
-   "description": "konzert",
-   "lnglat": null,
-   "first_seen": "2026-12-23"
   },
   {
    "source": "der reporter",
@@ -727,6 +699,20 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Geschichten von Meer und Mythen",
+   "date": "2026-12-29",
+   "dates_found": 2,
+   "time": "17:00",
+   "town": "Kellenhusen",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/geschichten-von-meer-und-mythen",
+   "recurring": null,
+   "description": "wanderung strand",
+   "lnglat": null,
+   "first_seen": "2026-12-28"
   },
   {
    "source": "der reporter",
@@ -1270,22 +1256,6 @@
   },
   {
    "source": "Wochensuche",
-   "title": "Open-Air Silvesterparty",
-   "date": "2026-12-31",
-   "dates_found": [
-    "2026-12-31"
-   ],
-   "time": "21:00",
-   "town": "Kellenhusen",
-   "venue": "Seebrückenvorplatz, Strandpromenade",
-   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
-   "recurring": false,
-   "description": "party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
    "title": "Grömitzer Wintermarkt",
    "date": "2026-12-31",
    "dates_found": [
@@ -1368,6 +1338,20 @@
    "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/230824/stammdaten/kleines-theater-neustadt-e-v-pr-sentiert-extrawurst",
    "recurring": false,
    "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Open-Air-Silvesterparty",
+   "date": "2026-12-31",
+   "dates_found": 1,
+   "time": "21:00",
+   "town": "Kellenhusen",
+   "venue": "Seebrückenplatz",
+   "url": "https://www.der-reporter.de/neustadt/artikel/open-air-silvesterparty-1",
+   "recurring": null,
+   "description": "party musik",
    "lnglat": null,
    "first_seen": "2026-12-14"
   },
@@ -1722,6 +1706,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "der reporter",
+   "title": "7. Anbaden in Grömitz",
+   "date": "2027-01-01",
+   "dates_found": 1,
+   "time": "10:45",
+   "town": "Grömitz ",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/7-anbaden-in-groemitz",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-28"
+  },
+  {
    "source": "grossenbrode.de",
    "title": "Anbaden 2027",
    "date": "2027-01-01",
@@ -1866,6 +1864,20 @@
    "description": "musik party",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Seniorennachmittag",
+   "date": "2027-01-02",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Kabelhorst",
+   "venue": "Kabelhorst",
+   "url": "https://www.der-reporter.de/neustadt/artikel/seniorennachmittag-5",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-28"
   },
   {
    "source": "fehmarn.de",
@@ -2075,6 +2087,20 @@
    "description": ""
   },
   {
+   "source": "der reporter",
+   "title": "AWO-Spielenachmittag",
+   "date": "2027-01-05",
+   "dates_found": 1,
+   "time": "15:00",
+   "town": "Kellenhusen",
+   "venue": "Kellenhusen",
+   "url": "https://www.der-reporter.de/neustadt/artikel/awo-spielenachmittag-4",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-28"
+  },
+  {
    "source": "Wochensuche",
    "title": "Fotoausstellung \"Schifferklavierspieler\"",
    "date": "2027-01-06",
@@ -2094,6 +2120,20 @@
    "description": "musik eintritt kostenlos",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Spiele- und Klönnach",
+   "date": "2027-01-06",
+   "dates_found": 1,
+   "time": "14:30",
+   "town": "Cismar",
+   "venue": "Cismar",
+   "url": "https://www.der-reporter.de/neustadt/artikel/spiele-und-kloennach",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-28"
   },
   {
    "source": "Wochensuche",
@@ -4322,6 +4362,20 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Geführte Südküsten-Fahrradtour",
+   "date": "2027-05-27",
+   "dates_found": 1,
+   "time": "10:00–14:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/gefuehrte-suedkuesten-fahrradtour",
+   "recurring": "1 weiterer Termin",
+   "description": "radtour",
+   "lnglat": "11.200604438782,54.437928097791",
+   "first_seen": "2026-12-28"
+  },
+  {
    "source": "Hochberg Flohmarkt",
    "title": "Flohmarkt IKEA und LUV Shopping Lübeck",
    "date": "2027-05-30",
@@ -4919,12 +4973,12 @@
    "date": "2027-09-04",
    "dates_found": 1,
    "time": "08:00–15:00",
-   "town": "Fehmarn",
+   "town": null,
    "venue": null,
    "url": "https://www.fehmarn.de/event/fehmarn-marathon-3",
    "recurring": null,
    "description": "",
-   "lnglat": "11.218222,54.4407295",
+   "lnglat": "",
    "first_seen": "2026-11-30"
   },
   {
@@ -5296,6 +5350,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Anzeige: Grömitz feiert ins neue Jahr",
+   "date": null,
+   "dates_found": 0,
+   "time": "17:00–20:00",
+   "town": "Grömitz",
+   "venue": "Grömitz",
+   "url": "https://www.der-reporter.de/neustadt/artikel/anzeige-groemitz-feiert-ins-neue-jahr-1",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "der reporter",
    "title": "Neues Begegnungsangebot: „MehrWir – Gemeinsam statt einsam“",
    "date": null,
    "dates_found": 0,
@@ -5307,20 +5375,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-16"
-  },
-  {
-   "source": "der reporter",
-   "title": "Weihnachtliche Gewürzausstellung in japanischen Keramiken",
-   "date": null,
-   "dates_found": 0,
-   "time": "10:00–19:00",
-   "town": "Cismar",
-   "venue": "Benutzung",
-   "url": "https://www.der-reporter.de/neustadt/artikel/weihnachtliche-gewuerzausstellung-in-japanischen-keramiken",
-   "recurring": null,
-   "description": "natur keramik",
-   "lnglat": null,
-   "first_seen": "2026-12-07"
   }
  ]
 }
