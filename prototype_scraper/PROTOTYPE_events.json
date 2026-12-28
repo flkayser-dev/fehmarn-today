@@ -1,19 +1,11 @@
 {
- "generated": "2026-12-27T10:40:22",
+ "generated": "2026-12-28T02:56:37",
  "dupes_removed": 1,
  "errors": {},
  "new": 0,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 18,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "heiligenhafen-touristik.de": {
-   "events": 4,
+   "events": 3,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -21,7 +13,7 @@
    "url": 100
   },
   "fehmarn.de": {
-   "events": 90,
+   "events": 88,
    "date": 100,
    "time": 99,
    "town": 97,
@@ -36,14 +28,6 @@
    "venue": 100,
    "url": 100
   },
-  "der reporter": {
-   "events": 39,
-   "date": 95,
-   "time": 95,
-   "town": 92,
-   "venue": 79,
-   "url": 100
-  },
   "grossenbrode.de": {
    "events": 7,
    "date": 100,
@@ -52,12 +36,28 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 130,
+  "luebecker-bucht-ostsee.de": {
+   "events": 18,
    "date": 100,
-   "time": 82,
+   "time": 100,
    "town": 100,
-   "venue": 97,
+   "venue": 100,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 39,
+   "date": 95,
+   "time": 95,
+   "town": 92,
+   "venue": 79,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 120,
+   "date": 100,
+   "time": 83,
+   "town": 100,
+   "venue": 98,
    "url": 100
   }
  },
@@ -259,187 +259,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "source": "Wochensuche",
-   "title": "Kellenhusener Winterbummel",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "14:00",
-   "town": "Kellenhusen",
-   "venue": "Kurpark Kellenhusen",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kellenhusener-winterbummel-38/",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt am Weissenhäuser Strand",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "time": "",
-   "town": "Weißenhäuser Strand",
-   "venue": "Ferien- und Freizeitpark Weissenhäuser Strand",
-   "url": "https://www.artikel-presse.de/weihnachtmarkt-am-weissenhaeuser-strand-adventszauber-und-meehr.html",
-   "recurring": false,
-   "description": "markt kinder strand eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "markt dj musik",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Open Ship: Seenotrettungskreuzer „Felix Sand“",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "12:00–16:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenkopf, Kurpromenade",
-   "url": "https://www.ostsee.de/groemitz/veranstaltungen.php",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Candlelight-Konzert: Highlights der Filmmusik",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "17:00",
-   "town": "Großenbrode",
-   "venue": "St.-Katharinen-Kirche",
-   "url": "https://oazis.app/en/event/candlelight-konzert-grossenbrode",
-   "recurring": false,
-   "description": "kinder film musik",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Die NIXEN: EMOCEANS (Streichquartett)",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "19:30",
-   "town": "Cismar",
-   "venue": "Kloster Cismar, Gewölbesaal, Bäderstr. 42",
-   "url": "https://www.kloster-cismar.de/",
-   "recurring": false,
-   "description": "film musik jazz",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Candlelight Konzert \"ABBA & Queen\"",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "19:00",
-   "town": "Großenbrode",
-   "venue": "St. Katharinenkirche, Teichstraße",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103189&secraternr=1373386",
-   "recurring": false,
-   "description": "konzert",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuer & Flamme in Scharbeutz",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "time": "11:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": false,
-   "description": "musik party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Winterbummel „zwischen den Jahren“ - Livemusik, Fackelwanderungen und Silvesterfeuerwerk",
    "date": "2026-12-27",
@@ -510,50 +329,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Jahresend-Führung durch die Ernst Ludwig Kirchner-Dokumentation  | kostenfrei",
-   "date": "2026-12-27",
-   "dates_found": 1,
-   "time": "11:15–12:15",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jahresend-fuehrung-durch-die-ernst-ludwig-kirchner-dokumentation-kostenfrei",
-   "recurring": null,
-   "description": "führung kostenlos",
-   "lnglat": "11.19187653,54.441412836",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-27",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "3 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Fackelwanderung",
-   "date": "2026-12-27",
-   "dates_found": [
-    "2026-12-27"
-   ],
-   "time": "17:30",
-   "town": "Heiligenhafen",
-   "venue": "Treffpunkt Tourismus-Service, Bergstraße 43",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=100467&secraternr=1371192",
-   "recurring": false,
-   "description": "wanderung",
-   "lnglat": null,
-   "first_seen": "2026-11-23"
-  },
-  {
    "source": "Wochensuche",
    "title": "Wintermarkt Grömitz - STILLaLIVE",
    "date": "2026-12-28",
@@ -584,22 +359,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-11-23"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-28"
-   ],
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": false,
-   "description": "",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -730,6 +489,20 @@
    "description": "",
    "lnglat": "11.0890163,54.4464411",
    "first_seen": "2026-12-23"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-28",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "2 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
@@ -4547,20 +4320,6 @@
    "description": "markt musik eintritt ist frei",
    "lnglat": "11.07115,54.48045",
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Geführte Südküsten-Fahrradtour",
-   "date": "2027-05-27",
-   "dates_found": 1,
-   "time": "10:00–14:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/gefuehrte-suedkuesten-fahrradtour",
-   "recurring": "1 weiterer Termin",
-   "description": "radtour",
-   "lnglat": "11.200604438782,54.437928097791",
-   "first_seen": "2026-12-05"
   },
   {
    "source": "Hochberg Flohmarkt",
