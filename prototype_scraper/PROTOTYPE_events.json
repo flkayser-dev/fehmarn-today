@@ -1,17 +1,9 @@
 {
- "generated": "2026-12-29T04:43:12",
+ "generated": "2026-12-29T11:31:37",
  "dupes_removed": 2,
  "errors": {},
  "new": 1,
  "stats": {
-  "grossenbrode.de": {
-   "events": 6,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "luebecker-bucht-ostsee.de": {
    "events": 18,
    "date": 100,
@@ -21,7 +13,7 @@
    "url": 100
   },
   "fehmarn.de": {
-   "events": 85,
+   "events": 86,
    "date": 100,
    "time": 99,
    "town": 95,
@@ -36,12 +28,12 @@
    "venue": 100,
    "url": 100
   },
-  "heiligenhafen-touristik.de": {
-   "events": 2,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
+  "der reporter": {
+   "events": 40,
+   "date": 95,
+   "time": 95,
+   "town": 92,
+   "venue": 80,
    "url": 100
   },
   "Wochensuche": {
@@ -52,30 +44,24 @@
    "venue": 98,
    "url": 100
   },
-  "der reporter": {
-   "events": 43,
-   "date": 95,
-   "time": 95,
-   "town": 93,
-   "venue": 79,
+  "grossenbrode.de": {
+   "events": 6,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "heiligenhafen-touristik.de": {
+   "events": 2,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
    "url": 100
   }
  },
  "events": [
-  {
-   "source": "der reporter",
-   "title": "„Fischers Wiehnacht“ vom 4. bis 6. Dezember im Niendorfer Hafen",
-   "date": "2026-12-05",
-   "dates_found": 3,
-   "time": "16:00",
-   "town": "Niendorf/Ostsee",
-   "venue": "Hafen",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/fischers-wiehnacht-vom-4-bis-6-dezember-im-niendorfer-hafen",
-   "recurring": null,
-   "description": "musik",
-   "lnglat": null,
-   "first_seen": "2026-12-03"
-  },
   {
    "source": "der reporter",
    "title": "Sprechstunde des Bürgermeisters fällt aus",
@@ -92,20 +78,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Zwei Adventskonzerte in Gleschendorf",
-   "date": "2026-12-12",
-   "dates_found": 2,
-   "time": "16:00",
-   "town": "Gleschendorf",
-   "venue": null,
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/zwei-adventskonzerte-in-gleschendorf",
-   "recurring": null,
-   "description": "konzert strand",
-   "lnglat": null,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "der reporter",
    "title": "Advents- und Weihnachtskonzert",
    "date": "2026-12-12",
    "dates_found": 1,
@@ -115,20 +87,6 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/advents-und-weihnachtskonzert-2",
    "recurring": null,
    "description": "konzert orgel",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Am 3. Advent am und im Bürgerhaus: 22. Adventsmarkt",
-   "date": "2026-12-13",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Scharbeutz",
-   "venue": "Mitte",
-   "url": "https://www.der-reporter.de/tdf-strand/artikel/am-3-advent-am-und-im-buergerhaus-22-adventsmarkt",
-   "recurring": null,
-   "description": "markt märchen",
    "lnglat": null,
    "first_seen": "2026-12-09"
   },
@@ -1170,7 +1128,7 @@
    "town": "Fehmarn",
    "venue": null,
    "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
-   "recurring": null,
+   "recurring": "52 weitere Termine",
    "description": "meditation",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-12-25"
@@ -1849,6 +1807,20 @@
    "venue": "Abenteuerinsel Fehmarn, Südstrand",
    "url": "https://www.termine-regional.de/veranstaltungen/details/ansicht/lagerfeuer-mit-stockbrot-8536992",
    "description": ""
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Achtsamkeitsmeditation",
+   "date": "2027-01-04",
+   "dates_found": 1,
+   "time": "17:00–17:45",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
+   "recurring": "51 weitere Termine",
+   "description": "meditation",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-29"
   },
   {
    "source": "der reporter",
