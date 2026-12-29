@@ -1,15 +1,31 @@
 {
- "generated": "2026-12-28T12:15:18",
+ "generated": "2026-12-29T04:43:12",
  "dupes_removed": 2,
  "errors": {},
- "new": 7,
+ "new": 1,
  "stats": {
+  "grossenbrode.de": {
+   "events": 6,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "luebecker-bucht-ostsee.de": {
    "events": 18,
    "date": 100,
    "time": 100,
    "town": 100,
    "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 85,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -20,12 +36,20 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 89,
+  "heiligenhafen-touristik.de": {
+   "events": 2,
    "date": 100,
-   "time": 99,
-   "town": 96,
-   "venue": 0,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 111,
+   "date": 100,
+   "time": 84,
+   "town": 100,
+   "venue": 98,
    "url": 100
   },
   "der reporter": {
@@ -34,30 +58,6 @@
    "time": 95,
    "town": 93,
    "venue": 79,
-   "url": 100
-  },
-  "heiligenhafen-touristik.de": {
-   "events": 3,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 119,
-   "date": 100,
-   "time": 83,
-   "town": 100,
-   "venue": 97,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 7,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
    "url": 100
   }
  },
@@ -302,270 +302,6 @@
   },
   {
    "source": "Wochensuche",
-   "title": "Wintermarkt Grömitz - STILLaLIVE",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-28"
-   ],
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/wintermarkt-stillalive/",
-   "recurring": false,
-   "description": "markt",
-   "lnglat": null,
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Eiszeit - Marty Kessler Live",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-28"
-   ],
-   "time": "19:00",
-   "town": "Grömitz",
-   "venue": "Wiese Uferstraße",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/marty-kessler-live/",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Kellenhusener Winterbummel",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "14:00",
-   "town": "Kellenhusen",
-   "venue": "Kurpark Kellenhusen",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kellenhusener-winterbummel-38/",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuerzangenbowle, der Film",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-28"
-   ],
-   "time": "20:00",
-   "town": "Burg auf Fehmarn",
-   "venue": "Café liebevoll & KULTurlabor",
-   "url": "https://www.kulturlabor.biz/kulturprogramm",
-   "recurring": false,
-   "description": "film führung",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Familienquiz",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-28"
-   ],
-   "time": "16:00",
-   "town": "Großenbrode",
-   "venue": "MeerHuus, Südstrand",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103168&secraternr=1373138",
-   "recurring": false,
-   "description": "strand",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuer & Flamme in Scharbeutz",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "time": "11:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": false,
-   "description": "musik party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Winter-Schneeflocke basteln",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-winter-schneeflocke-basteln",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "17 weitere Termine",
-   "description": "",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "2 weitere Termine",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Achtsamkeitsmeditation",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "17:00–17:45",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/achtsamkeitsmeditation",
-   "recurring": null,
-   "description": "meditation",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Soundbath & Cacao",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/soundbath-cacao",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.1697547,54.4566602",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: Georgie Carbutler Trio",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "19:00–21:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-georgie-carbutler-trio",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "grossenbrode.de",
-   "title": "Shanty-Chor Großenbrode",
-   "date": "2026-12-28",
-   "dates_found": 1,
-   "time": "19:30",
-   "town": "Großenbrode",
-   "venue": "Südstrand 10, MeerHuus",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=99576&secraternr=1371885",
-   "recurring": null,
-   "description": "konzert chor",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "heiligenhafen-touristik.de",
-   "title": "Nachtbummel mit Fischer Stüben",
-   "date": "2026-12-28",
-   "dates_found": [
-    "2026-12-28"
-   ],
-   "time": "19:30",
-   "town": "Heiligenhafen",
-   "venue": "Treffpunkt Tourismus-Service, Bergstraße 43",
-   "url": "https://heiligenhafen-touristik.de/events/?secrapage=veranstaltung&secravernr=101480&secraternr=1371492",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-29"
-   ],
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": false,
-   "description": "",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Wochensuche",
    "title": "Kellenhusener Winterbummel",
    "date": "2026-12-29",
    "dates_found": [
@@ -786,6 +522,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "16 weitere Termine",
+   "description": "",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Yoga und Gong zum Jahresausklang",
    "date": "2026-12-29",
    "dates_found": 1,
@@ -797,6 +547,20 @@
    "description": "yoga meditation",
    "lnglat": "11.0990273,54.413288",
    "first_seen": "2026-12-17"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-29",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": "1 weiterer Termin",
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "fehmarn.de",
