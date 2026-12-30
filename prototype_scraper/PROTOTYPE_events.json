@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T03:35:14",
+ "generated": "2026-12-30T11:10:24",
  "dupes_removed": 1,
  "errors": {},
- "new": 2,
+ "new": 9,
  "stats": {
   "grossenbrode.de": {
    "events": 6,
@@ -20,14 +20,6 @@
    "venue": 100,
    "url": 100
   },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "Wochensuche": {
    "events": 103,
    "date": 100,
@@ -36,8 +28,16 @@
    "venue": 99,
    "url": 100
   },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "fehmarn.de": {
-   "events": 78,
+   "events": 84,
    "date": 100,
    "time": 99,
    "town": 95,
@@ -45,11 +45,11 @@
    "url": 100
   },
   "der reporter": {
-   "events": 39,
+   "events": 40,
    "date": 95,
    "time": 95,
    "town": 92,
-   "venue": 82,
+   "venue": 80,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -204,20 +204,6 @@
   },
   {
    "source": "der reporter",
-   "title": "Julia Zart & The Wagon Wheel",
-   "date": "2026-12-27",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Heiligenhafen",
-   "venue": "Kirchhofstraße",
-   "url": "https://www.der-reporter.de/fehmarn/artikel/julia-zart-the-wagon-wheel",
-   "recurring": null,
-   "description": "konzert",
-   "lnglat": null,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "source": "der reporter",
    "title": "Fackelwanderung durch Heiligenhafen",
    "date": "2026-12-27",
    "dates_found": 1,
@@ -271,20 +257,6 @@
    "description": "strand",
    "lnglat": null,
    "first_seen": "2026-12-25"
-  },
-  {
-   "source": "der reporter",
-   "title": "Bildertausch im Haus des Gastes",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "10:00–18:00",
-   "town": "Dahme",
-   "venue": "Dahme",
-   "url": "https://www.der-reporter.de/neustadt/artikel/bildertausch-im-haus-des-gastes",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-23"
   },
   {
    "source": "der reporter",
@@ -1179,6 +1151,20 @@
   },
   {
    "source": "der reporter",
+   "title": "Neujahrsanbaden in Heiligenhafen",
+   "date": "2027-01-01",
+   "dates_found": 1,
+   "time": "11:00",
+   "town": "Heiligenhafen",
+   "venue": "Neujahrsmorgen",
+   "url": "https://www.der-reporter.de/fehmarn/artikel/neujahrsanbaden-in-heiligenhafen",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "source": "der reporter",
    "title": "7. Anbaden in Grömitz",
    "date": "2027-01-01",
    "dates_found": 1,
@@ -1513,6 +1499,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Neujahrsempfang der Stadt Neustadt",
+   "date": "2027-01-03",
+   "dates_found": 1,
+   "time": "11:30",
+   "town": "Neustadt in Holstein",
+   "venue": null,
+   "url": "https://www.der-reporter.de/neustadt/artikel/neujahrsempfang-der-stadt-neustadt-1",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-30"
   },
   {
    "source": "fehmarn.de",
@@ -1924,6 +1924,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "der reporter",
+   "title": "Damloser Waldbühne",
+   "date": "2027-01-10",
+   "dates_found": 3,
+   "time": "19:30",
+   "town": "Damlos",
+   "venue": "Bürgerbegegnungsstätte Damlos",
+   "url": "https://www.der-reporter.de/neustadt/artikel/damloser-waldbuehne-1",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2026-12-30"
+  },
+  {
    "source": "luebecker-bucht-ostsee.de",
    "title": "Neustädter Kulturmatinee - Neujahrskonzert mit unMöglich 2.0",
    "date": "2027-01-10",
@@ -1957,6 +1971,20 @@
    "description": "musik eintritt kostenlos",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Vorlesezeit im Januar in der Stadtbücherei Fehmarn",
+   "date": "2027-01-12",
+   "dates_found": 1,
+   "time": "15:30–16:30",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/vorlesezeit-im-januar-in-der-stadtbuecherei-fehmarn",
+   "recurring": null,
+   "description": "",
+   "lnglat": "11.1918845,54.4414114",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "Wochensuche",
@@ -2093,6 +2121,20 @@
    "description": "party dj eintritt frei",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "40 Jahre Jubiläumskonzert: Georg Schroeter, Marc Breitfelder & Kalle Reuter",
+   "date": "2027-01-16",
+   "dates_found": 1,
+   "time": "20:00–22:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/40-jahre-jubilaeumskonzert-georg-schroeter-marc-breitfelder-kalle-reuter",
+   "recurring": null,
+   "description": "",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
@@ -2369,6 +2411,20 @@
    "first_seen": "2026-12-09"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Sterehoecave grandioses Duo",
+   "date": "2027-01-23",
+   "dates_found": 1,
+   "time": "20:00–22:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/sterehoecave-grandioses-duo",
+   "recurring": null,
+   "description": "musik",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-30"
+  },
+  {
    "source": "Wochensuche",
    "title": "Kleines Theater Neustadt: Extrawurst",
    "date": "2027-01-24",
@@ -2541,6 +2597,20 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "fehmarn.de",
+   "title": "Jan Logemann Zaubershow",
+   "date": "2027-01-31",
+   "dates_found": 1,
+   "time": "15:00–17:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/jan-logemann-zaubershow",
+   "recurring": "1 weiterer Termin",
+   "description": "",
+   "lnglat": "11.19525,54.44053",
+   "first_seen": "2026-12-30"
+  },
+  {
    "source": "Wochensuche",
    "title": "Grüner Montag: Holunderperlen",
    "date": "2027-02-01",
@@ -2682,6 +2752,20 @@
    "description": "konzert leinw",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Kinderkarneval FF Burg ",
+   "date": "2027-02-06",
+   "dates_found": 1,
+   "time": "14:00–18:00",
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/kinderkarneval-ff-burg",
+   "recurring": null,
+   "description": "kinder musik",
+   "lnglat": "11.19695,54.4392",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "fehmarn.de",
@@ -4528,6 +4612,20 @@
    "description": "radtour",
    "lnglat": "11.200604438782,54.437928097791",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Kreativmarkt „Herbstzeit“ ",
+   "date": "2027-10-01",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
+   "recurring": "2 weitere Termine",
+   "description": "markt",
+   "lnglat": "11.06801,54.48081",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "Hochberg Flohmarkt",
