@@ -1,49 +1,9 @@
 {
- "generated": "2026-12-29T11:31:37",
- "dupes_removed": 2,
+ "generated": "2026-12-30T03:35:14",
+ "dupes_removed": 1,
  "errors": {},
- "new": 1,
+ "new": 2,
  "stats": {
-  "luebecker-bucht-ostsee.de": {
-   "events": 18,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 86,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 40,
-   "date": 95,
-   "time": 95,
-   "town": 92,
-   "venue": 80,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 111,
-   "date": 100,
-   "time": 84,
-   "town": 100,
-   "venue": 98,
-   "url": 100
-  },
   "grossenbrode.de": {
    "events": 6,
    "date": 100,
@@ -54,6 +14,46 @@
   },
   "heiligenhafen-touristik.de": {
    "events": 2,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "Wochensuche": {
+   "events": 103,
+   "date": 100,
+   "time": 85,
+   "town": 100,
+   "venue": 99,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 78,
+   "date": 100,
+   "time": 99,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
+  "der reporter": {
+   "events": 39,
+   "date": 95,
+   "time": 95,
+   "town": 92,
+   "venue": 82,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 15,
    "date": 100,
    "time": 100,
    "town": 100,
@@ -73,20 +73,6 @@
    "url": "https://www.der-reporter.de/neustadt/artikel/sprechstunde-des-buergermeisters-faellt-aus",
    "recurring": null,
    "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "der reporter",
-   "title": "Advents- und Weihnachtskonzert",
-   "date": "2026-12-12",
-   "dates_found": 1,
-   "time": "16:00",
-   "town": "Dahme",
-   "venue": null,
-   "url": "https://www.der-reporter.de/neustadt/artikel/advents-und-weihnachtskonzert-2",
-   "recurring": null,
-   "description": "konzert orgel",
    "lnglat": null,
    "first_seen": "2026-12-09"
   },
@@ -259,142 +245,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "source": "Wochensuche",
-   "title": "Kellenhusener Winterbummel",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "14:00",
-   "town": "Kellenhusen",
-   "venue": "Kurpark Kellenhusen",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kellenhusener-winterbummel-38/",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Ferienkino: \"Mission: Mäusejagd\"",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-29"
-   ],
-   "time": "17:00",
-   "town": "Großenbrode",
-   "venue": "MeerHuus, Südstrand 10",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=103207&secraternr=1373510",
-   "recurring": false,
-   "description": "eintritt kostenlos",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Fackelwanderung \"Meer und Mythen\"",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-29",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Kellenhusen",
-   "venue": "Ostseestrand",
-   "url": "https://www.kellenhusen.de/veranstaltungen2026",
-   "recurring": false,
-   "description": "wanderung strand",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dahmer Wintermarkt",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "time": "14:00",
-   "town": "Dahme",
-   "venue": "Strandstraße",
-   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Das Grüffelokind: Puppentheater",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-29"
-   ],
-   "time": "14:00–15:00",
-   "town": "Dahme",
-   "venue": "Strandhuus, Strandpromenade 32",
-   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
-   "recurring": false,
-   "description": "familie kinder theater",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuer & Flamme in Scharbeutz",
-   "date": "2026-12-29",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "time": "11:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": false,
-   "description": "musik party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Geschichten von Meer und Mythen",
    "date": "2026-12-29",
@@ -463,148 +313,6 @@
    "description": "konzert chor",
    "lnglat": null,
    "first_seen": "2026-12-07"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Weihnachtliche Fensterbilder basteln – Engel, Sterne & Tannenbäume",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-6",
-   "recurring": null,
-   "description": "basteln",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "11:00–17:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
-   "recurring": "16 weitere Termine",
-   "description": "",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Yoga und Gong zum Jahresausklang",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "14:00–17:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
-   "recurring": null,
-   "description": "yoga meditation",
-   "lnglat": "11.0990273,54.413288",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": "1 weiterer Termin",
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Jahresvorrausschau 2027",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jahresvorrausschau-2027",
-   "recurring": null,
-   "description": "meditation",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Konzert: City Soul",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/konzert-city-soul",
-   "recurring": null,
-   "description": "markt jazz",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Die Chaos Comedy Bucht Live-Show im Haffhuus in Haffkrug",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Haffkrug",
-   "venue": "Haffhuus",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/210945/stammdaten/die-chaos-comedy-bucht-live-show-im-haffhuus-in-haffkrug",
-   "recurring": null,
-   "description": "comedy show",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Laternenscheinführung durch Neustadt in Holstein",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "zeiTTor – Museum der Stadt Neustadt in Holstein",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217476/stammdaten/laternenscheinf-hrung-durch-neustadt-in-holstein",
-   "recurring": null,
-   "description": "laterne führung",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Der Strand leuchtet - eine Schwarzlichtexkursion am Strand (Scharbeutz)",
-   "date": "2026-12-29",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Scharbeutz",
-   "venue": "Am Strandzugang beim DAS LEO",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/228932/stammdaten/der-strand-leuchtet-eine-schwarzlichtexkursion-am-strand-scharbeutz",
-   "recurring": null,
-   "description": "strand",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-30"
-   ],
-   "time": null,
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": false,
-   "description": "",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Wochensuche",
@@ -839,6 +547,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "Weihnachtsmarkt Fehmarn",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": null,
+   "town": "Fehmarn OT Burg",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
+   "recurring": null,
+   "description": "markt",
+   "lnglat": "11.19716,54.43894",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Workshop Drahtschmuck",
    "date": "2026-12-30",
    "dates_found": 1,
@@ -864,6 +586,20 @@
    "description": "malen",
    "lnglat": "11.2406222,54.4353836",
    "first_seen": "2026-12-27"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Klang, Kakao & Neubeginn",
+   "date": "2026-12-30",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
+   "recurring": null,
+   "description": "meditation",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "fehmarn.de",
@@ -1132,6 +868,20 @@
    "description": "meditation",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-12-25"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk Kreativzeit  – kreatives Glück für Klein & Groß",
+   "date": "2026-12-31",
+   "dates_found": 1,
+   "time": "11:00–17:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-kreativzeit-kreatives-glueck-fuer-klein-gross",
+   "recurring": "15 weitere Termine",
+   "description": "",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "fehmarn.de",
@@ -2209,20 +1959,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Vorlesezeit im Januar in der Stadtbücherei Fehmarn",
-   "date": "2027-01-12",
-   "dates_found": 1,
-   "time": "15:30–16:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/vorlesezeit-im-januar-in-der-stadtbuecherei-fehmarn",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.1918845,54.4414114",
-   "first_seen": "2026-12-09"
-  },
-  {
    "source": "Wochensuche",
    "title": "Salon Dahme: Die Polizei, dein Freund und Helfer",
    "date": "2027-01-13",
@@ -2357,20 +2093,6 @@
    "description": "party dj eintritt frei",
    "lnglat": null,
    "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "40 Jahre Jubiläumskonzert: Georg Schroeter, Marc Breitfelder & Kalle Reuter",
-   "date": "2027-01-16",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/40-jahre-jubilaeumskonzert-georg-schroeter-marc-breitfelder-kalle-reuter",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
@@ -2647,20 +2369,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Sterehoecave grandioses Duo",
-   "date": "2027-01-23",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/sterehoecave-grandioses-duo",
-   "recurring": null,
-   "description": "musik",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "Wochensuche",
    "title": "Kleines Theater Neustadt: Extrawurst",
    "date": "2027-01-24",
@@ -2833,20 +2541,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "source": "fehmarn.de",
-   "title": "Jan Logemann Zaubershow",
-   "date": "2027-01-31",
-   "dates_found": 1,
-   "time": "15:00–17:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/jan-logemann-zaubershow",
-   "recurring": "1 weiterer Termin",
-   "description": "",
-   "lnglat": "11.19525,54.44053",
-   "first_seen": "2026-12-18"
-  },
-  {
    "source": "Wochensuche",
    "title": "Grüner Montag: Holunderperlen",
    "date": "2027-02-01",
@@ -2988,20 +2682,6 @@
    "description": "konzert leinw",
    "lnglat": null,
    "first_seen": "2026-12-14"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kinderkarneval FF Burg ",
-   "date": "2027-02-06",
-   "dates_found": 1,
-   "time": "14:00–18:00",
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kinderkarneval-ff-burg",
-   "recurring": null,
-   "description": "kinder musik",
-   "lnglat": "11.19695,54.4392",
-   "first_seen": "2026-12-18"
   },
   {
    "source": "fehmarn.de",
