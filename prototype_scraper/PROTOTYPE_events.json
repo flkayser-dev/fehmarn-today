@@ -1,13 +1,37 @@
 {
- "generated": "2026-12-30T11:10:24",
+ "generated": "2026-12-31T03:45:29",
  "dupes_removed": 1,
  "errors": {},
- "new": 9,
+ "new": 4,
  "stats": {
   "grossenbrode.de": {
-   "events": 6,
+   "events": 5,
    "date": 100,
    "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 14,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 77,
+   "date": 100,
+   "time": 100,
+   "town": 95,
+   "venue": 0,
+   "url": 100
+  },
+  "Hochberg Flohmarkt": {
+   "events": 56,
+   "date": 100,
+   "time": 0,
    "town": 100,
    "venue": 100,
    "url": 100
@@ -20,30 +44,6 @@
    "venue": 100,
    "url": 100
   },
-  "Wochensuche": {
-   "events": 103,
-   "date": 100,
-   "time": 85,
-   "town": 100,
-   "venue": 99,
-   "url": 100
-  },
-  "Hochberg Flohmarkt": {
-   "events": 56,
-   "date": 100,
-   "time": 0,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "fehmarn.de": {
-   "events": 84,
-   "date": 100,
-   "time": 99,
-   "town": 95,
-   "venue": 0,
-   "url": 100
-  },
   "der reporter": {
    "events": 40,
    "date": 95,
@@ -52,12 +52,12 @@
    "venue": 80,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 15,
+  "Wochensuche": {
+   "events": 97,
    "date": 100,
-   "time": 100,
+   "time": 86,
    "town": 100,
-   "venue": 100,
+   "venue": 99,
    "url": 100
   }
  },
@@ -287,125 +287,6 @@
    "first_seen": "2026-12-07"
   },
   {
-   "source": "Wochensuche",
-   "title": "Kellenhusener Winterbummel",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "14:00",
-   "town": "Kellenhusen",
-   "venue": "Kurpark Kellenhusen",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kellenhusener-winterbummel-38/",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Dahmer Wintermarkt",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "time": "14:00",
-   "town": "Dahme",
-   "venue": "Strandstraße",
-   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Orgelkonzert mit Prof. Ernst-Erich Stender",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-30"
-   ],
-   "time": "17:00–18:00",
-   "town": "Dahme",
-   "venue": "St.-Stephanus-Kirche, An der Allee 21",
-   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
-   "recurring": false,
-   "description": "eintritt frei",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuer & Flamme in Scharbeutz",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "time": "11:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": false,
-   "description": "musik party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Autorenlesung: Simon Urban liest German Glück",
-   "date": "2026-12-30",
-   "dates_found": [
-    "2026-12-30"
-   ],
-   "time": "18:00",
-   "town": "Niendorf/Ostsee",
-   "venue": "Haus des Kurgastes Niendorf",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/autorenlesung-simon-urban-liest-german-glueck/",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "der reporter",
    "title": "Dahme lädt zum Feiern ein",
    "date": "2026-12-30",
@@ -432,188 +313,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Yoga Daily Hero Flow",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "09:30–10:30",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/yoga-daily-hero-flow",
-   "recurring": null,
-   "description": "",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kreativ Studio - Winter-Schneekugel aus Papier basteln",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "10:00–12:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kreativ-studio-winter-schneekugel-aus-papier-basteln",
-   "recurring": null,
-   "description": "bastel kinder familie watt",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "LemkenHafen KreativWerk - Freies Töpfern – kreative Auszeit für Klein & Groß",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "10:00–13:00",
-   "town": "Fehmarn OT Lemkenhafen",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-freies-toepfern-kreative-auszeit-fuer-klein-gross",
-   "recurring": "6 weitere Termine",
-   "description": "töpfer",
-   "lnglat": "11.0890163,54.4464411",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Intensivtraining für Hund & Halter:in auf Fehmarn",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "10:30–16:30",
-   "town": "Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/intensivtraining-fuer-hund-halterin-auf-fehmarn",
-   "recurring": "1 weiterer Termin",
-   "description": "",
-   "lnglat": "11.2071172,54.4130534",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kinderdisco mit Baltic Beats",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "15:00–16:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kinderdisco-mit-baltic-beats-1",
-   "recurring": null,
-   "description": "markt kinder disco",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Kindertheater - Kollin Kläff und die Schneewippe",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "15:00–16:00",
-   "town": "Fehmarn OT Burgtiefe",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/kindertheater-kollin-klaeff-und-die-schneewippe",
-   "recurring": null,
-   "description": "theater",
-   "lnglat": "11.2092,54.41187",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Weihnachtsmarkt Fehmarn",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": null,
-   "town": "Fehmarn OT Burg",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/weihnachtsmarkt-fehmarn-1",
-   "recurring": null,
-   "description": "markt",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Workshop Drahtschmuck",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "17:00–19:00",
-   "town": "Fehmarn OT Petersdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
-   "recurring": "52 weitere Termine",
-   "description": "workshop schmuck",
-   "lnglat": "",
-   "first_seen": "2026-12-27"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn OT Vitzdorf",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
-   "recurring": "52 weitere Termine",
-   "description": "malen",
-   "lnglat": "11.2406222,54.4353836",
-   "first_seen": "2026-12-27"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Klang, Kakao & Neubeginn",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "18:30–20:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event?eventId=0&cHash=b8c04738e0b45c843088e12a6e6dde11ef584f3138fbc4da2ef75a4f7811c10c",
-   "recurring": null,
-   "description": "meditation",
-   "lnglat": "11.132927,54.4700537",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "source": "fehmarn.de",
-   "title": "Party: Knuust-Selection Pardey mit Baltic Beats",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "20:00–22:00",
-   "town": "Fehmarn",
-   "venue": null,
-   "url": "https://www.fehmarn.de/event/party-knuust-selection-pardey-mit-baltic-beats",
-   "recurring": null,
-   "description": "markt party musik",
-   "lnglat": "11.19716,54.43894",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "grossenbrode.de",
-   "title": "Familienbingo",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "18:30–19:30",
-   "town": "Großenbrode",
-   "venue": "Südstrand 10, MeerHuus",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=101984&secraternr=1372610",
-   "recurring": null,
-   "description": "familie",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Laternenscheinführung durch Neustadt in Holstein",
-   "date": "2026-12-30",
-   "dates_found": 1,
-   "time": "18:00",
-   "town": "Neustadt in Holstein",
-   "venue": "zeiTTor – Museum der Stadt Neustadt in Holstein",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/217476/stammdaten/laternenscheinf-hrung-durch-neustadt-in-holstein",
-   "recurring": null,
-   "description": "laterne führung",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "Wochensuche",
@@ -840,6 +539,20 @@
    "description": "meditation",
    "lnglat": "11.132927,54.4700537",
    "first_seen": "2026-12-25"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Intensivtraining für Hund & Halter:in auf Fehmarn",
+   "date": "2026-12-31",
+   "dates_found": 1,
+   "time": "10:30–14:30",
+   "town": "Burgtiefe",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/intensivtraining-fuer-hund-halterin-auf-fehmarn",
+   "recurring": null,
+   "description": "",
+   "lnglat": "11.2071172,54.4130534",
+   "first_seen": "2026-12-31"
   },
   {
    "source": "fehmarn.de",
@@ -1530,6 +1243,20 @@
   },
   {
    "source": "fehmarn.de",
+   "title": "LemkenHafen KreativWerk - Freies Töpfern – kreative Auszeit für Klein & Groß",
+   "date": "2027-01-03",
+   "dates_found": 1,
+   "time": "15:00–18:00",
+   "town": "Fehmarn OT Lemkenhafen",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/lemkenhafen-kreativwerk-freies-toepfern-kreative-auszeit-fuer-klein-gross",
+   "recurring": "5 weitere Termine",
+   "description": "töpfer",
+   "lnglat": "11.0890163,54.4464411",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "source": "fehmarn.de",
    "title": "Vision Board Workshop 2027 – Die Kunst, groß zu träumen",
    "date": "2027-01-03",
    "dates_found": 1,
@@ -1620,6 +1347,34 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-28"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Workshop Drahtschmuck",
+   "date": "2027-01-06",
+   "dates_found": 1,
+   "time": "17:00–19:00",
+   "town": "Fehmarn OT Petersdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/workshop-drahtschmuck-2",
+   "recurring": "51 weitere Termine",
+   "description": "workshop schmuck",
+   "lnglat": "",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Ausdrucksmalen in der Villa FarbenFroh ",
+   "date": "2027-01-06",
+   "dates_found": 1,
+   "time": "18:30–20:00",
+   "town": "Fehmarn OT Vitzdorf",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/ausdrucksmalen-in-der-villa-farbenfroh",
+   "recurring": "51 weitere Termine",
+   "description": "malen",
+   "lnglat": "11.2406222,54.4353836",
+   "first_seen": "2026-12-31"
   },
   {
    "source": "Wochensuche",
