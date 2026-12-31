@@ -1,15 +1,23 @@
 {
- "generated": "2026-12-31T03:45:29",
+ "generated": "2026-12-31T11:28:56",
  "dupes_removed": 1,
  "errors": {},
- "new": 4,
+ "new": 1,
  "stats": {
-  "grossenbrode.de": {
-   "events": 5,
+  "Wochensuche": {
+   "events": 97,
+   "date": 100,
+   "time": 86,
+   "town": 100,
+   "venue": 99,
+   "url": 100
+  },
+  "fehmarn.de": {
+   "events": 77,
    "date": 100,
    "time": 100,
-   "town": 100,
-   "venue": 100,
+   "town": 95,
+   "venue": 0,
    "url": 100
   },
   "luebecker-bucht-ostsee.de": {
@@ -20,12 +28,12 @@
    "venue": 100,
    "url": 100
   },
-  "fehmarn.de": {
-   "events": 77,
-   "date": 100,
-   "time": 100,
-   "town": 95,
-   "venue": 0,
+  "der reporter": {
+   "events": 41,
+   "date": 95,
+   "time": 95,
+   "town": 93,
+   "venue": 80,
    "url": 100
   },
   "Hochberg Flohmarkt": {
@@ -44,20 +52,12 @@
    "venue": 100,
    "url": 100
   },
-  "der reporter": {
-   "events": 40,
-   "date": 95,
-   "time": 95,
-   "town": 92,
-   "venue": 80,
-   "url": 100
-  },
-  "Wochensuche": {
-   "events": 97,
+  "grossenbrode.de": {
+   "events": 5,
    "date": 100,
-   "time": 86,
+   "time": 100,
    "town": 100,
-   "venue": 99,
+   "venue": 100,
    "url": 100
   }
  },
@@ -1212,6 +1212,20 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Neujahrskonzert mit dem Frielinghaus Ensemble",
+   "date": "2027-01-03",
+   "dates_found": 1,
+   "time": "16:00",
+   "town": "Travemünde",
+   "venue": "Konzertkalender",
+   "url": "https://www.der-reporter.de/tdf-strand/artikel/neujahrskonzert-mit-dem-frielinghaus-ensemble",
+   "recurring": null,
+   "description": "konzert musik",
+   "lnglat": null,
+   "first_seen": "2026-12-31"
   },
   {
    "source": "der reporter",
