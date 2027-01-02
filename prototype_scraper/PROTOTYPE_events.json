@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-01T11:43:43",
+ "generated": "2027-01-02T03:33:37",
  "dupes_removed": 1,
  "errors": {},
- "new": 4,
+ "new": 1,
  "stats": {
   "Wochensuche": {
-   "events": 89,
+   "events": 80,
    "date": 100,
-   "time": 87,
+   "time": 88,
    "town": 100,
    "venue": 99,
    "url": 100
@@ -20,32 +20,8 @@
    "venue": 100,
    "url": 100
   },
-  "luebecker-bucht-ostsee.de": {
-   "events": 11,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "der reporter": {
-   "events": 40,
-   "date": 95,
-   "time": 95,
-   "town": 98,
-   "venue": 80,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 2,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
   "fehmarn.de": {
-   "events": 73,
+   "events": 74,
    "date": 100,
    "time": 100,
    "town": 95,
@@ -59,175 +35,33 @@
    "town": 100,
    "venue": 100,
    "url": 100
+  },
+  "der reporter": {
+   "events": 40,
+   "date": 95,
+   "time": 95,
+   "town": 98,
+   "venue": 80,
+   "url": 100
+  },
+  "luebecker-bucht-ostsee.de": {
+   "events": 8,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
+   "events": 1,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
   }
  },
  "events": [
-  {
-   "source": "Wochensuche",
-   "title": "Kellenhusener Winterbummel",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "time": "11:00",
-   "town": "Kellenhusen",
-   "venue": "Kurpark Kellenhusen",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kellenhusener-winterbummel-38/",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "„Mit Sekt und Segen“",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2027-01-01"
-   ],
-   "time": "12:00",
-   "town": "Fehmarn OT Bannesdorf",
-   "venue": "St.-Johannis-Kirche Bannesdorf",
-   "url": "https://www.kirche-fehmarn.de/uploads/0YZe2GvN/Gemeindebrief_Oktober-Januar.pdf",
-   "recurring": false,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Neujahrs-Jazz im Diekhuus",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2027-01-01"
-   ],
-   "time": "14:00–17:00",
-   "town": "Kellenhusen",
-   "venue": "Kurpark, Strandpromenade",
-   "url": "https://www.optimale-praesentation.de/layout/l_vkalender_pdf.php?secratoid=137f4f92a&beginn=1797206400&ende=1805155140&secrasort=Tag&secradir=0",
-   "recurring": false,
-   "description": "jazz",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Grömitzer Wintermarkt",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "7. Grömitzer Anbaden",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2027-01-01"
-   ],
-   "time": null,
-   "town": "Grömitz",
-   "venue": "Ostsee am Seebrückenvorplatz",
-   "url": "https://www.groemitz.de/wintermarkt",
-   "recurring": false,
-   "description": "markt dj",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Anbaden",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2027-01-01"
-   ],
-   "time": "13:00",
-   "town": "Dahme",
-   "venue": "Strand südlich der Seebrücke",
-   "url": "https://www.ostsee.de/dahme/veranstaltungen.php",
-   "recurring": false,
-   "description": "musik",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Hohwachter Strandleuchten mit Fackelwanderung",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2027-01-01"
-   ],
-   "time": "16:30",
-   "town": "Hohwacht",
-   "venue": "Start Strandstraße vor Hotel Seelust, Alt-Hohwacht; Ziel Seebrücke Flunder",
-   "url": "https://www.ostsee.de/hohwacht/veranstaltungen.php",
-   "recurring": false,
-   "description": "wanderung",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Feuer & Flamme in Scharbeutz",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "time": "11:00–22:00",
-   "town": "Scharbeutz",
-   "venue": "Seebrückenvorplatz Scharbeutz",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/195711/stammdaten/feuer-flamme-in-scharbeutz",
-   "recurring": false,
-   "description": "musik party",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "Wochensuche",
-   "title": "Georgsmusik",
-   "date": "2027-01-01",
-   "dates_found": [
-    "2027-01-01"
-   ],
-   "time": "18:00",
-   "town": "Bad Schwartau",
-   "venue": "Georgskapelle Bad Schwartau",
-   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/georgsmusik-2/",
-   "recurring": false,
-   "description": "familie",
-   "lnglat": null,
-   "first_seen": "2026-12-14"
-  },
   {
    "source": "der reporter",
    "title": "Neujahrsanbaden in Heiligenhafen",
@@ -255,62 +89,6 @@
    "description": "",
    "lnglat": null,
    "first_seen": "2026-12-28"
-  },
-  {
-   "source": "grossenbrode.de",
-   "title": "Anbaden 2027",
-   "date": "2027-01-01",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Großenbrode",
-   "venue": "Südstrand 10, MeerHuus",
-   "url": "https://www.grossenbrode.de/veranstaltungskalender?secrapage=veranstaltung&secravernr=100577&secraternr=1369689",
-   "recurring": null,
-   "description": "strand",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Neujahrskonzert mit Daria Podushko und Andrej Denisenko",
-   "date": "2027-01-01",
-   "dates_found": 1,
-   "time": "15:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Kultur Gut Hasselburg",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/218658/stammdaten/neujahrskonzert-mit-daria-podushko-und-andrej-denisenko",
-   "recurring": null,
-   "description": "konzert",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Hat es den Weihnachtsstern wirklich gegeben?",
-   "date": "2027-01-01",
-   "dates_found": 1,
-   "time": "19:00",
-   "town": "Neustadt in Holstein",
-   "venue": "Sternwarte Neustadt",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/218607/stammdaten/hat-es-den-weihnachtsstern-wirklich-gegeben",
-   "recurring": null,
-   "description": "",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "luebecker-bucht-ostsee.de",
-   "title": "Fackelwanderung in Sierksdorf",
-   "date": "2027-01-01",
-   "dates_found": 1,
-   "time": "18:30",
-   "town": "Sierksdorf",
-   "venue": "Fischerplatz am Strand",
-   "url": "https://www.luebecker-bucht-ostsee.de/veranstaltungsdetails/details/210498/stammdaten/fackelwanderung-in-sierksdorf",
-   "recurring": null,
-   "description": "wanderung strand",
-   "lnglat": null,
-   "first_seen": "2026-11-27"
   },
   {
    "source": "Wochensuche",
@@ -806,6 +584,20 @@
    "description": "konzert",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "fehmarn.de",
+   "title": "Morgenmeditation Suprabatham",
+   "date": "2027-01-07",
+   "dates_found": 1,
+   "time": "08:30–09:00",
+   "town": "Fehmarn",
+   "venue": null,
+   "url": "https://www.fehmarn.de/event/morgenmeditation-suprabatham",
+   "recurring": "51 weitere Termine",
+   "description": "meditation",
+   "lnglat": "11.132927,54.4700537",
+   "first_seen": "2027-01-02"
   },
   {
    "source": "fehmarn.de",
