@@ -1,9 +1,17 @@
 {
- "generated": "2027-01-02T03:33:37",
+ "generated": "2027-01-02T10:45:10",
  "dupes_removed": 1,
  "errors": {},
  "new": 1,
  "stats": {
+  "luebecker-bucht-ostsee.de": {
+   "events": 8,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
   "Wochensuche": {
    "events": 80,
    "date": 100,
@@ -13,6 +21,14 @@
    "url": 100
   },
   "heiligenhafen-touristik.de": {
+   "events": 1,
+   "date": 100,
+   "time": 100,
+   "town": 100,
+   "venue": 100,
+   "url": 100
+  },
+  "grossenbrode.de": {
    "events": 1,
    "date": 100,
    "time": 100,
@@ -37,27 +53,11 @@
    "url": 100
   },
   "der reporter": {
-   "events": 40,
+   "events": 41,
    "date": 95,
    "time": 95,
    "town": 98,
    "venue": 80,
-   "url": 100
-  },
-  "luebecker-bucht-ostsee.de": {
-   "events": 8,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
-   "url": 100
-  },
-  "grossenbrode.de": {
-   "events": 1,
-   "date": 100,
-   "time": 100,
-   "town": 100,
-   "venue": 100,
    "url": 100
   }
  },
@@ -703,6 +703,20 @@
    "description": "dj party disco",
    "lnglat": null,
    "first_seen": "2026-12-14"
+  },
+  {
+   "source": "der reporter",
+   "title": "Fackelwanderung",
+   "date": "2027-01-08",
+   "dates_found": 2,
+   "time": "19:00–21:30",
+   "town": "Grömitz",
+   "venue": "Szene",
+   "url": "https://www.der-reporter.de/neustadt/artikel/fackelwanderung-33",
+   "recurring": null,
+   "description": "",
+   "lnglat": null,
+   "first_seen": "2027-01-02"
   },
   {
    "source": "luebecker-bucht-ostsee.de",
